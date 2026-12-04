@@ -1,0 +1,194 @@
+name: cycle
+# One job every 30 minutes from 5:07 AM to 9:37 PM Hawaii time (15:07-07:37 UTC), paused overnight:
+#   collect lines, injuries and props -> build every board -> grade finished games -> Telegram alerts
+#   -> save the pick ledger -> publish the site.
+# Kept deliberately light: one job per cycle (no separate collector or watcher, no always-on loop), collected data
+# lives in the Actions cache instead of the repository, and only the pick ledger is committed.
+on:
+  schedule:
+    - cron: "7,37 15-23 * * *"
+    - cron: "7,37 0-7 * * *"
+  workflow_dispatch:
+    inputs:
+      test_alert:
+        description: "Send one TEST Telegram alert per live sport (no real alerts this run)"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: cycle
+  cancel-in-progress: false
+env:
+  MLB_OFFSEASON: "1"          # set to "0" when spring training starts
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: theesness-data          # the build finds the project next to its data folder under this name
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: theesness-data/requirements.txt
+      - run: pip install -q pandas==2.2.3 numpy==2.1.3 scipy==1.14.1 pyarrow==18.1.0 requests==2.32.3 scikit-learn==1.5.2
+      - name: when
+        id: when
+        run: |
+          echo "quarter=$(date -u +%Y%m%d)-$(( $(date -u +%H) / 6 ))" >> $GITHUB_OUTPUT
+          echo "hour=$(date -u +%H)" >> $GITHUB_OUTPUT
+          echo "site_url=https://${GITHUB_REPOSITORY_OWNER,,}.github.io/${GITHUB_REPOSITORY#*/}" >> $GITHUB_OUTPUT
+      # collected data (ESPN snapshots, props, NHL play-by-play, CFBD): newest copy from the previous cycle
+      - name: restore collected data
+        uses: actions/cache/restore@v4
+        with:
+          path: theesness-data/data
+          key: data-${{ github.run_id }}
+          restore-keys: data-
+      # season data files (nflverse, sportsdataverse): downloaded at most every 6 hours
+      - name: restore season files
+        id: raw
+        uses: actions/cache/restore@v4
+        with:
+          path: data_raw_dl
+          key: raw-${{ steps.when.outputs.quarter }}
+      - name: download season files
+        if: steps.raw.outputs.cache-hit != 'true'
+        run: |
+          D=$GITHUB_WORKSPACE/data_raw_dl; mkdir -p $D/nfl $D/nba $D/cbb $D/nflverse
+          get() { curl -sSfL --retry 6 --retry-all-errors --retry-delay 5 --retry-max-time 240 -o "$2" "$1"; }
+          R=https://github.com/nflverse/nflverse-data/releases/download
+          S=https://github.com/sportsdataverse/sportsdataverse-data/releases/download
+          for y in 2024 2025 2026; do get $R/pbp/play_by_play_$y.parquet $D/nfl/play_by_play_$y.parquet; done
+          for y in 2025 2026; do
+            get $R/injuries/injuries_$y.parquet $D/nfl/injuries_$y.parquet
+            get $R/weekly_rosters/roster_weekly_$y.parquet $D/nfl/roster_weekly_$y.parquet
+          done
+          get $S/espn_nba_pbp/play_by_play_2027.parquet $D/nba/play_by_play_2027.parquet
+          for y in 2026 2027; do get $S/espn_nba_player_boxscores/player_box_$y.parquet $D/nba/player_box_$y.parquet; done
+          get $S/espn_mens_college_basketball_pbp/play_by_play_2027.parquet $D/cbb/play_by_play_2027.parquet
+          get https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv $D/nflverse/games.csv
+          get https://raw.githubusercontent.com/nflverse/nfldata/master/data/teams.csv $D/nflverse/teams.csv
+      - name: save season files
+        if: steps.raw.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v4
+        with:
+          path: data_raw_dl
+          key: raw-${{ steps.when.outputs.quarter }}
+      - name: arrange inputs
+        run: |
+          W=$GITHUB_WORKSPACE; P=$W/theesness-data
+          mkdir -p $W/data_raw/nfl $W/nflverse/nfldata/data
+          cp -r $P/model/data_static/ncaaf $P/model/data_static/nba $P/model/data_static/cbb $W/data_raw/
+          cp $P/model/data_static/nfl_games_stub.csv $W/data_raw/nfl/games.csv
+          cp $W/data_raw_dl/nfl/* $W/data_raw/nfl/; cp $W/data_raw_dl/nba/* $W/data_raw/nba/; cp $W/data_raw_dl/cbb/* $W/data_raw/cbb/
+          cp $W/data_raw_dl/nflverse/* $W/nflverse/nfldata/data/
+      - name: collect
+        continue-on-error: true
+        working-directory: theesness-data
+        env:
+          CFBD_API_KEY: ${{ secrets.CFBD_API_KEY }}
+        run: |
+          timeout 900 python scripts/fetch_espn.py --days 7 || true
+          timeout 600 python scripts/fetch_props.py || true
+          timeout 300 python scripts/fetch_espn_depth.py > /dev/null 2>&1 || true
+          # once a day (the 5:07 AM Hawaii run) or when missing: NHL play-by-play and CollegeFootballData
+          if [ "${{ steps.when.outputs.hour }}" = "15" ] || [ ! -f data/nhl/games_2026.csv ]; then
+            timeout 1800 python scripts/fetch_nhl.py 2025 2026 || true
+          fi
+          if [ "${{ steps.when.outputs.hour }}" = "15" ] || [ ! -d data/cfbd ]; then
+            timeout 600 python scripts/fetch_cfbd.py || true
+          fi
+      - name: build
+        id: build
+        run: |
+          set -o pipefail
+          W=$GITHUB_WORKSPACE
+          cd $W/theesness-data/model
+          L=build_log.txt
+          (date -u; python --version; free -m; df -h . | tail -1) > $L 2>&1
+          set +e
+          python -X faulthandler run_all.py --data $W/data_raw --nfldata $W/nflverse/nfldata/data --out $W/site --ledger ledger > $W/run_out.txt 2>&1
+          rc=$?
+          set -e
+          tail -c 20000 $W/run_out.txt >> $L
+          echo "exit code: $rc" >> $L
+          [ $rc -eq 0 ]
+          for sp in $(python -c "import json; print(' '.join(json.load(open('$W/site/report.json')).get('failed_sports', [])))" 2>/dev/null); do
+            echo "board failed: $sp, keeping its last published pages" | tee -a $L
+            wget -q -r -np -nH --cut-dirs=1 -l 4 -e robots=off -P $W/site "${{ steps.when.outputs.site_url }}/$sp/" || true
+          done
+          cp -r $W/site $W/_site
+          touch $W/_site/.nojekyll
+      - name: telegram alerts
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 5
+        working-directory: theesness-data/model
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          SITE_URL: ${{ steps.when.outputs.site_url }}
+        run: |
+          [ -f $GITHUB_WORKSPACE/site/alerts.json ] || exit 0
+          if [ "${{ inputs.test_alert }}" = "true" ]; then
+            python send_alerts.py --alerts $GITHUB_WORKSPACE/site/alerts.json --test 2>&1 | tee alerts_log.txt
+          else
+            python send_alerts.py --alerts $GITHUB_WORKSPACE/site/alerts.json --ledger ledger/telegram_alerts.csv 2>&1 | tee alerts_log.txt
+          fi
+      - name: build status alert
+        if: always()
+        continue-on-error: true
+        timeout-minutes: 3
+        working-directory: theesness-data/model
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BUILD_OUTCOME: ${{ steps.build.outcome }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: python build_status.py
+      # keep the cache small: ESPN day folders older than 3 days keep only their first and last snapshot,
+      # props older than 10 days are dropped
+      - name: trim collected data
+        if: always()
+        working-directory: theesness-data/data
+        run: |
+          [ -d espn ] || exit 0
+          find espn -mindepth 3 -maxdepth 3 -type d -mtime +3 | while read d; do
+            ls "$d" | grep -E '^2.*\.json$' | sort | sed '1d;$d' | while read f; do rm -f "$d/$f"; done
+          done
+          find espn/*/props -mindepth 1 -maxdepth 1 -type d -mtime +10 -exec rm -rf {} + 2>/dev/null || true
+          du -sh . || true
+      - name: save collected data
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: theesness-data/data
+          key: data-${{ github.run_id }}
+      - name: commit ledger
+        if: always()
+        working-directory: theesness-data
+        run: |
+          git config user.name "data-bot"
+          git config user.email "data-bot@users.noreply.github.com"
+          git add -A model/ledger
+          for f in model/build_log.txt model/alerts_log.txt; do [ -f "$f" ] && git add -f "$f"; done; true
+          git diff --cached --quiet || git commit -qm "picks: $(date -u +%Y-%m-%dT%H:%MZ)"
+          for i in 1 2 3 4 5; do git pull -q --rebase --autostash && git push -q && break; git rebase --abort 2>/dev/null; sleep $((i*7)); done
+      - uses: actions/upload-pages-artifact@v3
+        if: steps.build.outcome == 'success'
+        with: { path: _site }
+  deploy:
+    needs: build
+    if: needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    environment: { name: github-pages, url: "${{ steps.d.outputs.page_url }}" }
+    steps:
+      - id: d
+        uses: actions/deploy-pages@v4
