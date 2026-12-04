@@ -1,14 +1,5 @@
-[alerts] digest cbb part 1: 8 plays sent
-[alerts] digest ncaaf part 1: 6 plays sent
-[alerts] new nfl 2026_13_PHI_ARI: sent
-[alerts] network error (ConnectionError); retrying
-[alerts] new nfl 2026_13_MIA_DEN: sent
-[alerts] new nfl 2026_13_CAR_MIN: sent
-[alerts] new nfl 2026_13_DAL_SEA: sent
-[alerts] new nba 401910089: sent
-[alerts] new nba 401909450: sent
-[alerts] new nba 401909452: sent
-[alerts] new nhl 401892852: sent
-[alerts] new nhl 401892853: sent
-[alerts] new nhl 401892857: sent
-[alerts] 24 alert(s) recorded; 57 live cards checked
+[alerts] new cbb 401911708: sent
+[alerts] new cbb 401924706: sent
+[alerts] new cbb 401920416: sent
+[alerts] new cbb 401917557: sent
+[alerts] 4 alert(s) recorded; 49 live cards checked

@@ -1,5 +1,5 @@
 game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,edge,no_edge,hold,saved_at,source,away_score,home_score,result
-2026_13_KC_LA,nfl,"Thursday, December 3",KC,LA,2026-12-04 01:15:00+00:00,-1.5,-3.0,home,-1.5,1.5,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
+2026_13_KC_LA,nfl,"Thursday, December 3",KC,LA,2026-12-04 01:15:00+00:00,-1.5,-3.0,home,-1.5,1.5,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),17.0,10.0,LOSS
 2026_13_DET_ATL,nfl,"Sunday, December 6",DET,ATL,2026-12-06 18:00:00+00:00,5.5,4.8,home,5.5,0.7,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
 2026_13_JAX_CHI,nfl,"Sunday, December 6",JAX,CHI,2026-12-06 18:00:00+00:00,-3.0,-1.5,away,3.0,1.5,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
 2026_13_CIN_CLE,nfl,"Sunday, December 6",CIN,CLE,2026-12-06 18:00:00+00:00,7.0,5.5,home,7.0,1.5,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,

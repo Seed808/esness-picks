@@ -1,6 +1,6 @@
 {
  "failing_since": null,
  "last_alert": null,
- "last_ok": "2026-12-04T01:12:42+00:00",
- "late_alert": null
+ "last_ok": "2026-12-04T04:16:36+00:00",
+ "late_alert": "2026-12-04T04:16:36+00:00"
 }
