@@ -1,0 +1,2 @@
+game_id,lock_hash,voided_at,kickoff_utc,reason,kind,prev_hash,hash
+401869535,155476f5b1d101db3138e6f525d1ad03b689243cc73f81f3ba562a0be3d22a26,2026-12-04T13:39:51+00:00,2026-12-04 23:00:00+00:00,Update before kickoff: newer roster or line,update,,0b1b2e0e6a1be9e31ebd5ce2c5a7ad907214328f8747bc00a593e35f855cb0eb

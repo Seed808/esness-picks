@@ -1,1 +1,1 @@
-[{"at": "2026-12-04T01:08:34+00:00", "event": "locked", "pick": "MRST", "pick_line": -3.5, "market_line": -3.5, "model_line": -4.7, "proj": [76.6, 81.2], "edge": 1.2, "starters": ""}]
+[{"at": "2026-12-04T01:08:34+00:00", "event": "locked", "pick": "MRST", "pick_line": -3.5, "market_line": -3.5, "model_line": -4.7, "proj": [76.6, 81.2], "edge": 1.2, "starters": ""}, {"at": "2026-12-04T13:37:56+00:00", "event": "update", "pick": "MRST", "pick_line": -2.5, "market_line": -2.5, "model_line": -4.3, "proj": [77.1, 81.3], "edge": 1.8, "starters": ""}]

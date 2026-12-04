@@ -1,0 +1,2 @@
+game_id,lock_hash,voided_at,kickoff_utc,reason,kind,prev_hash,hash
+2026_13_DET_ATL,a0d04b3e85f70bbaac149f9b576e6221b905bd04f440f1d8aafe372c61dc9164,2026-12-04T13:38:06+00:00,2026-12-06 18:00:00+00:00,"No edge: model line +4.8 vs market +4.5 (home team), 0.3 points apart, under 0.5",hold,,4bd6fc99ca831074acc8f4cb455143782d6dc7d897f761c39c45db5695e3e500

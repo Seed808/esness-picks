@@ -1,8 +1,8 @@
 game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,edge,no_edge,hold,saved_at,source,away_score,home_score,result
-401892852,nhl,"Thursday, December 3",DAL,SEA,2026-12-04T03:00Z,190.0,0.6,home,0.0,6.9,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401892853,nhl,"Thursday, December 3",UTA,VGK,2026-12-04T03:00Z,-185.0,-0.36,away,0.0,6.7,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
+401892852,nhl,"Thursday, December 3",DAL,SEA,2026-12-04T03:00Z,190.0,0.6,home,0.0,6.9,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),3.0,4.0,WIN
+401892853,nhl,"Thursday, December 3",UTA,VGK,2026-12-04T03:00Z,-185.0,-0.36,away,0.0,6.7,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),1.0,6.0,LOSS
 401892857,nhl,"Friday, December 4",BUF,VAN,2026-12-05T02:00Z,170.0,0.58,home,0.0,5.1,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401892854,nhl,"Thursday, December 3",MIN,LA,2026-12-04 03:00:00+00:00,124.0,0.16,home,0.0,4.6,True,False,2026-12-04T01:08:34+00:00,live,,,
+401892854,nhl,"Thursday, December 3",MIN,LA,2026-12-04 03:00:00+00:00,124.0,0.16,home,0.0,4.6,True,False,2026-12-04T01:08:34+00:00,live,5.0,3.0,LOSS
 401892855,nhl,"Friday, December 4",SJ,NYI,2026-12-05 00:00:00+00:00,150.0,-0.67,away,0.0,0.7,True,False,2026-12-04T01:08:34+00:00,live,,,
 401892856,nhl,"Friday, December 4",CHI,STL,2026-12-05 01:00:00+00:00,225.0,-1.11,away,0.0,1.8,True,False,2026-12-04T01:08:34+00:00,live,,,
 401892858,nhl,"Friday, December 4",SEA,ANA,2026-12-05 03:00:00+00:00,154.0,-0.74,away,0.0,0.6,True,False,2026-12-04T01:08:34+00:00,live,,,
