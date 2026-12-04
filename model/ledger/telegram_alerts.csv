@@ -28,3 +28,37 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-04T04:16:33+00:00,cbb,401920416,new,1,Wagner Seahawks,+27.5,5.8,True
 2026-12-04T04:16:35+00:00,cbb,401917557,new,1,Loyola Marymount Lions,-4.5,3.4,True
 2026-12-04T13:41:06+00:00,cbb,401918951,new,2,Louisville Cardinals,-3.5,6.0,True
+2026-12-04T22:33:25+00:00,cbb,401911043,new,2,Central Michigan Chippewas,+1.5,9.6,True
+2026-12-04T22:33:25+00:00,cbb,401929278,new,2,Drexel Dragons,+1.5,8.1,True
+2026-12-04T22:33:25+00:00,cbb,401919035,new,2,Wichita State Shockers,-5.5,7.8,True
+2026-12-04T22:33:25+00:00,cbb,401920908,new,2,Delaware Blue Hens,+1.5,7.7,True
+2026-12-04T22:33:25+00:00,cbb,401919211,new,2,IU Indianapolis Jaguars,-1.5,7.4,True
+2026-12-04T22:33:25+00:00,cbb,401921760,new,2,Washington Huskies,+1.5,7.2,True
+2026-12-04T22:33:25+00:00,cbb,401911040,new,2,Western Michigan Broncos,-1.5,6.9,True
+2026-12-04T22:33:25+00:00,cbb,401909538,new,2,Rhode Island Rams,+5.5,6.4,True
+2026-12-04T22:33:25+00:00,cbb,401911265,new,2,St. Bonaventure Bonnies,-6.5,6.3,True
+2026-12-04T22:33:25+00:00,cbb,401924899,new,2,New Mexico Lobos,-18.5,6.3,True
+2026-12-04T22:33:25+00:00,cbb,401909508,new,2,DePaul Blue Demons,-7.5,6.2,True
+2026-12-04T22:33:25+00:00,cbb,401909754,new,2,Memphis Tigers,+10.5,6.1,True
+2026-12-04T22:33:25+00:00,cbb,401921805,new,1,App State Mountaineers,+17.5,5.8,True
+2026-12-04T22:33:25+00:00,cbb,401929041,new,1,Lindenwood Lions,-2.5,5.8,True
+2026-12-04T22:33:25+00:00,cbb,401911042,new,1,Buffalo Bulls,+6.5,5.6,True
+2026-12-04T22:33:26+00:00,cbb,401909529,new,1,Marquette Golden Eagles,-6.5,5.1,True
+2026-12-04T22:33:26+00:00,cbb,401920384,new,1,West Virginia Mountaineers,-7.5,4.8,True
+2026-12-04T22:33:26+00:00,cbb,401919023,new,1,Troy Trojans,+1.5,4.2,True
+2026-12-04T22:33:26+00:00,cbb,401909711,new,1,Pittsburgh Panthers,-22.5,4.1,True
+2026-12-04T22:33:26+00:00,cbb,401921011,new,1,Kansas City Roos,+9.5,3.8,True
+2026-12-04T22:33:26+00:00,cbb,401909547,new,1,Cincinnati Bearcats,-5.5,3.8,True
+2026-12-04T22:33:26+00:00,cbb,401913423,new,1,Idaho State Bengals,+2.5,3.7,True
+2026-12-04T22:33:26+00:00,cbb,401909700,new,1,Florida State Seminoles,-9.5,3.5,True
+2026-12-04T22:33:26+00:00,cbb,401919209,new,1,Wright State Raiders,-6.5,3.5,True
+2026-12-04T22:33:26+00:00,cbb,401911314,new,1,Bryant Bulldogs,-1.5,3.4,True
+2026-12-04T22:33:26+00:00,cbb,401925758,new,1,Drake Bulldogs,+25.5,3.4,True
+2026-12-04T22:33:26+00:00,cbb,401919208,new,1,Northern Illinois Huskies,-4.5,3.4,True
+2026-12-04T22:33:26+00:00,cbb,401911823,new,1,Mercer Bears,-5.5,3.3,True
+2026-12-04T22:33:26+00:00,cbb,401909745,new,1,St. John's Red Storm,-2.5,3.1,True
+2026-12-04T22:33:26+00:00,cbb,401919212,new,1,Purdue Fort Wayne Mastodons,-5.5,3.1,True
+2026-12-04T22:33:28+00:00,cbb,401924914,new,1,San Diego State Aztecs,-7.5,3.1,True
+2026-12-04T22:33:29+00:00,nba,401909453,new,1,Memphis Grizzlies,+5.5,2.8,True
+2026-12-04T22:33:31+00:00,nhl,401892859,new,1,Detroit Red Wings,+145,5.0,True
+2026-12-04T22:33:32+00:00,nhl,401892864,new,1,Tampa Bay Lightning,+105,5.1,True
