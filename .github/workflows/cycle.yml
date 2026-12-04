@@ -1,4 +1,5 @@
 name: cycle
+# schedule re-registered Dec 4, 2026 (no scheduled runs had started after the first push)
 # One job every 30 minutes from 5:07 AM to 9:37 PM Hawaii time (15:07-07:37 UTC), paused overnight:
 #   collect lines, injuries and props -> build every board -> grade finished games -> Telegram alerts
 #   -> save the pick ledger -> publish the site.
