@@ -99,3 +99,21 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-05T07:37:29+00:00,cbb,401925051,new,1,UT Rio Grande Valley Vaqueros,-3.5,4.7,True
 2026-12-05T07:37:31+00:00,cbb,401911383,new,1,Charleston Southern Buccaneers,-1.5,4.2,True
 2026-12-05T07:37:32+00:00,cbb,401909557,new,2,UMass Lowell River Hawks,+17.5,7.9,True
+2026-12-05T22:22:14+00:00,ncaaf,health:board_error:2026-12-05,health,,,,,True
+2026-12-05T22:22:14+00:00,nba,health:missing_ratings:2026-12-05,health,,,,,True
+2026-12-05T22:22:15+00:00,cbb,401920311,new,2,Murray State Racers,-8.5,7.5,True
+2026-12-05T22:22:15+00:00,cbb,401929382,new,1,Arkansas State Red Wolves,-10.5,5.5,True
+2026-12-05T22:22:15+00:00,cbb,401920282,new,1,Canisius Golden Griffins,+2.5,5.3,True
+2026-12-05T22:22:15+00:00,cbb,401919009,new,1,Tulane Green Wave,-4.5,5.0,True
+2026-12-05T22:22:15+00:00,cbb,401926785,new,1,Louisiana Tech Bulldogs,+2.5,4.4,True
+2026-12-05T22:22:15+00:00,cbb,401929280,new,1,Saint Joseph's Hawks,+9.5,3.7,True
+2026-12-05T22:22:15+00:00,cbb,401924766,new,1,Merrimack Warriors,-6.5,3.7,True
+2026-12-05T22:22:15+00:00,cbb,401909777,new,1,Purdue Boilermakers,+9.5,3.6,True
+2026-12-05T22:22:15+00:00,cbb,401917561,new,1,Pacific Tigers,+12.5,3.1,True
+2026-12-05T22:22:16+00:00,nba,401909452,flip,0,Detroit Pistons,+5.5,0.6,True
+2026-12-05T22:22:18+00:00,nba,401937097,new,1,Milwaukee Bucks,+3.5,2.8,True
+2026-12-05T22:22:20+00:00,nba,401937099,withdrawn,0,Washington Wizards,+11.5,0.3,True
+2026-12-05T22:22:22+00:00,nba,401937101,new,1,Los Angeles Lakers,-2.5,2.5,True
+2026-12-05T22:22:23+00:00,nba,401937102,new,1,Sacramento Kings,+14.5,3.3,True
+2026-12-05T22:22:25+00:00,cbb,401917380,upgrade,2,UC Santa Barbara Gauchos,-11.5,6.4,True
+2026-12-05T22:22:27+00:00,nhl,401892874,new,1,Chicago Blackhawks,+170,7.8,True

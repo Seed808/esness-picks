@@ -1,27 +1,31 @@
-Sat Dec  5 07:33:54 UTC 2026
+Sat Dec  5 22:17:51 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983        1063       13116          47        2160       14919
+Mem:           15983         917       13230          47        2192       15065
 Swap:           3071           0        3071
 /dev/root       145G   59G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
   "neutral_site": p["neutral_site"].fillna(False).astype(bool),
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:901: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
   cbt = pd.concat([C.backtest(2025, list(range(4, 15))).assign(date="2025"), C.backtest(2026, [3, 4, 5, 6]).assign(date="2026")])
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:560: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
-  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:560: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
-  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:560: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
-  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:560: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
-  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:560: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
-  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:560: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
-  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+Traceback (most recent call last):
+  File "/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py", line 938, in run
+    crp_summ = record_summary(crp, EDGE_TIERS["ncaaf"])
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/core/ledger.py", line 194, in record_summary
+    g = graded[graded["result"].isin(["WIN", "LOSS", "PUSH"])]
+               ~~~~~~^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 4102, in __getitem__
+    indexer = self.columns.get_loc(key)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/indexes/range.py", line 417, in get_loc
+    raise KeyError(key)
+KeyError: 'result'
+[board failed] ncaaf: KeyError: 'result'
+[health] ncaaf: The College football board failed to build (KeyError: 'result'). Its pages show the last good version and its picks are not updating or being graded until this is fixed. Every other sport is unaffected.
+[health] nba: No rating for TBD: those teams are projected as league average.
 {
- "built_at": "2026-12-05T07:33:55+00:00",
+ "built_at": "2026-12-05T22:17:52+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -106,11 +110,11 @@ Swap:           3071           0        3071
  "nfl_live_week": 13,
  "nfl_questionable_active_rate": 0.7037037037037037,
  "nfl_pickbook": {
-  "locked": 0,
-  "updated": 0,
-  "held": 0
+  "locked": 1,
+  "updated": 1,
+  "held": 1
  },
- "nfl_locked_now": 0,
+ "nfl_locked_now": 2,
  "nfl_chain_ok": true,
  "nfl_2026_replay": [
   {
@@ -232,43 +236,10 @@ Swap:           3071           0        3071
    "lined": 1628
   }
  },
- "ncaaf_live_week": 14,
- "ncaaf_2026_replay": [
-  {
-   "label": "All picks",
-   "W": 382,
-   "L": 359,
-   "P": 6,
-   "pct": 0.5155195681511471,
-   "units": -11.7
-  },
-  {
-   "label": "Edge 3.0+",
-   "W": 276,
-   "L": 254,
-   "P": 2,
-   "pct": 0.5207547169811321,
-   "units": -3.1
-  },
-  {
-   "label": "Edge 6.0+",
-   "W": 193,
-   "L": 167,
-   "P": 1,
-   "pct": 0.5361111111111111,
-   "units": 8.5
-  },
-  {
-   "label": "Edge 10.0+",
-   "W": 103,
-   "L": 89,
-   "P": 1,
-   "pct": 0.5364583333333334,
-   "units": 4.6
-  }
+ "ncaaf_live_week": 1,
+ "failed_sports": [
+  "ncaaf"
  ],
- "ncaaf_locked_now": 1,
- "ncaaf_chain_ok": true,
  "nba_backtest": {
   "summary": [
    {
@@ -313,7 +284,7 @@ Swap:           3071           0        3071
    "lined": 1043
   }
  },
- "nba_locked_now": 2,
+ "nba_locked_now": 8,
  "nba_chain_ok": true,
  "cbb_backtest": {
   "accuracy": {
@@ -322,11 +293,12 @@ Swap:           3071           0        3071
    "model_sd": 11.472312742700403
   }
  },
- "cbb_locked_now": 20,
+ "cbb_locked_now": 52,
  "cbb_chain_ok": true,
  "cbb_live": true,
- "nhl_locked_now": 1,
+ "nhl_locked_now": 2,
  "nhl_chain_ok": true,
  "nhl_live": true
 }
 exit code: 0
+board failed: ncaaf, keeping its last published pages
