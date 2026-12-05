@@ -62,3 +62,34 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-04T22:33:29+00:00,nba,401909453,new,1,Memphis Grizzlies,+5.5,2.8,True
 2026-12-04T22:33:31+00:00,nhl,401892859,new,1,Detroit Red Wings,+145,5.0,True
 2026-12-04T22:33:32+00:00,nhl,401892864,new,1,Tampa Bay Lightning,+105,5.1,True
+2026-12-05T03:53:08+00:00,cbb,401924956,new,2,Houston Christian Huskies,+10.5,7.8,True
+2026-12-05T03:53:08+00:00,cbb,401911824,new,2,Tennessee Tech Golden Eagles,-8.5,7.7,True
+2026-12-05T03:53:08+00:00,cbb,401913425,new,2,Southern Utah Thunderbirds,-3.5,7.5,True
+2026-12-05T03:53:08+00:00,cbb,401920851,new,2,St. Thomas Tommies,-8.5,7.1,True
+2026-12-05T03:53:08+00:00,cbb,401918981,new,2,Radford Highlanders,+2.5,6.5,True
+2026-12-05T03:53:08+00:00,cbb,401920744,new,2,Campbell Fighting Camels,-11.5,6.4,True
+2026-12-05T03:53:08+00:00,cbb,401911709,new,2,Tennessee State Tigers,-18.5,6.4,True
+2026-12-05T03:53:08+00:00,cbb,401922286,new,1,North Carolina Central Eagles,-1.5,5.8,True
+2026-12-05T03:53:08+00:00,cbb,401917560,new,1,Wyoming Cowboys,-9.5,5.7,True
+2026-12-05T03:53:08+00:00,cbb,401917380,new,1,UC Santa Barbara Gauchos,-12.5,5.5,True
+2026-12-05T03:53:08+00:00,cbb,401929279,new,1,Pennsylvania Quakers,+1.5,5.2,True
+2026-12-05T03:53:08+00:00,cbb,401917385,new,1,Cal State Bakersfield Roadrunners,-1.5,4.6,True
+2026-12-05T03:53:08+00:00,cbb,401925015,new,1,Lamar Cardinals,-13.5,4.3,True
+2026-12-05T03:53:08+00:00,cbb,401921160,new,1,Maryland Eastern Shore Hawks,+5.5,4.2,True
+2026-12-05T03:53:08+00:00,cbb,401921089,new,1,Delaware State Hornets,+3.5,4.2,True
+2026-12-05T03:53:10+00:00,cbb,401913422,new,1,Portland State Vikings,-6.5,4.2,True
+2026-12-05T03:53:10+00:00,cbb,401917956,new,1,Austin Peay Governors,-1.5,4.2,True
+2026-12-05T03:53:10+00:00,cbb,401917381,new,1,Cal State Fullerton Titans,-8.5,3.9,True
+2026-12-05T03:53:10+00:00,cbb,401919739,new,1,Illinois State Redbirds,-14.5,3.8,True
+2026-12-05T03:53:10+00:00,cbb,401926759,new,1,Lehigh Mountain Hawks,-1.5,3.7,True
+2026-12-05T03:53:10+00:00,cbb,401925712,new,1,Winthrop Eagles,+4.5,3.6,True
+2026-12-05T03:53:10+00:00,cbb,401926147,new,1,Denver Pioneers,+1.5,3.6,True
+2026-12-05T03:53:10+00:00,cbb,401929193,new,1,Oregon State Beavers,-16.5,3.6,True
+2026-12-05T03:53:10+00:00,cbb,401921724,new,1,Stetson Hatters,+36.5,3.5,True
+2026-12-05T03:53:10+00:00,cbb,401917970,new,1,South Dakota State Jackrabbits,+2.5,3.5,True
+2026-12-05T03:53:10+00:00,cbb,401925704,new,1,Texas State Bobcats,+22.5,3.4,True
+2026-12-05T03:53:10+00:00,cbb,401929290,new,1,Howard Bison,-7.5,3.2,True
+2026-12-05T03:53:10+00:00,cbb,401911944,new,1,UL Monroe Warhawks,+6.5,3.1,True
+2026-12-05T03:53:10+00:00,cbb,401913421,new,1,Eastern Washington Eagles,-1.5,3.0,True
+2026-12-05T03:53:12+00:00,nba,401937098,new,1,Orlando Magic,+3.5,3.5,True
+2026-12-05T03:53:14+00:00,cbb,401929041,upgrade,2,Lindenwood Lions,-1.5,6.8,True

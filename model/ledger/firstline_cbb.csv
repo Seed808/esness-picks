@@ -4,28 +4,28 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401917375,cbb,"Thursday, December 3",UVU,LBSU,2026-12-04T03:00Z,6.5,3.3,home,6.5,3.2,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),68.0,80.0,WIN
 401917374,cbb,"Thursday, December 3",SAC,CSUF,2026-12-04T03:00Z,-6.5,-14.2,home,-6.5,7.7,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),84.0,94.0,WIN
 401913416,cbb,"Thursday, December 3",EWU,PRST,2026-12-04T03:00Z,-5.5,-12.1,home,-5.5,6.6,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),71.0,86.0,WIN
-401920925,cbb,"Friday, December 4",MSM,NIA,2026-12-04T23:30Z,-2.5,-4.3,home,-2.5,1.8,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401913532,cbb,"Friday, December 4",CONN,ILL,2026-12-05T00:00Z,-4.5,-13.4,home,-4.5,8.9,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401924812,cbb,"Friday, December 4",MRMK,SIE,2026-12-05T00:00Z,-4.5,-5.9,home,-4.5,1.4,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401924797,cbb,"Friday, December 4",SHU,MRST,2026-12-05T00:00Z,-3.5,-4.7,home,-3.5,1.2,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401924765,cbb,"Friday, December 4",MAN,FAIR,2026-12-05T00:00Z,-8.5,-5.5,away,8.5,3.0,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401920281,cbb,"Friday, December 4",RID,CAN,2026-12-05T00:00Z,-2.5,-6.2,home,-2.5,3.7,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401909801,cbb,"Friday, December 4",KSU,HALL,2026-12-05T00:00Z,-9.5,-16.6,home,-9.5,7.1,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401925832,cbb,"Friday, December 4",BRAD,UNT,2026-12-05T01:00Z,-9.5,-7.5,away,9.5,2.0,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401921099,cbb,"Friday, December 4",SHSU,RICE,2026-12-05T01:00Z,1.5,2.9,away,-1.5,1.4,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
+401920925,cbb,"Friday, December 4",MSM,NIA,2026-12-04T23:30Z,-2.5,-4.3,home,-2.5,1.8,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),64.0,71.0,WIN
+401913532,cbb,"Friday, December 4",CONN,ILL,2026-12-05T00:00Z,-4.5,-13.4,home,-4.5,8.9,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),68.0,90.0,WIN
+401924812,cbb,"Friday, December 4",MRMK,SIE,2026-12-05T00:00Z,-4.5,-5.9,home,-4.5,1.4,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),75.0,78.0,LOSS
+401924797,cbb,"Friday, December 4",SHU,MRST,2026-12-05T00:00Z,-3.5,-4.7,home,-3.5,1.2,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),63.0,54.0,LOSS
+401924765,cbb,"Friday, December 4",MAN,FAIR,2026-12-05T00:00Z,-8.5,-5.5,away,8.5,3.0,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),70.0,81.0,LOSS
+401920281,cbb,"Friday, December 4",RID,CAN,2026-12-05T00:00Z,-2.5,-6.2,home,-2.5,3.7,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),70.0,59.0,LOSS
+401909801,cbb,"Friday, December 4",KSU,HALL,2026-12-05T00:00Z,-9.5,-16.6,home,-9.5,7.1,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),57.0,72.0,WIN
+401925832,cbb,"Friday, December 4",BRAD,UNT,2026-12-05T01:00Z,-9.5,-7.5,away,9.5,2.0,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),49.0,76.0,LOSS
+401921099,cbb,"Friday, December 4",SHSU,RICE,2026-12-05T01:00Z,1.5,2.9,away,-1.5,1.4,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),71.0,79.0,LOSS
 401917557,cbb,"Friday, December 4",HAW,LMU,2026-12-05T03:00Z,-5.5,-7.9,home,-5.5,2.4,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
 401913418,cbb,"Thursday, December 3",IDST,SUU,2026-12-04 01:30:00+00:00,-2.5,-2.2,away,2.5,0.3,True,False,2026-12-04T01:08:34+00:00,live,86.0,70.0,WIN
 401917379,cbb,"Thursday, December 3",CP,CSUN,2026-12-04 03:00:00+00:00,-3.5,-3.9,home,-3.5,0.4,True,False,2026-12-04T01:08:34+00:00,live,92.0,96.0,WIN
 401917376,cbb,"Thursday, December 3",UCR,UCI,2026-12-04 03:00:00+00:00,-8.5,-8.5,away,8.5,0.0,True,False,2026-12-04T01:08:34+00:00,live,78.0,87.0,LOSS
 401917377,cbb,"Thursday, December 3",CBU,UCSD,2026-12-04 03:30:00+00:00,-12.5,-12.3,away,12.5,0.2,True,False,2026-12-04T01:08:34+00:00,live,83.0,77.0,WIN
-401909569,cbb,"Friday, December 4",HARV,DUKE,2026-12-05 00:00:00+00:00,-32.5,-32.5,home,-32.5,0.0,True,False,2026-12-04T01:08:34+00:00,live,,,
-401921193,cbb,"Friday, December 4",QUIN,IONA,2026-12-05 00:00:00+00:00,-3.5,-3.5,home,-3.5,0.0,True,False,2026-12-04T01:08:34+00:00,live,,,
-401911708,cbb,"Friday, December 4",GRAM,TNST,2026-12-04 22:00:00+00:00,-7.5,0.2,away,7.5,7.7,False,False,2026-12-04T04:13:01+00:00,live,,,
-401924706,cbb,"Friday, December 4",COLU,NHVN,2026-12-04 23:00:00+00:00,8.5,3.7,home,8.5,4.8,False,False,2026-12-04T04:13:01+00:00,live,,,
-401911314,cbb,"Friday, December 4",BRWN,BRY,2026-12-04 23:00:00+00:00,-2.5,-4.8,home,-2.5,2.3,False,False,2026-12-04T04:13:01+00:00,live,,,
-401920416,cbb,"Friday, December 4",WAG,HPU,2026-12-05 00:00:00+00:00,-27.5,-21.7,away,27.5,5.8,False,False,2026-12-04T04:13:01+00:00,live,,,
-401919763,cbb,"Friday, December 4",LAF,FDU,2026-12-05 00:00:00+00:00,1.5,1.7,away,-1.5,0.2,True,False,2026-12-04T04:13:01+00:00,live,,,
-401925899,cbb,"Friday, December 4",FAMU,NORF,2026-12-05 01:30:00+00:00,-6.5,-6.8,home,-6.5,0.3,True,False,2026-12-04T04:13:01+00:00,live,,,
+401909569,cbb,"Friday, December 4",HARV,DUKE,2026-12-05 00:00:00+00:00,-32.5,-32.5,home,-32.5,0.0,True,False,2026-12-04T01:08:34+00:00,live,46.0,78.0,LOSS
+401921193,cbb,"Friday, December 4",QUIN,IONA,2026-12-05 00:00:00+00:00,-3.5,-3.5,home,-3.5,0.0,True,False,2026-12-04T01:08:34+00:00,live,82.0,86.0,WIN
+401911708,cbb,"Friday, December 4",GRAM,TNST,2026-12-04 22:00:00+00:00,-7.5,0.2,away,7.5,7.7,False,False,2026-12-04T04:13:01+00:00,live,56.0,64.0,LOSS
+401924706,cbb,"Friday, December 4",COLU,NHVN,2026-12-04 23:00:00+00:00,8.5,3.7,home,8.5,4.8,False,False,2026-12-04T04:13:01+00:00,live,79.0,64.0,LOSS
+401911314,cbb,"Friday, December 4",BRWN,BRY,2026-12-04 23:00:00+00:00,-2.5,-4.8,home,-2.5,2.3,False,False,2026-12-04T04:13:01+00:00,live,67.0,64.0,LOSS
+401920416,cbb,"Friday, December 4",WAG,HPU,2026-12-05 00:00:00+00:00,-27.5,-21.7,away,27.5,5.8,False,False,2026-12-04T04:13:01+00:00,live,46.0,79.0,LOSS
+401919763,cbb,"Friday, December 4",LAF,FDU,2026-12-05 00:00:00+00:00,1.5,1.7,away,-1.5,0.2,True,False,2026-12-04T04:13:01+00:00,live,74.0,78.0,LOSS
+401925899,cbb,"Friday, December 4",FAMU,NORF,2026-12-05 01:30:00+00:00,-6.5,-6.8,home,-6.5,0.3,True,False,2026-12-04T04:13:01+00:00,live,59.0,70.0,WIN
 401909745,cbb,"Saturday, December 5",ARIZ,SJU,2026-12-05 17:00:00+00:00,-3.5,-5.6,home,-3.5,2.1,False,False,2026-12-04T13:37:56+00:00,live,,,
 401918951,cbb,"Saturday, December 5",LOU,MICH,2026-12-05 17:00:00+00:00,3.5,9.5,away,-3.5,6.0,False,False,2026-12-04T13:37:56+00:00,live,,,
 401909497,cbb,"Saturday, December 5",NEB,CREI,2026-12-05 18:00:00+00:00,1.5,-1.0,home,1.5,2.5,False,False,2026-12-04T13:37:56+00:00,live,,,
@@ -89,3 +89,50 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401911474,cbb,"Saturday, December 5",SEA,SJSU,2026-12-06 02:00:00+00:00,2.5,1.9,home,2.5,0.6,False,False,2026-12-04T22:28:37+00:00,live,,,
 401917384,cbb,"Saturday, December 5",UCSD,UCI,2026-12-06 03:00:00+00:00,-7.5,-18.7,home,-7.5,11.2,False,False,2026-12-04T22:28:37+00:00,live,,,
 401909765,cbb,"Saturday, December 5",CSU,COLO,2026-12-06 03:00:00+00:00,-4.5,-5.9,home,-4.5,1.4,False,False,2026-12-04T22:28:37+00:00,live,,,
+401923308,cbb,"Saturday, December 5",STBK,ME,2026-12-05 18:00:00+00:00,5.5,6.3,away,-5.5,0.8,False,False,2026-12-05T03:50:01+00:00,live,,,
+401919852,cbb,"Saturday, December 5",HC,STO,2026-12-05 18:00:00+00:00,-7.5,-10.0,home,-7.5,2.5,False,False,2026-12-05T03:50:01+00:00,live,,,
+401911397,cbb,"Saturday, December 5",QUC,GWEB,2026-12-05 18:00:00+00:00,9.5,8.0,home,9.5,1.5,False,False,2026-12-05T03:50:01+00:00,live,,,
+401926759,cbb,"Saturday, December 5",MONM,LEH,2026-12-05 19:00:00+00:00,-1.5,-5.2,home,-1.5,3.7,False,False,2026-12-05T03:50:01+00:00,live,,,
+401922286,cbb,"Saturday, December 5",UPST,NCCU,2026-12-05 19:00:00+00:00,-1.5,-7.3,home,-1.5,5.8,False,False,2026-12-05T03:50:01+00:00,live,,,
+401921160,cbb,"Saturday, December 5",NCAT,UMES,2026-12-05 19:00:00+00:00,5.5,1.3,home,5.5,4.2,False,False,2026-12-05T03:50:01+00:00,live,,,
+401921109,cbb,"Saturday, December 5",EIU,BELL,2026-12-05 19:00:00+00:00,-10.5,-10.1,away,10.5,0.4,True,False,2026-12-05T03:50:01+00:00,live,,,
+401921089,cbb,"Saturday, December 5",UMBC,DSU,2026-12-05 19:00:00+00:00,3.5,-0.7,home,3.5,4.2,False,False,2026-12-05T03:50:01+00:00,live,,,
+401920967,cbb,"Saturday, December 5",PRES,MORE,2026-12-05 19:00:00+00:00,3.5,5.6,away,-3.5,2.1,False,False,2026-12-05T03:50:01+00:00,live,,,
+401920851,cbb,"Saturday, December 5",STMN,BUCK,2026-12-05 19:00:00+00:00,8.5,15.6,away,-8.5,7.1,False,False,2026-12-05T03:50:01+00:00,live,,,
+401920820,cbb,"Saturday, December 5",UIW,SELA,2026-12-05 19:00:00+00:00,-6.5,-4.6,away,6.5,1.9,False,False,2026-12-05T03:50:01+00:00,live,,,
+401920777,cbb,"Saturday, December 5",COR,COLG,2026-12-05 19:00:00+00:00,-5.5,-4.7,away,5.5,0.8,False,False,2026-12-05T03:50:01+00:00,live,,,
+401920744,cbb,"Saturday, December 5",NORF,CAM,2026-12-05 19:00:00+00:00,-11.5,-17.9,home,-11.5,6.4,False,False,2026-12-05T03:50:01+00:00,live,,,
+401919831,cbb,"Saturday, December 5",MERC,MORG,2026-12-05 19:00:00+00:00,3.5,5.4,away,-3.5,1.9,False,False,2026-12-05T03:50:01+00:00,live,,,
+401919811,cbb,"Saturday, December 5",LIU,GW,2026-12-05 19:00:00+00:00,-21.5,-23.8,home,-21.5,2.3,False,False,2026-12-05T03:50:01+00:00,live,,,
+401919739,cbb,"Saturday, December 5",ILST,CHST,2026-12-05 19:00:00+00:00,14.5,18.3,away,-14.5,3.8,False,False,2026-12-05T03:50:01+00:00,live,,,
+401918981,cbb,"Saturday, December 5",RAD,ECU,2026-12-05 19:00:00+00:00,-2.5,4.0,away,2.5,6.5,False,False,2026-12-05T03:50:01+00:00,live,,,
+401928362,cbb,"Saturday, December 5",SOU,FRES,2026-12-05 19:30:00+00:00,-11.5,-9.1,away,11.5,2.4,False,False,2026-12-05T03:50:01+00:00,live,,,
+401925712,cbb,"Saturday, December 5",WIN,CCU,2026-12-05 20:00:00+00:00,-4.5,-0.9,away,4.5,3.6,False,False,2026-12-05T03:50:01+00:00,live,,,
+401920881,cbb,"Saturday, December 5",FIU,JAX,2026-12-05 20:00:00+00:00,4.5,5.0,away,-4.5,0.5,False,False,2026-12-05T03:50:01+00:00,live,,,
+401926147,cbb,"Saturday, December 5",DEN,SIUE,2026-12-05 21:00:00+00:00,-1.5,2.1,away,1.5,3.6,False,False,2026-12-05T03:50:01+00:00,live,,,
+401925069,cbb,"Saturday, December 5",AMCC,NICH,2026-12-05 21:00:00+00:00,1.5,3.4,away,-1.5,1.9,False,False,2026-12-05T03:50:01+00:00,live,,,
+401917560,cbb,"Saturday, December 5",USD,WYO,2026-12-05 21:00:00+00:00,-9.5,-15.2,home,-9.5,5.7,False,False,2026-12-05T03:50:01+00:00,live,,,
+401917382,cbb,"Saturday, December 5",SAC,UVU,2026-12-05 21:00:00+00:00,-7.5,-7.5,away,7.5,0.0,True,False,2026-12-05T03:50:01+00:00,live,,,
+401911536,cbb,"Saturday, December 5",UND,UTEP,2026-12-05 21:00:00+00:00,-12.5,-11.0,away,12.5,1.5,False,False,2026-12-05T03:50:01+00:00,live,,,
+401923403,cbb,"Saturday, December 5",UNH,BU,2026-12-05 21:30:00+00:00,-9.5,-7.2,away,9.5,2.3,False,False,2026-12-05T03:50:01+00:00,live,,,
+401929279,cbb,"Saturday, December 5",TEM,PENN,2026-12-05 21:45:00+00:00,1.5,-3.7,home,1.5,5.2,False,False,2026-12-05T03:50:01+00:00,live,,,
+401921724,cbb,"Saturday, December 5",STET,MIA,2026-12-05 22:00:00+00:00,-36.5,-33.0,away,36.5,3.5,False,False,2026-12-05T03:50:01+00:00,live,,,
+401924956,cbb,"Saturday, December 5",HCU,MCN,2026-12-05 22:00:00+00:00,-10.5,-2.7,away,10.5,7.8,False,False,2026-12-05T03:50:01+00:00,live,,,
+401917385,cbb,"Saturday, December 5",CSUN,CSUB,2026-12-05 22:00:00+00:00,-1.5,-6.1,home,-1.5,4.6,False,False,2026-12-05T03:50:01+00:00,live,,,
+401913422,cbb,"Saturday, December 5",IDHO,PRST,2026-12-05 22:00:00+00:00,-6.5,-10.7,home,-6.5,4.2,False,False,2026-12-05T03:50:01+00:00,live,,,
+401911824,cbb,"Saturday, December 5",SAM,TNTC,2026-12-05 22:00:00+00:00,-8.5,-16.2,home,-8.5,7.7,False,False,2026-12-05T03:50:01+00:00,live,,,
+401925704,cbb,"Saturday, December 5",TXST,HOU,2026-12-05 22:30:00+00:00,-22.5,-19.1,away,22.5,3.4,False,False,2026-12-05T03:50:01+00:00,live,,,
+401917956,cbb,"Saturday, December 5",KENN,APSU,2026-12-05 22:30:00+00:00,-1.5,-5.7,home,-1.5,4.2,False,False,2026-12-05T03:50:01+00:00,live,,,
+401911709,cbb,"Saturday, December 5",TNST,FAMU,2026-12-05 23:00:00+00:00,18.5,24.9,away,-18.5,6.4,False,False,2026-12-05T03:50:01+00:00,live,,,
+401911039,cbb,"Saturday, December 5",KENT,TOL,2026-12-05 23:00:00+00:00,-2.5,-3.3,home,-2.5,0.8,False,False,2026-12-05T03:50:01+00:00,live,,,
+401922033,cbb,"Saturday, December 5",MONT,USU,2026-12-05 23:30:00+00:00,-25.5,-26.1,home,-25.5,0.6,False,False,2026-12-05T03:50:01+00:00,live,,,
+401926865,cbb,"Saturday, December 5",VAL,UNCW,2026-12-06 00:00:00+00:00,-5.5,-6.8,home,-5.5,1.3,False,False,2026-12-05T03:50:01+00:00,live,,,
+401925015,cbb,"Saturday, December 5",NWST,LAM,2026-12-06 00:00:00+00:00,-13.5,-17.8,home,-13.5,4.3,False,False,2026-12-05T03:50:01+00:00,live,,,
+401920861,cbb,"Saturday, December 5",BCU,MRSH,2026-12-06 00:00:00+00:00,-6.5,-6.2,away,6.5,0.3,True,False,2026-12-05T03:50:01+00:00,live,,,
+401917970,cbb,"Saturday, December 5",SDST,ACU,2026-12-06 00:00:00+00:00,-2.5,1.0,away,2.5,3.5,False,False,2026-12-05T03:50:01+00:00,live,,,
+401912234,cbb,"Saturday, December 5",ARMY,UALB,2026-12-06 00:00:00+00:00,-3.5,-1.4,away,3.5,2.1,False,False,2026-12-05T03:50:01+00:00,live,,,
+401920985,cbb,"Saturday, December 5",ETAM,SFA,2026-12-06 01:00:00+00:00,-11.5,-14.3,home,-11.5,2.8,False,False,2026-12-05T03:50:01+00:00,live,,,
+401917559,cbb,"Saturday, December 5",FGCU,PEPP,2026-12-06 01:00:00+00:00,-8.5,-7.6,away,8.5,0.9,False,False,2026-12-05T03:50:01+00:00,live,,,
+401929290,cbb,"Saturday, December 5",HAMP,HOW,2026-12-06 01:30:00+00:00,-7.5,-10.7,home,-7.5,3.2,False,False,2026-12-05T03:50:01+00:00,live,,,
+401913425,cbb,"Saturday, December 5",WEB,SUU,2026-12-06 01:30:00+00:00,-3.5,-11.0,home,-3.5,7.5,False,False,2026-12-05T03:50:01+00:00,live,,,
+401917380,cbb,"Saturday, December 5",CP,UCSB,2026-12-06 02:00:00+00:00,-12.5,-18.0,home,-12.5,5.5,False,False,2026-12-05T03:50:01+00:00,live,,,
