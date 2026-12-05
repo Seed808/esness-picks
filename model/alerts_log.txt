@@ -1,5 +1,7 @@
-[alerts] digest cbb part 1: 15 plays sent
-[alerts] digest cbb part 2: 14 plays sent
-[alerts] new nba 401937098: sent
-[alerts] upgrade cbb 401929041: sent
-[alerts] 31 alert(s) recorded; 149 live cards checked
+[alerts] new nba 401937099: sent
+[alerts] new cbb 401919811: sent
+[alerts] upgrade cbb 401929279: sent
+[alerts] new cbb 401925051: sent
+[alerts] new cbb 401911383: sent
+[alerts] new cbb 401909557: sent
+[alerts] 6 alert(s) recorded; 152 live cards checked

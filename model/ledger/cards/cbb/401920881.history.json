@@ -1,1 +1,1 @@
-[{"at": "2026-12-05T03:50:01+00:00", "event": "locked", "pick": "FIU", "pick_line": -4.5, "market_line": 4.5, "model_line": 5.0, "proj": [80.4, 75.3], "edge": 0.5, "starters": ""}]
+[{"at": "2026-12-05T03:50:01+00:00", "event": "locked", "pick": "FIU", "pick_line": -4.5, "market_line": 4.5, "model_line": 5.0, "proj": [80.4, 75.3], "edge": 0.5, "starters": ""}, {"at": "2026-12-05T07:33:55+00:00", "event": "update", "pick": "FIU", "pick_line": -3.5, "market_line": 3.5, "model_line": 5.0, "proj": [80.4, 75.3], "edge": 1.5, "starters": ""}]

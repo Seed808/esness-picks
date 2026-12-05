@@ -93,3 +93,9 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-05T03:53:10+00:00,cbb,401913421,new,1,Eastern Washington Eagles,-1.5,3.0,True
 2026-12-05T03:53:12+00:00,nba,401937098,new,1,Orlando Magic,+3.5,3.5,True
 2026-12-05T03:53:14+00:00,cbb,401929041,upgrade,2,Lindenwood Lions,-1.5,6.8,True
+2026-12-05T07:37:25+00:00,nba,401937099,new,1,Washington Wizards,+12.5,3.3,True
+2026-12-05T07:37:26+00:00,cbb,401919811,new,1,George Washington Revolutionaries,-20.5,3.3,True
+2026-12-05T07:37:28+00:00,cbb,401929279,upgrade,2,Pennsylvania Quakers,+2.5,6.2,True
+2026-12-05T07:37:29+00:00,cbb,401925051,new,1,UT Rio Grande Valley Vaqueros,-3.5,4.7,True
+2026-12-05T07:37:31+00:00,cbb,401911383,new,1,Charleston Southern Buccaneers,-1.5,4.2,True
+2026-12-05T07:37:32+00:00,cbb,401909557,new,2,UMass Lowell River Hawks,+17.5,7.9,True

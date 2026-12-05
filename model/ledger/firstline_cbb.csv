@@ -13,7 +13,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909801,cbb,"Friday, December 4",KSU,HALL,2026-12-05T00:00Z,-9.5,-16.6,home,-9.5,7.1,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),57.0,72.0,WIN
 401925832,cbb,"Friday, December 4",BRAD,UNT,2026-12-05T01:00Z,-9.5,-7.5,away,9.5,2.0,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),49.0,76.0,LOSS
 401921099,cbb,"Friday, December 4",SHSU,RICE,2026-12-05T01:00Z,1.5,2.9,away,-1.5,1.4,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),71.0,79.0,LOSS
-401917557,cbb,"Friday, December 4",HAW,LMU,2026-12-05T03:00Z,-5.5,-7.9,home,-5.5,2.4,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
+401917557,cbb,"Friday, December 4",HAW,LMU,2026-12-05T03:00Z,-5.5,-7.9,home,-5.5,2.4,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),61.0,56.0,LOSS
 401913418,cbb,"Thursday, December 3",IDST,SUU,2026-12-04 01:30:00+00:00,-2.5,-2.2,away,2.5,0.3,True,False,2026-12-04T01:08:34+00:00,live,86.0,70.0,WIN
 401917379,cbb,"Thursday, December 3",CP,CSUN,2026-12-04 03:00:00+00:00,-3.5,-3.9,home,-3.5,0.4,True,False,2026-12-04T01:08:34+00:00,live,92.0,96.0,WIN
 401917376,cbb,"Thursday, December 3",UCR,UCI,2026-12-04 03:00:00+00:00,-8.5,-8.5,away,8.5,0.0,True,False,2026-12-04T01:08:34+00:00,live,78.0,87.0,LOSS
@@ -136,3 +136,6 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401929290,cbb,"Saturday, December 5",HAMP,HOW,2026-12-06 01:30:00+00:00,-7.5,-10.7,home,-7.5,3.2,False,False,2026-12-05T03:50:01+00:00,live,,,
 401913425,cbb,"Saturday, December 5",WEB,SUU,2026-12-06 01:30:00+00:00,-3.5,-11.0,home,-3.5,7.5,False,False,2026-12-05T03:50:01+00:00,live,,,
 401917380,cbb,"Saturday, December 5",CP,UCSB,2026-12-06 02:00:00+00:00,-12.5,-18.0,home,-12.5,5.5,False,False,2026-12-05T03:50:01+00:00,live,,,
+401925051,cbb,"Saturday, December 5",RGV,NOLA,2026-12-05 23:00:00+00:00,3.5,8.2,away,-3.5,4.7,False,False,2026-12-05T07:33:55+00:00,live,,,
+401911383,cbb,"Saturday, December 5",CHSO,SCST,2026-12-06 00:00:00+00:00,1.5,5.7,away,-1.5,4.2,False,False,2026-12-05T07:33:55+00:00,live,,,
+401909557,cbb,"Saturday, December 5",UML,BC,2026-12-06 00:00:00+00:00,-17.5,-9.6,away,17.5,7.9,False,False,2026-12-05T07:33:55+00:00,live,,,

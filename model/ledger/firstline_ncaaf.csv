@@ -1,9 +1,9 @@
 game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,edge,no_edge,hold,saved_at,source,away_score,home_score,result
 401869535,ncaaf,"Friday, December 4",Jacksonville State,Liberty,2026-12-04 23:00:00+00:00,-12.5,-18.9,home,-12.5,6.4,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),20.0,17.0,LOSS
 401869546,ncaaf,"Friday, December 4",Louisiana Tech,Georgia Southern,2026-12-05 00:00:00+00:00,-3.0,-8.8,home,-3.0,5.8,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),17.0,41.0,WIN
-401869533,ncaaf,"Friday, December 4",Texas Tech,Utah,2026-12-05 01:00:00+00:00,-2.5,-3.3,home,-2.5,0.8,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401869542,ncaaf,"Friday, December 4",San Diego State,Boise State,2026-12-05 01:00:00+00:00,-17.5,-21.5,home,-17.5,4.0,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
-401874049,ncaaf,"Friday, December 4",North Dakota State,New Mexico,2026-12-05 02:00:00+00:00,-9.5,-11.0,home,-9.5,1.5,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
+401869533,ncaaf,"Friday, December 4",Texas Tech,Utah,2026-12-05 01:00:00+00:00,-2.5,-3.3,home,-2.5,0.8,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),33.0,34.0,LOSS
+401869542,ncaaf,"Friday, December 4",San Diego State,Boise State,2026-12-05 01:00:00+00:00,-17.5,-21.5,home,-17.5,4.0,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),17.0,28.0,LOSS
+401874049,ncaaf,"Friday, December 4",North Dakota State,New Mexico,2026-12-05 02:00:00+00:00,-9.5,-11.0,home,-9.5,1.5,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),27.0,30.0,LOSS
 401869536,ncaaf,"Saturday, December 5",Toledo,Buffalo,2026-12-05 17:00:00+00:00,7.5,12.1,away,-7.5,4.6,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
 401869545,ncaaf,"Saturday, December 5",Texas,Georgia,2026-12-05 21:00:00+00:00,-7.5,-10.6,home,-7.5,3.1,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
 401869534,ncaaf,"Saturday, December 5",UCLA,Indiana,2026-12-06 01:00:00+00:00,-14.0,8.7,away,14.0,22.7,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
