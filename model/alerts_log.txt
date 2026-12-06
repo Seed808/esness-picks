@@ -1,3 +1,2 @@
-[alerts] digest cbb part 1: 7 plays sent
-[alerts] upgrade cbb 401920282: sent
-[alerts] 8 alert(s) recorded; 67 live cards checked
+[alerts] new cbb 401925868: sent
+[alerts] 1 alert(s) recorded; 64 live cards checked

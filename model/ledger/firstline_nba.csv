@@ -3,7 +3,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909450,nba,"Friday, December 4",PHI,ATL,2026-12-05T00:00Z,1.5,-1.8,home,1.5,3.3,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),98.0,107.0,WIN
 401909451,nba,"Friday, December 4",SA,DAL,2026-12-05T02:30Z,8.5,6.3,home,8.5,2.2,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),129.0,122.0,WIN
 401909452,nba,"Saturday, December 5",BOS,DET,2026-12-06T00:30Z,2.5,5.5,away,-2.5,3.0,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),117.0,103.0,WIN
-401909453,nba,"Saturday, December 5",MEM,POR,2026-12-06T03:00Z,-4.5,-2.7,away,4.5,1.8,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),,,
+401909453,nba,"Saturday, December 5",MEM,POR,2026-12-06T03:00Z,-4.5,-2.7,away,4.5,1.8,False,False,2026-12-04T01:08:34+00:00,backfill (first locked version),102.0,88.0,WIN
 401937096,nba,"Sunday, December 6",PHX,HOU,2026-12-06 20:30:00+00:00,-8.5,-10.5,home,-8.5,2.0,False,False,2026-12-05T03:50:01+00:00,live,,,
 401937098,nba,"Sunday, December 6",ORL,CLE,2026-12-06 23:00:00+00:00,-3.5,-0.0,away,3.5,3.5,False,False,2026-12-05T03:50:01+00:00,live,,,
 401937101,nba,"Sunday, December 6",LAL,OKC,2026-12-07 00:00:00+00:00,2.5,4.5,away,-2.5,2.0,False,False,2026-12-05T03:50:01+00:00,live,,,

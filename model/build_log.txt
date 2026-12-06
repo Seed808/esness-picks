@@ -1,7 +1,7 @@
-Sun Dec  6 03:29:11 UTC 2026
+Sun Dec  6 07:21:06 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983         901       13264          46        2173       15081
+Mem:           15983        1083       13082          47        2173       14899
 Swap:           3071           0        3071
 /dev/root       145G   59G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
@@ -23,9 +23,8 @@ Traceback (most recent call last):
 KeyError: 'result'
 [board failed] ncaaf: KeyError: 'result'
 [health] ncaaf: The College football board failed to build (KeyError: 'result'). Its pages show the last good version and its picks are not updating or being graded until this is fixed. Every other sport is unaffected.
-[health] nba: No rating for TBD: those teams are projected as league average.
 {
- "built_at": "2026-12-06T03:29:12+00:00",
+ "built_at": "2026-12-06T07:21:07+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -108,7 +107,7 @@ KeyError: 'result'
   }
  },
  "nfl_live_week": 13,
- "nfl_questionable_active_rate": 0.7037037037037037,
+ "nfl_questionable_active_rate": 0.7041484716157205,
  "nfl_pickbook": {
   "locked": 0,
   "updated": 0,
@@ -284,7 +283,7 @@ KeyError: 'result'
    "lined": 1043
   }
  },
- "nba_locked_now": 4,
+ "nba_locked_now": 2,
  "nba_chain_ok": true,
  "cbb_backtest": {
   "accuracy": {
@@ -293,7 +292,7 @@ KeyError: 'result'
    "model_sd": 11.472312742700403
   }
  },
- "cbb_locked_now": 16,
+ "cbb_locked_now": 8,
  "cbb_chain_ok": true,
  "cbb_live": true,
  "nhl_locked_now": 1,
