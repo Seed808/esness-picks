@@ -131,3 +131,6 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-06T16:40:27+00:00,nba,401937080,new,1,Memphis Grizzlies,+6.5,4.9,True
 2026-12-06T16:40:28+00:00,cbb,401924878,new,1,Sacred Heart Pioneers,+1.5,4.6,True
 2026-12-06T16:40:30+00:00,cbb,401911257,new,1,Saint Louis Billikens,-22.5,3.3,True
+2026-12-06T22:25:05+00:00,nba,401937080,upgrade,2,Memphis Grizzlies,+7.5,5.9,True
+2026-12-06T22:25:07+00:00,cbb,401921882,new,1,Iowa Hawkeyes,-3.5,3.6,True
+2026-12-06T22:25:09+00:00,nhl,401892878,new,1,Tampa Bay Lightning,-155,6.8,True
