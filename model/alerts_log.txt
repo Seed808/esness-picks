@@ -1,2 +1,6 @@
-[alerts] new cbb 401925868: sent
-[alerts] 1 alert(s) recorded; 64 live cards checked
+[alerts] new ncaaf 401862844: sent
+[alerts] upgrade nba 401937101: sent
+[alerts] new nba 401937080: sent
+[alerts] new cbb 401924878: sent
+[alerts] new cbb 401911257: sent
+[alerts] 5 alert(s) recorded; 71 live cards checked

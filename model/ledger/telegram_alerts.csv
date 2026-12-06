@@ -126,3 +126,8 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-06T03:32:26+00:00,cbb,401911340,new,1,Air Force Falcons,-6.5,3.8,True
 2026-12-06T03:32:27+00:00,cbb,401920282,upgrade,2,Canisius Golden Griffins,+3.5,6.3,True
 2026-12-06T07:25:27+00:00,cbb,401925868,new,1,Missouri State Bears,+11.5,3.0,True
+2026-12-06T16:40:23+00:00,ncaaf,401862844,new,1,Navy,+1.5,5.5,True
+2026-12-06T16:40:25+00:00,nba,401937101,upgrade,2,Los Angeles Lakers,+1.5,6.5,True
+2026-12-06T16:40:27+00:00,nba,401937080,new,1,Memphis Grizzlies,+6.5,4.9,True
+2026-12-06T16:40:28+00:00,cbb,401924878,new,1,Sacred Heart Pioneers,+1.5,4.6,True
+2026-12-06T16:40:30+00:00,cbb,401911257,new,1,Saint Louis Billikens,-22.5,3.3,True
