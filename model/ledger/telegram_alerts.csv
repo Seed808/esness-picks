@@ -134,3 +134,16 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-06T22:25:05+00:00,nba,401937080,upgrade,2,Memphis Grizzlies,+7.5,5.9,True
 2026-12-06T22:25:07+00:00,cbb,401921882,new,1,Iowa Hawkeyes,-3.5,3.6,True
 2026-12-06T22:25:09+00:00,nhl,401892878,new,1,Tampa Bay Lightning,-155,6.8,True
+2026-12-07T03:53:14+00:00,cbb,401920871,new,2,Seton Hall Pirates,-24.5,7.1,True
+2026-12-07T03:53:14+00:00,cbb,401906796,new,2,Alabama A&M Bulldogs,+26.5,7.0,True
+2026-12-07T03:53:14+00:00,cbb,401919832,new,2,Coppin State Eagles,+3.5,6.8,True
+2026-12-07T03:53:14+00:00,cbb,401906810,new,2,Alabama State Hornets,+25.5,6.6,True
+2026-12-07T03:53:14+00:00,cbb,401925052,new,1,Texas A&M-Corpus Christi Islanders,-3.5,5.8,True
+2026-12-07T03:53:14+00:00,cbb,401918458,new,1,Ole Miss Rebels,-21.5,4.7,True
+2026-12-07T03:53:14+00:00,cbb,401924994,new,1,Incarnate Word Cardinals,+18.5,4.2,True
+2026-12-07T03:53:14+00:00,cbb,401920204,new,1,North Carolina Central Eagles,+31.5,4.1,True
+2026-12-07T03:53:14+00:00,cbb,401917562,new,1,Florida Gulf Coast Eagles,+8.5,4.0,True
+2026-12-07T03:53:14+00:00,cbb,401920986,new,1,Lamar Cardinals,-12.5,3.5,True
+2026-12-07T03:53:16+00:00,nba,401937103,new,1,Miami Heat,+1.5,3.6,True
+2026-12-07T03:53:17+00:00,nba,401937104,new,1,Toronto Raptors,-5.5,4.2,True
+2026-12-07T03:53:19+00:00,nba,401937106,new,1,New Orleans Pelicans,+3.5,3.8,True
