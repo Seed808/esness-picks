@@ -147,3 +147,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-07T03:53:16+00:00,nba,401937103,new,1,Miami Heat,+1.5,3.6,True
 2026-12-07T03:53:17+00:00,nba,401937104,new,1,Toronto Raptors,-5.5,4.2,True
 2026-12-07T03:53:19+00:00,nba,401937106,new,1,New Orleans Pelicans,+3.5,3.8,True
+2026-12-07T07:58:32+00:00,cbb,401921188,new,1,Lafayette Leopards,+4.5,3.1,True

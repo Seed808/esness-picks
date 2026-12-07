@@ -1,5 +1,2 @@
-[alerts] digest cbb part 1: 10 plays sent
-[alerts] new nba 401937103: sent
-[alerts] new nba 401937104: sent
-[alerts] new nba 401937106: sent
-[alerts] 13 alert(s) recorded; 26 live cards checked
+[alerts] new cbb 401921188: sent
+[alerts] 1 alert(s) recorded; 26 live cards checked

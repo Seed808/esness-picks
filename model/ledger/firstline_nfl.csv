@@ -12,4 +12,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 2026_13_SF_NYG,nfl,"Sunday, December 6",SF,NYG,2026-12-06 18:00:00+00:00,6.5,4.5,home,6.5,2.0,False,True,2026-12-04T01:08:34+00:00,live,33.0,23.0,LOSS
 2026_13_LAC_TB,nfl,"Sunday, December 6",LAC,TB,2026-12-06 18:00:00+00:00,-6.0,-8.5,home,-6.0,2.5,False,True,2026-12-04T01:08:34+00:00,live,12.0,20.0,WIN
 2026_13_BUF_NE,nfl,"Sunday, December 6",BUF,NE,2026-12-06 21:25:00+00:00,8.5,8.1,home,8.5,0.4,True,False,2026-12-04T01:08:34+00:00,live,24.0,26.0,WIN
-2026_13_HOU_PIT,nfl,"Sunday, December 6",HOU,PIT,2026-12-07 01:20:00+00:00,2.5,2.2,home,2.5,0.3,True,False,2026-12-04T01:08:34+00:00,live,,,
+2026_13_HOU_PIT,nfl,"Sunday, December 6",HOU,PIT,2026-12-07 01:20:00+00:00,2.5,2.2,home,2.5,0.3,True,False,2026-12-04T01:08:34+00:00,live,10.0,13.0,WIN
