@@ -1,4 +1,7 @@
-[alerts] digest cbb part 1: 15 plays sent
-[alerts] digest cbb part 2: 4 plays sent
-[alerts] new nhl 401892890: sent
-[alerts] 20 alert(s) recorded; 56 live cards checked
+[alerts] health ncaaf board_error: sent
+[alerts] new nfl 2026_14_CHI_MIA: sent
+[alerts] new nfl 2026_14_LA_SF: sent
+[alerts] new cbb 401925815: sent
+[alerts] upgrade cbb 401924707: sent
+[alerts] new cbb 401909721: sent
+[alerts] 6 alert(s) recorded; 86 live cards checked
