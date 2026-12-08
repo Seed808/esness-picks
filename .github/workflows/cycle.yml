@@ -58,11 +58,11 @@ jobs:
         uses: actions/cache/restore@v4
         with:
           path: data_raw_dl
-          key: raw-${{ steps.when.outputs.quarter }}
+          key: raw2-${{ steps.when.outputs.quarter }}
       - name: download season files
         if: steps.raw.outputs.cache-hit != 'true'
         run: |
-          D=$GITHUB_WORKSPACE/data_raw_dl; mkdir -p $D/nfl $D/nba $D/cbb $D/nflverse
+          D=$GITHUB_WORKSPACE/data_raw_dl; mkdir -p $D/nfl $D/nba $D/cbb $D/ncaaf $D/nflverse
           get() { curl -sSfL --retry 6 --retry-all-errors --retry-delay 5 --retry-max-time 240 -o "$2" "$1"; }
           R=https://github.com/nflverse/nflverse-data/releases/download
           S=https://github.com/sportsdataverse/sportsdataverse-data/releases/download
@@ -74,6 +74,12 @@ jobs:
           get $S/espn_nba_pbp/play_by_play_2027.parquet $D/nba/play_by_play_2027.parquet
           for y in 2026 2027; do get $S/espn_nba_player_boxscores/player_box_$y.parquet $D/nba/player_box_$y.parquet; done
           get $S/espn_mens_college_basketball_pbp/play_by_play_2027.parquet $D/cbb/play_by_play_2027.parquet
+          # college play-by-play (cfbfastR): slimmed to the columns the model reads; bowls become weeks 17+
+          if get $S/cfbfastR_cfb_pbp/play_by_play_2026.parquet $D/cfb_full.parquet; then
+            python theesness-data/scripts/slim_cfb_pbp.py $D/cfb_full.parquet $D/ncaaf/play_by_play_2026.parquet \
+              theesness-data/model/data_static/ncaaf/play_by_play_2026.parquet || rm -f $D/ncaaf/play_by_play_2026.parquet
+            rm -f $D/cfb_full.parquet
+          fi
           get https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv $D/nflverse/games.csv
           get https://raw.githubusercontent.com/nflverse/nfldata/master/data/teams.csv $D/nflverse/teams.csv
       - name: save season files
@@ -81,7 +87,7 @@ jobs:
         uses: actions/cache/save@v4
         with:
           path: data_raw_dl
-          key: raw-${{ steps.when.outputs.quarter }}
+          key: raw2-${{ steps.when.outputs.quarter }}
       - name: arrange inputs
         run: |
           W=$GITHUB_WORKSPACE; P=$W/theesness-data
@@ -90,6 +96,7 @@ jobs:
           cp $P/model/data_static/nfl_games_stub.csv $W/data_raw/nfl/games.csv
           cp $W/data_raw_dl/nfl/* $W/data_raw/nfl/; cp $W/data_raw_dl/nba/* $W/data_raw/nba/; cp $W/data_raw_dl/cbb/* $W/data_raw/cbb/
           cp $W/data_raw_dl/nflverse/* $W/nflverse/nfldata/data/
+          cp $W/data_raw_dl/ncaaf/* $W/data_raw/ncaaf/ 2>/dev/null || echo "college play-by-play: using the saved copy"
       - name: collect
         continue-on-error: true
         working-directory: theesness-data

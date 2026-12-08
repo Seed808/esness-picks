@@ -92,13 +92,15 @@ def cfbd_week(repo: Path, year: int, week: int) -> dict[str, float] | None:
         # pregame Elo on each game of that week: the exact numbers Sam's pages show (Washington 1702, Purdue 1425)
         out = {}
         for g in json.loads(gp.read_text()):
-            if g.get("week") == week and g.get("seasonType", "regular") == "regular":
+            if g.get("week") == week:          # postseason games are stored as week 16 + n (scripts/fetch_cfbd.py)
                 for side in ("home", "away"):
                     if g.get(f"{side}PregameElo") is not None:
                         out[g[f"{side}Team"]] = float(g[f"{side}PregameElo"])
         if out:
             return out
     p = Path(repo) / "data" / "cfbd" / f"elo_{year}_wk{week}.json"
+    if not p.exists() and week > 16:                    # bowls: CFBD's end-of-regular-season Elo
+        p = Path(repo) / "data" / "cfbd" / f"elo_{year}_post.json"
     if not p.exists():
         return None
     rows = json.loads(p.read_text())
