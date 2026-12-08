@@ -250,16 +250,21 @@ def espn_ncaaf_events(repo: Path) -> dict:
             sc = {t["homeAway"]: float(t["score"]) for t in c["competitors"]}
             fin = (sc["away"], sc["home"])
         out[i] = {"week": (ev.get("week") or {}).get("number"), "kickoff_utc": ev.get("date"), "completed": stt["completed"],
-                  "final": fin, "state": stt["state"], "time_valid": stt["time_valid"], "seen": stamp}
+                  "final": fin, "state": stt["state"], "time_valid": stt["time_valid"], "seen": stamp,
+                  "season_type": (ev.get("season") or {}).get("type")}
     return out
 
 
 def ncaaf_current_week(events: dict, now, default: int) -> int:
     """The live college week: the earliest week with a game not yet over (kickoff + 5 h in the future).
     A postponed game whose time has passed does not hold the board back."""
-    weeks = [v["week"] for v in events.values() if v["week"] and not v["completed"] and v["kickoff_utc"]
+    # bowl games are ESPN postseason (season type 3) and restart at "week 1": they never set the regular-season week
+    reg = [v for v in events.values() if v.get("season_type") != 3 and v["week"]]
+    weeks = [v["week"] for v in reg if not v["completed"] and v["kickoff_utc"]
              and pd.Timestamp(v["kickoff_utc"]) + pd.Timedelta(hours=5) > pd.Timestamp(now)]
-    return int(min(weeks)) if weeks else default
+    if weeks:
+        return int(min(weeks))
+    return int(max(v["week"] for v in reg)) if reg else default      # season over: stay on the last week
 
 
 def espn_nba_events(repo: Path, league: str = "nba") -> dict:
@@ -303,11 +308,13 @@ def espn_ncaaf_slate(repo: Path, week: int):
             continue
         for ev in latest_events(folder):
             c = ev["competitions"][0]
+            if (ev.get("season") or {}).get("type") == 3:          # bowls: postseason weeks restart at 1
+                continue
             if ev.get("week", {}).get("number") == week and c.get("status", {}).get("type", {}).get("completed"):
                 sc = {t["homeAway"]: float(t["score"]) for t in c["competitors"]}
                 finals[str(ev["id"])] = (sc["away"], sc["home"])
         for ev, _seen in latest_line_events(folder):      # current line while the game has not started
-            if ev.get("week", {}).get("number") != week or ev["id"] in seen:
+            if ev.get("week", {}).get("number") != week or ev["id"] in seen or (ev.get("season") or {}).get("type") == 3:
                 continue
             seen.add(ev["id"])
             c = ev["competitions"][0]

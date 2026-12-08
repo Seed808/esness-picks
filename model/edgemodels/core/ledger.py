@@ -191,6 +191,8 @@ class Ledger:
 
 def record_summary(graded: pd.DataFrame, tiers=(3, 6, 10), juice: float = -110) -> list[dict]:
     """Win-loss-push and units at -110 for all picks and each edge tier."""
+    if "result" not in graded:                        # no graded rows yet (e.g. a fresh ledger)
+        graded = pd.DataFrame(columns=["result", "edge"])
     g = graded[graded["result"].isin(["WIN", "LOSS", "PUSH"])]
     win_pay = 100 / -juice if juice < 0 else juice / 100
     out = []
