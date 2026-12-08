@@ -1,2 +1,4 @@
-[alerts] new cbb 401921188: sent
-[alerts] 1 alert(s) recorded; 26 live cards checked
+[alerts] digest cbb part 1: 15 plays sent
+[alerts] digest cbb part 2: 4 plays sent
+[alerts] new nhl 401892890: sent
+[alerts] 20 alert(s) recorded; 56 live cards checked

@@ -1,7 +1,7 @@
-Mon Dec  7 07:56:02 UTC 2026
+Tue Dec  8 04:19:32 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983         879       13248          47        2211       15103
+Mem:           15983         897       13215          47        2228       15085
 Swap:           3071           0        3071
 /dev/root       145G   59G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
@@ -21,7 +21,7 @@ Swap:           3071           0        3071
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:560: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 {
- "built_at": "2026-12-07T07:56:02+00:00",
+ "built_at": "2026-12-08T04:19:33+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -150,18 +150,18 @@ Swap:           3071           0        3071
   {
    "label": "All picks",
    "W": 3,
-   "L": 7,
+   "L": 8,
    "P": 0,
-   "pct": 0.3,
-   "units": -4.3
+   "pct": 0.2727272727272727,
+   "units": -5.3
   },
   {
    "label": "Edge 3.0+",
    "W": 0,
-   "L": 2,
+   "L": 3,
    "P": 0,
    "pct": 0.0,
-   "units": -2.0
+   "units": -3.0
   },
   {
    "label": "Edge 6.0+",
@@ -267,7 +267,7 @@ Swap:           3071           0        3071
    "units": 4.6
   }
  ],
- "ncaaf_locked_now": 0,
+ "ncaaf_locked_now": 1,
  "ncaaf_chain_ok": true,
  "nba_backtest": {
   "summary": [
@@ -313,7 +313,7 @@ Swap:           3071           0        3071
    "lined": 1043
   }
  },
- "nba_locked_now": 1,
+ "nba_locked_now": 2,
  "nba_chain_ok": true,
  "cbb_backtest": {
   "accuracy": {
@@ -322,7 +322,7 @@ Swap:           3071           0        3071
    "model_sd": 11.472312742700403
   }
  },
- "cbb_locked_now": 7,
+ "cbb_locked_now": 40,
  "cbb_chain_ok": true,
  "cbb_live": true,
  "nhl_locked_now": 1,

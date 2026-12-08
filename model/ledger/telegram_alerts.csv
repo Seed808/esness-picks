@@ -148,3 +148,23 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-07T03:53:17+00:00,nba,401937104,new,1,Toronto Raptors,-5.5,4.2,True
 2026-12-07T03:53:19+00:00,nba,401937106,new,1,New Orleans Pelicans,+3.5,3.8,True
 2026-12-07T07:58:32+00:00,cbb,401921188,new,1,Lafayette Leopards,+4.5,3.1,True
+2026-12-08T04:24:40+00:00,cbb,401923318,new,2,Cornell Big Red,-11.5,9.9,True
+2026-12-08T04:24:40+00:00,cbb,401920688,new,2,Mississippi Valley State Delta Devils,+44.5,9.1,True
+2026-12-08T04:24:40+00:00,cbb,401920431,new,2,Bethune-Cookman Wildcats,+33.5,8.9,True
+2026-12-08T04:24:40+00:00,cbb,401906764,new,2,Houston Cougars,-10.5,8.5,True
+2026-12-08T04:24:40+00:00,cbb,401909733,new,2,Wake Forest Demon Deacons,-23.5,6.0,True
+2026-12-08T04:24:40+00:00,cbb,401924707,new,1,Columbia Lions,-5.5,5.4,True
+2026-12-08T04:24:40+00:00,cbb,401921736,new,1,Mercer Bears,+19.5,5.3,True
+2026-12-08T04:24:40+00:00,cbb,401920684,new,1,Wagner Seahawks,+40.5,5.0,True
+2026-12-08T04:24:40+00:00,cbb,401918974,new,1,SMU Mustangs,-18.5,4.9,True
+2026-12-08T04:24:40+00:00,cbb,401921883,new,1,Illinois Fighting Illini,-11.5,4.7,True
+2026-12-08T04:24:40+00:00,cbb,401927371,new,1,Evansville Purple Aces,+3.5,4.0,True
+2026-12-08T04:24:40+00:00,cbb,401925110,new,1,Texas State Bobcats,-12.5,3.9,True
+2026-12-08T04:24:40+00:00,cbb,401909802,new,1,IU Indianapolis Jaguars,+15.5,3.8,True
+2026-12-08T04:24:40+00:00,cbb,401911475,new,1,Long Beach State Beach,+10.5,3.7,True
+2026-12-08T04:24:40+00:00,cbb,401919024,new,1,Belmont Bruins,+5.5,3.5,True
+2026-12-08T04:24:42+00:00,cbb,401921269,new,1,Manhattan Jaspers,-5.5,3.4,True
+2026-12-08T04:24:42+00:00,cbb,401926108,new,1,Presbyterian Blue Hose,+5.5,3.3,True
+2026-12-08T04:24:42+00:00,cbb,401926870,new,1,South Dakota State Jackrabbits,-5.5,3.2,True
+2026-12-08T04:24:42+00:00,cbb,401928815,new,1,Arkansas Razorbacks,-24.5,3.2,True
+2026-12-08T04:24:43+00:00,nhl,401892890,new,1,Seattle Kraken,+114,5.0,True
