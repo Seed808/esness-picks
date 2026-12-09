@@ -176,3 +176,16 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-08T10:55:31+00:00,cbb,401909721,new,1,Colgate Raiders,+14.5,3.9,True
 2026-12-08T13:05:48+00:00,cbb,401921884,new,1,Penn State Nittany Lions,+8.5,3.1,True
 2026-12-08T13:05:50+00:00,cbb,401919052,new,1,TCU Horned Frogs,-31.5,4.9,True
+2026-12-09T01:22:23+00:00,cbb,401921887,new,2,Rutgers Scarlet Knights,+4.5,9.3,True
+2026-12-09T01:22:23+00:00,cbb,401920312,new,2,The Citadel Bulldogs,+14.5,9.1,True
+2026-12-09T01:22:23+00:00,cbb,401921743,new,2,Utah State Aggies,+5.5,7.7,True
+2026-12-09T01:22:23+00:00,cbb,401917564,new,1,Saint Mary's Gaels,-19.5,5.6,True
+2026-12-09T01:22:23+00:00,cbb,401918982,new,1,East Carolina Pirates,-6.5,4.9,True
+2026-12-09T01:22:23+00:00,cbb,401926790,new,1,Georgia State Panthers,+1.5,4.6,True
+2026-12-09T01:22:23+00:00,cbb,401920300,new,1,Cal State Northridge Matadors,+2.5,4.6,True
+2026-12-09T01:22:23+00:00,cbb,401911044,new,1,Western Michigan Broncos,+1.5,4.4,True
+2026-12-09T01:22:23+00:00,cbb,401909548,new,1,Purdue Fort Wayne Mastodons,+27.5,4.4,True
+2026-12-09T01:22:23+00:00,cbb,401921688,new,1,Robert Morris Colonials,+10.5,3.9,True
+2026-12-09T01:22:23+00:00,cbb,401920745,new,1,Davidson Wildcats,-12.5,3.6,True
+2026-12-09T01:22:25+00:00,nfl,2026_14_TEN_DET,new,1,Detroit Lions,-7.5,3.0,True
+2026-12-09T01:22:27+00:00,nhl,401892891,new,1,Detroit Red Wings,+180,5.6,True

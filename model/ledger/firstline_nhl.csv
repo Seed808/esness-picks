@@ -38,3 +38,6 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401892888,nhl,"Tuesday, December 8",NSH,CGY,2026-12-09 01:00:00+00:00,120.0,0.27,home,0.0,1.9,True,False,2026-12-08T04:19:33+00:00,live,,,
 401892889,nhl,"Tuesday, December 8",EDM,MIN,2026-12-09 01:00:00+00:00,-162.0,-0.55,home,0.0,0.2,True,False,2026-12-08T04:19:33+00:00,live,,,
 401892890,nhl,"Tuesday, December 8",SEA,SJ,2026-12-09 03:00:00+00:00,114.0,-0.02,away,0.0,5.0,False,False,2026-12-08T04:19:33+00:00,live,,,
+401892891,nhl,"Wednesday, December 9",DET,NJ,2026-12-10 00:00:00+00:00,180.0,-0.58,away,0.0,5.6,False,False,2026-12-09T01:17:54+00:00,live,,,
+401892892,nhl,"Wednesday, December 9",TOR,DAL,2026-12-10 00:30:00+00:00,164.0,-0.72,away,0.0,1.9,True,False,2026-12-09T01:17:54+00:00,live,,,
+401892893,nhl,"Wednesday, December 9",SJ,LA,2026-12-10 02:30:00+00:00,-205.0,-1.1,home,0.0,3.4,True,False,2026-12-09T01:17:54+00:00,live,,,

@@ -1,7 +1,7 @@
-Tue Dec  8 13:00:57 UTC 2026
+Wed Dec  9 01:17:53 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983         929       13163          48        2249       15053
+Mem:           15983         931       13179          47        2230       15051
 Swap:           3071           0        3071
 /dev/root       145G   59G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
@@ -21,7 +21,7 @@ Swap:           3071           0        3071
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:567: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 {
- "built_at": "2026-12-08T13:00:58+00:00",
+ "built_at": "2026-12-09T01:17:54+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -107,10 +107,10 @@ Swap:           3071           0        3071
  "nfl_questionable_active_rate": 0.6877729257641921,
  "nfl_pickbook": {
   "locked": 0,
-  "updated": 1,
+  "updated": 4,
   "held": 0
  },
- "nfl_locked_now": 1,
+ "nfl_locked_now": 4,
  "nfl_chain_ok": true,
  "nfl_2026_replay": [
   {
@@ -267,7 +267,7 @@ Swap:           3071           0        3071
    "units": 4.6
   }
  ],
- "ncaaf_locked_now": 1,
+ "ncaaf_locked_now": 0,
  "ncaaf_chain_ok": true,
  "nba_backtest": {
   "summary": [
@@ -322,10 +322,10 @@ Swap:           3071           0        3071
    "model_sd": 11.472312742700403
   }
  },
- "cbb_locked_now": 31,
+ "cbb_locked_now": 32,
  "cbb_chain_ok": true,
  "cbb_live": true,
- "nhl_locked_now": 0,
+ "nhl_locked_now": 2,
  "nhl_chain_ok": true,
  "nhl_live": true
 }

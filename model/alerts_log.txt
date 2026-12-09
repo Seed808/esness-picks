@@ -1,3 +1,4 @@
-[alerts] new cbb 401921884: sent
-[alerts] new cbb 401919052: sent
-[alerts] 2 alert(s) recorded; 87 live cards checked
+[alerts] digest cbb part 1: 11 plays sent
+[alerts] new nfl 2026_14_TEN_DET: sent
+[alerts] new nhl 401892891: sent
+[alerts] 13 alert(s) recorded; 74 live cards checked
