@@ -189,3 +189,10 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-09T01:22:23+00:00,cbb,401920745,new,1,Davidson Wildcats,-12.5,3.6,True
 2026-12-09T01:22:25+00:00,nfl,2026_14_TEN_DET,new,1,Detroit Lions,-7.5,3.0,True
 2026-12-09T01:22:27+00:00,nhl,401892891,new,1,Detroit Red Wings,+180,5.6,True
+2026-12-09T11:12:34+00:00,nba,401937107,new,1,New York Knicks,-5.5,2.7,True
+2026-12-09T11:12:37+00:00,nba,401937113,new,2,Phoenix Suns,+2.5,6.4,True
+2026-12-09T11:12:39+00:00,cbb,401923326,new,1,UMass Lowell River Hawks,-2.5,3.2,True
+2026-12-09T11:12:40+00:00,cbb,401918998,new,2,South Florida Bulls,-18.5,9.1,True
+2026-12-09T11:12:42+00:00,cbb,401911214,new,1,George Washington Revolutionaries,-13.5,3.9,True
+2026-12-09T11:12:43+00:00,cbb,401927384,new,2,Murray State Racers,-42.5,6.4,True
+2026-12-09T11:12:46+00:00,cbb,401917564,upgrade,2,Saint Mary's Gaels,-17.5,7.6,True

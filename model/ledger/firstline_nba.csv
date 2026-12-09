@@ -11,9 +11,15 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401937099,nba,"Sunday, December 6",WSH,NY,2026-12-06 23:00:00+00:00,-12.5,-9.2,away,12.5,3.3,False,False,2026-12-05T07:33:55+00:00,live,115.0,112.0,WIN
 401937100,nba,"Sunday, December 6",LAC,MIN,2026-12-07 00:00:00+00:00,-7.5,-6.9,away,7.5,0.6,False,False,2026-12-05T22:17:52+00:00,live,104.0,105.0,WIN
 401937102,nba,"Sunday, December 6",SAC,DEN,2026-12-07 02:00:00+00:00,-14.5,-11.2,away,14.5,3.3,False,False,2026-12-05T22:17:52+00:00,live,102.0,115.0,WIN
-401937079,nba,"Tuesday, December 8",BOS,ATL,2026-12-09 00:00:00+00:00,3.5,4.7,away,-3.5,1.2,False,False,2026-12-06T16:35:36+00:00,live,,,
-401937080,nba,"Tuesday, December 8",SA,MEM,2026-12-09 02:30:00+00:00,6.5,1.6,home,6.5,4.9,False,False,2026-12-06T16:35:36+00:00,live,,,
+401937079,nba,"Tuesday, December 8",BOS,ATL,2026-12-09 00:00:00+00:00,3.5,4.7,away,-3.5,1.2,False,False,2026-12-06T16:35:36+00:00,live,111.0,97.0,WIN
+401937080,nba,"Tuesday, December 8",SA,MEM,2026-12-09 02:30:00+00:00,6.5,1.6,home,6.5,4.9,False,False,2026-12-06T16:35:36+00:00,live,109.0,91.0,LOSS
 401937103,nba,"Monday, December 7",MIA,IND,2026-12-08 00:00:00+00:00,-1.5,2.1,away,1.5,3.6,False,False,2026-12-07T03:48:26+00:00,live,110.0,138.0,LOSS
 401937104,nba,"Monday, December 7",CHA,TOR,2026-12-08 00:30:00+00:00,-5.5,-9.7,home,-5.5,4.2,False,False,2026-12-07T03:48:26+00:00,live,111.0,117.0,WIN
 401937105,nba,"Monday, December 7",BKN,CHI,2026-12-08 01:00:00+00:00,-3.5,-4.3,home,-3.5,0.8,False,False,2026-12-07T03:48:26+00:00,live,118.0,91.0,LOSS
 401937106,nba,"Monday, December 7",GS,NO,2026-12-08 01:00:00+00:00,3.5,-0.3,home,3.5,3.8,False,False,2026-12-07T03:48:26+00:00,live,120.0,119.0,WIN
+401937107,nba,"Thursday, December 10",NY,CHA,2026-12-11 00:00:00+00:00,5.5,8.2,away,-5.5,2.7,False,False,2026-12-09T11:07:59+00:00,live,,,
+401937109,nba,"Thursday, December 10",IND,WSH,2026-12-11 00:00:00+00:00,4.5,2.3,home,4.5,2.2,False,False,2026-12-09T11:07:59+00:00,live,,,
+401937110,nba,"Thursday, December 10",NO,BKN,2026-12-11 00:30:00+00:00,-1.5,-1.4,away,1.5,0.1,True,False,2026-12-09T11:07:59+00:00,live,,,
+401937113,nba,"Thursday, December 10",OKC,PHX,2026-12-11 02:00:00+00:00,2.5,-3.9,home,2.5,6.4,False,False,2026-12-09T11:07:59+00:00,live,,,
+401937117,nba,"Thursday, December 10",HOU,LAC,2026-12-11 03:30:00+00:00,9.5,9.1,home,9.5,0.4,True,False,2026-12-09T11:07:59+00:00,live,,,
+401909456,nba,"Friday, December 11",SA,BOS,2026-12-12 01:00:00+00:00,2.5,0.1,home,2.5,2.4,False,False,2026-12-09T11:07:59+00:00,live,,,
