@@ -196,3 +196,18 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-09T11:12:42+00:00,cbb,401911214,new,1,George Washington Revolutionaries,-13.5,3.9,True
 2026-12-09T11:12:43+00:00,cbb,401927384,new,2,Murray State Racers,-42.5,6.4,True
 2026-12-09T11:12:46+00:00,cbb,401917564,upgrade,2,Saint Mary's Gaels,-17.5,7.6,True
+2026-12-10T05:45:32+00:00,cbb,401918459,new,2,Delaware Blue Hens,+2.5,7.7,True
+2026-12-10T05:45:32+00:00,cbb,401917565,new,2,Lamar Cardinals,+1.5,7.6,True
+2026-12-10T05:45:32+00:00,cbb,401909778,new,2,Iowa Hawkeyes,+1.5,6.9,True
+2026-12-10T05:45:32+00:00,cbb,401920385,new,2,Maryland Eastern Shore Hawks,+36.5,6.7,True
+2026-12-10T05:45:32+00:00,cbb,401927394,new,1,Loyola Chicago Ramblers,-1.5,4.7,True
+2026-12-10T05:45:32+00:00,cbb,401925034,new,1,Southern Miss Golden Eagles,+11.5,4.4,True
+2026-12-10T05:45:32+00:00,cbb,401920697,new,1,Merrimack Warriors,-4.5,3.7,True
+2026-12-10T05:45:32+00:00,cbb,401920161,new,1,Idaho State Bengals,+1.5,3.7,True
+2026-12-10T05:45:34+00:00,nba,401937109,new,1,Washington Wizards,+5.5,3.2,True
+2026-12-10T05:45:36+00:00,nba,401937111,new,1,Miami Heat,-1.5,3.8,True
+2026-12-10T05:45:38+00:00,nba,401938765,new,1,Portland Trail Blazers,+1.5,3.5,True
+2026-12-10T05:45:39+00:00,nhl,401892894,new,1,Buffalo Sabres,-102,6.3,True
+2026-12-10T05:45:41+00:00,nhl,401892898,new,1,Pittsburgh Penguins,+150,5.7,True
+2026-12-10T05:45:42+00:00,nhl,401892901,new,1,Chicago Blackhawks,+190,5.5,True
+2026-12-10T05:45:44+00:00,nhl,401892902,new,1,Utah Mammoth,-130,5.1,True

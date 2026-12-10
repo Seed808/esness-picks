@@ -1,8 +1,9 @@
-[alerts] new nba 401937107: sent
-[alerts] new nba 401937113: sent
-[alerts] new cbb 401923326: sent
-[alerts] new cbb 401918998: sent
-[alerts] new cbb 401911214: sent
-[alerts] new cbb 401927384: sent
-[alerts] upgrade cbb 401917564: sent
-[alerts] 7 alert(s) recorded; 82 live cards checked
+[alerts] digest cbb part 1: 8 plays sent
+[alerts] new nba 401937109: sent
+[alerts] new nba 401937111: sent
+[alerts] new nba 401938765: sent
+[alerts] new nhl 401892894: sent
+[alerts] new nhl 401892898: sent
+[alerts] new nhl 401892901: sent
+[alerts] new nhl 401892902: sent
+[alerts] 15 alert(s) recorded; 56 live cards checked

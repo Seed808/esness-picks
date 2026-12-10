@@ -1,7 +1,7 @@
-Wed Dec  9 11:07:58 UTC 2026
+Thu Dec 10 05:41:59 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983         937       13163          48        2241       15045
+Mem:           15983         897       13198          48        2246       15085
 Swap:           3071           0        3071
 /dev/root       145G   59G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
@@ -21,7 +21,7 @@ Swap:           3071           0        3071
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:567: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 {
- "built_at": "2026-12-09T11:07:59+00:00",
+ "built_at": "2026-12-10T05:42:00+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -106,11 +106,11 @@ Swap:           3071           0        3071
  "nfl_live_week": 14,
  "nfl_questionable_active_rate": 0.6877729257641921,
  "nfl_pickbook": {
-  "locked": 2,
-  "updated": 0,
+  "locked": 0,
+  "updated": 4,
   "held": 0
  },
- "nfl_locked_now": 2,
+ "nfl_locked_now": 4,
  "nfl_chain_ok": true,
  "nfl_2026_replay": [
   {
@@ -313,7 +313,7 @@ Swap:           3071           0        3071
    "lined": 1043
   }
  },
- "nba_locked_now": 4,
+ "nba_locked_now": 10,
  "nba_chain_ok": true,
  "cbb_backtest": {
   "accuracy": {
@@ -322,10 +322,10 @@ Swap:           3071           0        3071
    "model_sd": 11.472312742700403
   }
  },
- "cbb_locked_now": 18,
+ "cbb_locked_now": 15,
  "cbb_chain_ok": true,
  "cbb_live": true,
- "nhl_locked_now": 0,
+ "nhl_locked_now": 4,
  "nhl_chain_ok": true,
  "nhl_live": true
 }
