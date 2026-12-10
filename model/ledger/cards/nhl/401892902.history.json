@@ -1,1 +1,1 @@
-[{"at": "2026-12-10T05:42:00+00:00", "event": "locked", "pick": null, "pick_line": 0.0, "market_line": -130.0, "model_line": -0.55, "proj": [3.0, 3.5], "edge": 5.1, "starters": ""}]
+[{"at": "2026-12-10T05:42:00+00:00", "event": "locked", "pick": null, "pick_line": 0.0, "market_line": -130.0, "model_line": -0.55, "proj": [3.0, 3.5], "edge": 5.1, "starters": ""}, {"at": "2026-12-10T14:20:10+00:00", "event": "no edge", "why": "our win chance is 2.8 points from the market's, under 5", "model_line": -0.55, "market_line": null}]

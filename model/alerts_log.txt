@@ -1,9 +1,4 @@
-[alerts] digest cbb part 1: 8 plays sent
-[alerts] new nba 401937109: sent
-[alerts] new nba 401937111: sent
-[alerts] new nba 401938765: sent
-[alerts] new nhl 401892894: sent
-[alerts] new nhl 401892898: sent
-[alerts] new nhl 401892901: sent
-[alerts] new nhl 401892902: sent
-[alerts] 15 alert(s) recorded; 56 live cards checked
+[alerts] new cbb 401920926: sent
+[alerts] withdrawn nhl 401892902: sent
+[alerts] new nhl 401892903: sent
+[alerts] 3 alert(s) recorded; 68 live cards checked

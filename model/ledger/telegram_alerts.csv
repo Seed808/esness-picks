@@ -211,3 +211,6 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-10T05:45:41+00:00,nhl,401892898,new,1,Pittsburgh Penguins,+150,5.7,True
 2026-12-10T05:45:42+00:00,nhl,401892901,new,1,Chicago Blackhawks,+190,5.5,True
 2026-12-10T05:45:44+00:00,nhl,401892902,new,1,Utah Mammoth,-130,5.1,True
+2026-12-10T14:23:48+00:00,cbb,401920926,new,2,Coppin State Eagles,+1.5,9.5,True
+2026-12-10T14:23:49+00:00,nhl,401892902,withdrawn,0,Utah Mammoth,-142,2.8,True
+2026-12-10T14:23:51+00:00,nhl,401892903,new,1,Vancouver Canucks,+230,9.2,True
