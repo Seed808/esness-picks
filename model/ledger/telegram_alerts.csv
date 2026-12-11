@@ -222,3 +222,6 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-11T07:39:10+00:00,cbb,401912236,new,1,Columbia Lions,-9.5,4.0,True
 2026-12-11T07:39:11+00:00,nfl,2026_14_NYG_SEA,new,1,New York Giants,+8.5,3.2,True
 2026-12-11T07:39:13+00:00,nba,401909456,new,1,Boston Celtics,+1.5,4.8,True
+2026-12-11T15:01:01+00:00,cbb,401911402,upgrade,2,Memphis Tigers,-1.5,6.0,True
+2026-12-11T15:01:03+00:00,cbb,401906765,new,1,St. John's Red Storm,-4.5,3.5,True
+2026-12-11T15:01:04+00:00,cbb,401906872,new,1,Miami Hurricanes,+1.5,4.7,True

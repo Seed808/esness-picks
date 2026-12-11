@@ -297,3 +297,8 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401917566,cbb,"Friday, December 11",PV,USD,2026-12-12 02:30:00+00:00,-18.5,-17.2,away,18.5,1.3,False,False,2026-12-11T07:36:25+00:00,live,,,
 401927391,cbb,"Friday, December 11",UNI,UCI,2026-12-12 03:00:00+00:00,-11.5,-11.1,away,11.5,0.4,True,False,2026-12-11T07:36:25+00:00,live,,,
 401925883,cbb,"Friday, December 11",MTST,SDSU,2026-12-12 03:00:00+00:00,-14.5,-15.3,home,-14.5,0.8,False,False,2026-12-11T07:36:25+00:00,live,,,
+401906765,cbb,"Saturday, December 12",SJU,ALA,2026-12-12 20:30:00+00:00,4.5,8.0,away,-4.5,3.5,False,False,2026-12-11T14:56:20+00:00,live,,,
+401918952,cbb,"Saturday, December 12",LOU,UK,2026-12-12 21:00:00+00:00,1.5,2.8,away,-1.5,1.3,False,False,2026-12-11T14:56:20+00:00,live,,,
+401906872,cbb,"Saturday, December 12",MIA,TEX,2026-12-12 22:30:00+00:00,-1.5,3.2,away,1.5,4.7,False,False,2026-12-11T14:56:20+00:00,live,,,
+401909792,cbb,"Saturday, December 12",KU,CONN,2026-12-13 01:00:00+00:00,1.5,0.8,home,1.5,0.7,False,False,2026-12-11T14:56:20+00:00,live,,,
+401909498,cbb,"Saturday, December 12",GONZ,CREI,2026-12-13 03:00:00+00:00,1.5,1.7,away,-1.5,0.2,True,False,2026-12-11T14:56:20+00:00,live,,,
