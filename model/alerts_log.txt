@@ -1,1 +1,2 @@
-[alerts] 0 alert(s) recorded; 87 live cards checked
+[alerts] upgrade nfl 2026_14_CHI_MIA: sent
+[alerts] 1 alert(s) recorded; 93 live cards checked
