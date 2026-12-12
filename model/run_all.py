@@ -189,6 +189,8 @@ def first_lock_date(*paths) -> str:
 NCAAF_MODEL = "v2 · live from Oct 16, 2026"
 # Dec 11, 2026: 239-286 ATS, 599-566 O/U since Nov 16; the model's gaps from the book showed no predictive value.
 CBB_PICKS_PAUSED = True
+# Dec 11, 2026: 116-126 ATS, 122-147 O/U since Nov 21; the model's gaps from the book showed no predictive value.
+NBA_PICKS_PAUSED = True
 CBB_RECORD_FROM = pd.Timestamp("2026-11-16").date()   # college basketball: preview tracker until this Hawaii date
 NO_EDGE = 0.5   # points: a model within half a point of the line takes no side (shown as NO EDGE, not graded)
 
@@ -1176,7 +1178,10 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
             nkick = {v["game_id"]: v["kickoff_utc"] for v in window}
             nled = Ledger(ledger_dir / "nba_locks.csv")
             narch = ledger_dir / "cards" / "nba"
-            nsync = pickbook.sync(nled, lcards, nkick, narch, now, _clean, "nba", no_edge=no_edge_map(lcards))
+            n_ne = no_edge_map(lcards)
+            if NBA_PICKS_PAUSED:        # nothing new is locked; picks already locked stay and are graded
+                n_ne = {str(c["game_id"]): "NBA picks paused while the model is rebuilt" for c in lcards if c.get("edge") is not None}
+            nsync = pickbook.sync(nled, lcards, nkick, narch, now, _clean, "nba", no_edge=n_ne)
             alerts.collect("nba", lcards, lnames, nkick, now)
             try:
                 from edgemodels.props import board_props as BP
