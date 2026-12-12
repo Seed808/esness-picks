@@ -55,7 +55,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401892905,nhl,"Friday, December 11",NYR,DET,2026-12-12 00:00:00+00:00,-118.0,-0.17,home,0.0,1.5,True,False,2026-12-11T07:36:25+00:00,live,5.0,4.0,LOSS
 401892906,nhl,"Friday, December 11",CGY,PHI,2026-12-12 00:00:00+00:00,154.0,-0.61,away,0.0,2.1,True,False,2026-12-11T07:36:25+00:00,live,0.0,4.0,LOSS
 401892907,nhl,"Friday, December 11",NYI,CAR,2026-12-12 00:00:00+00:00,310.0,-1.67,away,0.0,0.9,True,False,2026-12-11T07:36:25+00:00,live,2.0,3.0,LOSS
-401892908,nhl,"Friday, December 11",LA,SJ,2026-12-12 03:00:00+00:00,-130.0,0.48,away,0.0,3.7,True,False,2026-12-11T07:36:25+00:00,live,,,
+401892908,nhl,"Friday, December 11",LA,SJ,2026-12-12 03:00:00+00:00,-130.0,0.48,away,0.0,3.7,True,False,2026-12-11T07:36:25+00:00,live,2.0,5.0,LOSS
 401892909,nhl,"Saturday, December 12",NJ,BOS,2026-12-12 18:00:00+00:00,130.0,0.19,home,0.0,5.0,True,False,2026-12-12T05:32:48+00:00,live,,,
 401892910,nhl,"Saturday, December 12",MTL,CBJ,2026-12-12 18:00:00+00:00,105.0,-0.02,home,0.0,3.4,True,False,2026-12-12T05:32:48+00:00,live,,,
 401892911,nhl,"Saturday, December 12",PIT,TB,2026-12-12 20:30:00+00:00,-155.0,-0.71,home,0.0,3.3,True,False,2026-12-12T05:32:48+00:00,live,,,

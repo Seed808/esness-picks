@@ -9,4 +9,4 @@ game_id,sport,date,away,home,kickoff_utc,book_total,model_total,gap,lean,level,u
 401869545,ncaaf,"Saturday, December 5",Texas,Georgia,2026-12-05 21:00:00+00:00,43.5,51.4,7.9,OVER,1,2026-12-05T07:33:55+00:00,51.0,WIN
 401869534,ncaaf,"Saturday, December 5",UCLA,Indiana,2026-12-06 01:00:00+00:00,38.5,52.9,14.4,OVER,2,2026-12-05T07:33:55+00:00,52.0,WIN
 401869532,ncaaf,"Saturday, December 5",North Texas,UTSA,2026-12-06 01:00:00+00:00,57.5,61.6,4.1,OVER,1,2026-12-05T07:33:55+00:00,77.0,WIN
-401862844,ncaaf,"Saturday, December 12",Navy,Army,2026-12-12 20:00:00+00:00,36.5,61.0,24.5,OVER,2,2026-12-12T05:43:49+00:00,,
+401862844,ncaaf,"Saturday, December 12",Navy,Army,2026-12-12 20:00:00+00:00,36.5,61.0,24.5,OVER,2,2026-12-12T06:06:25+00:00,,

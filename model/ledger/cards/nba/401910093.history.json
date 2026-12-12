@@ -1,1 +1,1 @@
-[{"at": "2026-12-12T05:32:48+00:00", "event": "locked", "pick": "GS", "pick_line": 3.5, "market_line": -3.5, "model_line": -1.6, "proj": [114.8, 116.5], "edge": 1.9, "starters": ""}]
+[{"at": "2026-12-12T05:32:48+00:00", "event": "locked", "pick": "GS", "pick_line": 3.5, "market_line": -3.5, "model_line": -1.6, "proj": [114.8, 116.5], "edge": 1.9, "starters": ""}, {"at": "2026-12-12T06:06:25+00:00", "event": "no edge", "why": "NBA picks paused while the model is rebuilt", "model_line": -1.6, "market_line": -3.5}]

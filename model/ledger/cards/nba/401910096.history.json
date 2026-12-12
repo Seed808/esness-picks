@@ -1,1 +1,1 @@
-[{"at": "2026-12-12T05:32:48+00:00", "event": "locked", "pick": "UTAH", "pick_line": 5.5, "market_line": 5.5, "model_line": 2.1, "proj": [116.1, 114.1], "edge": 3.4, "starters": ""}]
+[{"at": "2026-12-12T05:32:48+00:00", "event": "locked", "pick": "UTAH", "pick_line": 5.5, "market_line": 5.5, "model_line": 2.1, "proj": [116.1, 114.1], "edge": 3.4, "starters": ""}, {"at": "2026-12-12T06:06:25+00:00", "event": "no edge", "why": "NBA picks paused while the model is rebuilt", "model_line": 2.1, "market_line": 5.5}]
