@@ -1,7 +1,7 @@
-Sat Dec 12 05:32:47 UTC 2026
+Sat Dec 12 05:43:48 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983        1227       12850          49        2266       14755
+Mem:           15983         904       13176          48        2261       15078
 Swap:           3071           0        3071
 /dev/root       145G   59G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
@@ -37,7 +37,7 @@ Swap:           3071           0        3071
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 {
- "built_at": "2026-12-12T05:32:48+00:00",
+ "built_at": "2026-12-12T05:43:49+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -123,10 +123,10 @@ Swap:           3071           0        3071
  "nfl_questionable_active_rate": 0.688113413304253,
  "nfl_pickbook": {
   "locked": 0,
-  "updated": 1,
+  "updated": 0,
   "held": 0
  },
- "nfl_locked_now": 1,
+ "nfl_locked_now": 0,
  "nfl_chain_ok": true,
  "nfl_2026_replay": [
   {
@@ -329,7 +329,7 @@ Swap:           3071           0        3071
    "lined": 1043
   }
  },
- "nba_locked_now": 6,
+ "nba_locked_now": 0,
  "nba_chain_ok": true,
  "cbb_backtest": {
   "accuracy": {
@@ -338,7 +338,7 @@ Swap:           3071           0        3071
    "model_sd": 11.472312742700403
   }
  },
- "cbb_locked_now": 78,
+ "cbb_locked_now": 0,
  "cbb_chain_ok": true,
  "cbb_live": true,
  "nhl_locked_now": 0,
