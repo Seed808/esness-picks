@@ -164,6 +164,10 @@ class NHLModel:
             parts[side] = {"Offence (xG created)": (1 - gb) * k * xg.off.get(o, 0.0) + gb * gf.off.get(o, 0.0),
                            "Defence (xG allowed)": (1 - gb) * k * xg.deff.get(d, 0.0) + gb * gf.deff.get(d, 0.0),
                            "Goaltending": (1 - gb) * GOALIE_SCALE * g_term}
+            # lineup: a team missing regulars scores less and allows more (each half of its lost xG margin, in goals)
+            lu = (float(g.get(f"{opp_side}_lineup_cost") or 0) - float(g.get(f"{side}_lineup_cost") or 0)) / 2
+            if lu:
+                parts[side]["Lineup (players out)"] = lu
             b2b = B2B_GOALS / 2 * (int(bool(g.get(f"{opp_side}_b2b"))) - int(bool(g.get(f"{side}_b2b"))))
             if b2b:
                 parts[side]["Rest (back-to-back)"] = b2b

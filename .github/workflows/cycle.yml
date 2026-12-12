@@ -108,7 +108,7 @@ jobs:
           timeout 300 python scripts/fetch_espn_depth.py > /dev/null 2>&1 || true
           # once a day (the 5:07 AM Hawaii run) or when missing: NHL play-by-play and CollegeFootballData
           if [ "${{ steps.when.outputs.hour }}" = "15" ] || [ ! -f data/nhl/games_2026.csv ]; then
-            timeout 1800 python scripts/fetch_nhl.py 2025 2026 || true
+            timeout 2400 python scripts/fetch_nhl.py 2025 2026 --rosters || true
           fi
           if [ "${{ steps.when.outputs.hour }}" = "15" ] || [ ! -d data/cfbd ]; then
             timeout 600 python scripts/fetch_cfbd.py || true

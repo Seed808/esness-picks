@@ -31,6 +31,7 @@ LOCK_EXTRA = ["market", "odds"]
 NO_EDGE_ML = 5.0
 # Dec 11, 2026: 1-12 since Dec 3 (12 of 13 picks underdogs). Paused until the lineup-aware model passes a backtest.
 PICKS_PAUSED = True
+LINEUP_SCALE = 1.0          # multiplier on the lineup cost (set from the walk-forward test)
 
 
 def _clean(o):
@@ -123,6 +124,26 @@ def nhl_section(out: Path, repo: Path, ledger_dir: Path, report: dict, now: date
     window = sorted([v for v in ev.values() if v.get("kickoff_utc") and v.get("season_type") == 2
                      and today - pd.Timedelta(days=1) <= hst(v) <= today + pd.Timedelta(days=1)], key=lambda v: v["kickoff_utc"])
     R = M.ratings(before=str(today))
+    # lineups: skater values from dressed rosters, tonight's absences from ESPN's newest injury report
+    LU = None
+    try:
+        from edgemodels.sports import nhl_lineup as L
+        rp = [D / f"rosters_{y}.csv" for y in (2025, 2026)]
+        if all(p.exists() for p in rp):
+            Ros = pd.concat([pd.read_csv(p) for p in rp]).astype({"game_id": "int64"})
+            Ros["date"] = Ros["date"].astype(str)
+            tg = []
+            for prep in (M.last, M.cur):
+                ne = prep[prep["empty_net"] == 0]
+                t = ne.groupby(["game_id", "team", "opp"]).agg(xg_for=("xg", "sum"), is_home=("is_home", "max")).reset_index()
+                tg.append(t.merge(t[["game_id", "team", "xg_for"]].rename(columns={"team": "opp", "xg_for": "xg_against"}),
+                                  on=["game_id", "opp"]))
+            vals, repl = L.fit_values(Ros, pd.concat(tg))
+            injf = sorted((repo / "data" / "espn" / "nhl" / "injuries").glob("2*.json"))
+            inj = json.loads(injf[-1].read_text()) if injf else []
+            LU = (L, Ros, vals, repl, inj)
+    except Exception as ex:
+        print(f"[nhl] lineup model unavailable: {type(ex).__name__}: {ex}")
     names, cards = {}, []
     for v in window:
         names.update({k: n for k, n in v["names"].items() if n})
@@ -142,7 +163,18 @@ def nhl_section(out: Path, repo: Path, ledger_dir: Path, report: dict, now: date
                 g[f"{side}_goalie_id"] = g_ids.get(_norm(pr[0]), -1)       # -1: no starts on file, rated league average
                 g[f"{side}_goalie_status"] = pr[1]
                 named[side] = pr
+        lineup_out = {}
+        if LU is not None and LINEUP_SCALE:
+            L, Ros, vals, repl, inj = LU
+            for side, team in (("away", ma), ("home", mh)):
+                regs = L.regulars(Ros, team, today)
+                gone = L.out_from_injuries(inj, regs, v["names"].get(v[side], ""))
+                cost, who = L.absence_cost(vals, repl, gone)
+                g[f"{side}_lineup_cost"] = LINEUP_SCALE * cost * M.goals_per_xg
+                nm_ = dict(zip(regs["player_id"], regs["name"]))
+                lineup_out[side] = [nm_.get(p, str(p)) for p in gone]
         c = M.project(R, g)
+        c["lineup_out"] = lineup_out
         c.update(game_id=v["game_id"], away=v["away"], home=v["home"], date=g["date"], venue=v.get("venue", ""),
                  kickoff=(ko - pd.Timedelta(hours=10)).strftime("%-I:%M %p HST") if v.get("time_valid", True) else "Time TBD")
         sp = {}
@@ -153,12 +185,17 @@ def nhl_section(out: Path, repo: Path, ledger_dir: Path, report: dict, now: date
             else:
                 sp[side] = (f'{gnames.get(str(gw[0][0]), gw[0][0])} ({100 * gw[0][1]:.0f}% likely)' if gw else None)
         c["sp_names"] = sp
+        outs = [f'{names.get(v[sd], v[sd])}: {", ".join(lineup_out[sd])}' for sd in ("away", "home") if lineup_out.get(sd)]
+        if outs:
+            c["lineup_note"] = "Out (ESPN injury report): " + "; ".join(outs)
         c["inputs_used"] = {"line": "ESPN/DraftKings" + (f', seen {v["line_seen"]}' if v.get("line_seen") else "") if c.get("home_ml") else "no line yet",
                             "goalies": "ESPN's probable starter when it names one (confirmed or expected); otherwise each team's "
                                        "last 10 starts, with a back-to-back shifting weight to the backup."}
         if g["home_b2b"] or g["away_b2b"]:
             c["note"] = "Back-to-back: " + ", ".join(names.get(t, t) for t, b in ((v["away"], g["away_b2b"]), (v["home"], g["home_b2b"])) if b) + \
                         " played yesterday; the backup goalie is weighted more."
+        if c.get("lineup_note"):
+            c["note"] = (c.get("note", "") + " " + c["lineup_note"]).strip()
         cards.append(c)
     kick = {v["game_id"]: v["kickoff_utc"] for v in window}
     lname = "nhl_locks.csv" if live else "nhl_preview_locks.csv"
