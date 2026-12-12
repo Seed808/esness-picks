@@ -87,6 +87,17 @@ def parse(js: dict) -> tuple[list[dict], dict]:
     return [r for r in rows if r["period_type"] != "SO"], game
 
 
+def roster_rows(js: dict) -> list[dict]:
+    h, a = js["homeTeam"], js["awayTeam"]
+    ab = {h["id"]: h["abbrev"], a["id"]: a["abbrev"]}
+    out = []
+    for r in js.get("rosterSpots", []):
+        nm = f'{(r.get("firstName") or {}).get("default", "")} {(r.get("lastName") or {}).get("default", "")}'.strip()
+        out.append({"game_id": js["id"], "date": js.get("gameDate"), "team": ab.get(r.get("teamId"), ""),
+                    "player_id": r.get("playerId"), "name": nm, "pos": r.get("positionCode")})
+    return out
+
+
 def rosters(year: int, s: requests.Session) -> None:
     """data/nhl/rosters_{season}.csv: every dressed player in every finished game (from the play-by-play's
     rosterSpots), for the lineup model. Incremental."""
@@ -104,12 +115,7 @@ def rosters(year: int, s: requests.Session) -> None:
         except Exception:
             time.sleep(2)
             continue
-        h, a = js["homeTeam"], js["awayTeam"]
-        ab = {h["id"]: h["abbrev"], a["id"]: a["abbrev"]}
-        for r in js.get("rosterSpots", []):
-            nm = f'{(r.get("firstName") or {}).get("default", "")} {(r.get("lastName") or {}).get("default", "")}'.strip()
-            rows.append({"game_id": gid, "date": js.get("gameDate"), "team": ab.get(r.get("teamId"), ""),
-                         "player_id": r.get("playerId"), "name": nm, "pos": r.get("positionCode")})
+        rows += roster_rows(js)
         n += 1
         time.sleep(0.1)
     if rows:
@@ -124,7 +130,7 @@ def season(year: int, s: requests.Session) -> None:
     games = pd.read_csv(gp) if gp.exists() else pd.DataFrame()
     shots = pd.read_parquet(sp) if sp.exists() else pd.DataFrame()
     have = set(games["game_id"].astype(int)) if len(games) else set()
-    new_g, new_s, misses, n = [], [], 0, 0
+    new_g, new_s, new_r, misses, n = [], [], [], 0, 0
     for k in range(1, 1400):
         gid = int(f"{year}02{k:04d}")
         if gid in have:
@@ -151,6 +157,7 @@ def season(year: int, s: requests.Session) -> None:
         rows, g = parse(js)
         new_s += rows
         new_g.append(g)
+        new_r += roster_rows(js)
         n += 1
         time.sleep(0.12)
     if new_g:
@@ -158,6 +165,10 @@ def season(year: int, s: requests.Session) -> None:
         shots = pd.concat([shots, pd.DataFrame(new_s)], ignore_index=True)
         games.sort_values("game_id").to_csv(gp, index=False)
         shots.to_parquet(sp, index=False)
+        rp = OUT / f"rosters_{year}.csv"
+        if new_r:
+            old = pd.read_csv(rp) if rp.exists() else pd.DataFrame()
+            pd.concat([old, pd.DataFrame(new_r)], ignore_index=True).drop_duplicates(["game_id", "player_id"]).to_csv(rp, index=False)
     print(f"{year}: {n} new games, {len(games)} total, {len(shots)} shot rows")
 
 
