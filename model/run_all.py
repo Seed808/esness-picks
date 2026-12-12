@@ -187,6 +187,8 @@ def first_lock_date(*paths) -> str:
 
 
 NCAAF_MODEL = "v2 · live from Oct 16, 2026"
+# Dec 11, 2026: 239-286 ATS, 599-566 O/U since Nov 16; the model's gaps from the book showed no predictive value.
+CBB_PICKS_PAUSED = True
 CBB_RECORD_FROM = pd.Timestamp("2026-11-16").date()   # college basketball: preview tracker until this Hawaii date
 NO_EDGE = 0.5   # points: a model within half a point of the line takes no side (shown as NO EDGE, not graded)
 
@@ -1316,8 +1318,12 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         kkick = {v["game_id"]: v["kickoff_utc"] for v in kwin}
         kled_name = "cbb_locks.csv" if k_live else "cbb_preview_locks.csv"
         kled = Ledger(ledger_dir / kled_name)
+        k_ne = no_edge_map(kcards)
+        if CBB_PICKS_PAUSED:            # nothing new is locked; picks already locked stay and are graded
+            k_ne = {str(c["game_id"]): "College basketball picks paused while the ratings are rebuilt"
+                    for c in kcards if c.get("edge") is not None}
         ksync = pickbook.sync(kled, kcards, kkick, ledger_dir / "cards" / ("cbb" if k_live else "cbb_preview"), now, _clean, "cbb",
-                              no_edge=no_edge_map(kcards))
+                              no_edge=k_ne)
         if k_live:
             alerts.collect("cbb", kcards, knames, kkick, now)
         kfin = {k: v["final"] for k, v in kev.items() if v.get("final")}
