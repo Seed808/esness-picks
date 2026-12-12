@@ -1,27 +1,43 @@
-Fri Dec 11 14:56:19 UTC 2026
+Sat Dec 12 05:32:47 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15982         964       13129          48        2246       15017
+Mem:           15983        1227       12850          49        2266       14755
 Swap:           3071           0        3071
 /dev/root       145G   59G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
   "neutral_site": p["neutral_site"].fillna(False).astype(bool),
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:908: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:918: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
   cbt = pd.concat([C.backtest(2025, list(range(4, 15))).assign(date="2025"), C.backtest(2026, [3, 4, 5, 6]).assign(date="2026")])
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:567: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:567: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:567: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:567: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:567: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
-/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:567: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:575: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 {
- "built_at": "2026-12-11T14:56:20+00:00",
+ "built_at": "2026-12-12T05:32:48+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -192,41 +208,41 @@ Swap:           3071           0        3071
   "summary": [
    {
     "label": "All picks",
-    "W": 830,
-    "L": 775,
+    "W": 826,
+    "L": 779,
     "P": 23,
-    "pct": 0.5171339563862928,
-    "units": -20.5
+    "pct": 0.5146417445482866,
+    "units": -28.1
    },
    {
     "label": "Edge 3.0+",
-    "W": 580,
-    "L": 521,
+    "W": 582,
+    "L": 522,
     "P": 12,
-    "pct": 0.5267938237965486,
-    "units": 6.3
+    "pct": 0.5271739130434783,
+    "units": 7.1
    },
    {
     "label": "Edge 6.0+",
-    "W": 380,
+    "W": 377,
     "L": 313,
     "P": 7,
-    "pct": 0.5483405483405484,
-    "units": 32.5
+    "pct": 0.5463768115942029,
+    "units": 29.7
    },
    {
     "label": "Edge 10.0+",
-    "W": 190,
+    "W": 189,
     "L": 166,
     "P": 5,
-    "pct": 0.5337078651685393,
-    "units": 6.7
+    "pct": 0.532394366197183,
+    "units": 5.8
    }
   ],
   "accuracy": {
-   "games": 1678,
-   "model_mae": 13.83218116805721,
-   "model_sd": 17.79182292339755,
+   "games": 1679,
+   "model_mae": 13.844431209053008,
+   "model_sd": 17.798522593264945,
    "market_mae": 11.801597051597051,
    "market_sd": 15.030748581180159,
    "lined": 1628
@@ -236,35 +252,35 @@ Swap:           3071           0        3071
  "ncaaf_2026_replay": [
   {
    "label": "All picks",
-   "W": 382,
-   "L": 360,
-   "P": 6,
-   "pct": 0.5148247978436657,
-   "units": -12.7
+   "W": 784,
+   "L": 760,
+   "P": 15,
+   "pct": 0.5077720207253886,
+   "units": -47.3
   },
   {
    "label": "Edge 3.0+",
-   "W": 276,
-   "L": 254,
-   "P": 2,
-   "pct": 0.5207547169811321,
-   "units": -3.1
+   "W": 558,
+   "L": 498,
+   "P": 8,
+   "pct": 0.5284090909090909,
+   "units": 9.3
   },
   {
    "label": "Edge 6.0+",
-   "W": 193,
-   "L": 167,
-   "P": 1,
-   "pct": 0.5361111111111111,
-   "units": 8.5
+   "W": 364,
+   "L": 308,
+   "P": 4,
+   "pct": 0.5416666666666666,
+   "units": 22.9
   },
   {
    "label": "Edge 10.0+",
-   "W": 103,
-   "L": 89,
-   "P": 1,
-   "pct": 0.5364583333333334,
-   "units": 4.6
+   "W": 176,
+   "L": 141,
+   "P": 3,
+   "pct": 0.555205047318612,
+   "units": 19.0
   }
  ],
  "ncaaf_locked_now": 0,
@@ -313,7 +329,7 @@ Swap:           3071           0        3071
    "lined": 1043
   }
  },
- "nba_locked_now": 1,
+ "nba_locked_now": 6,
  "nba_chain_ok": true,
  "cbb_backtest": {
   "accuracy": {
@@ -322,7 +338,7 @@ Swap:           3071           0        3071
    "model_sd": 11.472312742700403
   }
  },
- "cbb_locked_now": 17,
+ "cbb_locked_now": 78,
  "cbb_chain_ok": true,
  "cbb_live": true,
  "nhl_locked_now": 0,

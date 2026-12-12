@@ -22,7 +22,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401937110,nba,"Thursday, December 10",NO,BKN,2026-12-11 00:30:00+00:00,-1.5,-1.4,away,1.5,0.1,True,False,2026-12-09T11:07:59+00:00,live,116.0,121.0,LOSS
 401937113,nba,"Thursday, December 10",OKC,PHX,2026-12-11 02:00:00+00:00,2.5,-3.9,home,2.5,6.4,False,False,2026-12-09T11:07:59+00:00,live,123.0,104.0,LOSS
 401937117,nba,"Thursday, December 10",HOU,LAC,2026-12-11 03:30:00+00:00,9.5,9.1,home,9.5,0.4,True,False,2026-12-09T11:07:59+00:00,live,127.0,113.0,LOSS
-401909456,nba,"Friday, December 11",SA,BOS,2026-12-12 01:00:00+00:00,2.5,0.1,home,2.5,2.4,False,False,2026-12-09T11:07:59+00:00,live,,,
+401909456,nba,"Friday, December 11",SA,BOS,2026-12-12 01:00:00+00:00,2.5,0.1,home,2.5,2.4,False,False,2026-12-09T11:07:59+00:00,live,84.0,94.0,WIN
 401937108,nba,"Thursday, December 10",CHI,ORL,2026-12-11 00:00:00+00:00,-7.5,-7.1,away,7.5,0.4,True,False,2026-12-10T05:42:00+00:00,live,106.0,101.0,WIN
 401938680,nba,"Thursday, December 10",DET,PHI,2026-12-11 00:00:00+00:00,-5.5,-5.1,away,5.5,0.4,True,False,2026-12-10T05:42:00+00:00,live,110.0,93.0,WIN
 401937111,nba,"Thursday, December 10",CLE,MIA,2026-12-11 00:30:00+00:00,-1.5,-5.3,home,-1.5,3.8,False,False,2026-12-10T05:42:00+00:00,live,89.0,139.0,WIN
@@ -31,3 +31,11 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401937114,nba,"Thursday, December 10",DEN,GS,2026-12-11 03:00:00+00:00,1.5,1.6,away,-1.5,0.1,True,False,2026-12-10T05:42:00+00:00,live,117.0,142.0,LOSS
 401937115,nba,"Thursday, December 10",UTAH,LAL,2026-12-11 03:00:00+00:00,-6.5,-8.1,home,-6.5,1.6,False,False,2026-12-10T05:42:00+00:00,live,120.0,119.0,LOSS
 401937116,nba,"Thursday, December 10",MIN,SAC,2026-12-11 03:00:00+00:00,9.5,10.9,away,-9.5,1.4,False,False,2026-12-10T05:42:00+00:00,live,106.0,109.0,LOSS
+401910090,nba,"Saturday, December 12",MIL,MEM,2026-12-12 22:00:00+00:00,-9.5,-10.5,home,-9.5,1.0,False,False,2026-12-12T05:32:48+00:00,live,,,
+401910091,nba,"Saturday, December 12",CHA,WSH,2026-12-13 00:00:00+00:00,1.5,-4.1,home,1.5,5.6,False,False,2026-12-12T05:32:48+00:00,live,,,
+401910092,nba,"Saturday, December 12",ORL,PHI,2026-12-13 00:30:00+00:00,-3.5,-2.9,away,3.5,0.6,False,False,2026-12-12T05:32:48+00:00,live,,,
+401910093,nba,"Saturday, December 12",GS,CLE,2026-12-13 01:00:00+00:00,-3.5,-1.6,away,3.5,1.9,False,False,2026-12-12T05:32:48+00:00,live,,,
+401910094,nba,"Saturday, December 12",NY,MIA,2026-12-13 01:30:00+00:00,-2.5,-2.8,home,-2.5,0.3,True,False,2026-12-12T05:32:48+00:00,live,,,
+401910095,nba,"Saturday, December 12",MIN,PHX,2026-12-13 02:00:00+00:00,2.5,2.1,home,2.5,0.4,True,False,2026-12-12T05:32:48+00:00,live,,,
+401910096,nba,"Saturday, December 12",DEN,UTAH,2026-12-13 02:30:00+00:00,5.5,2.1,home,5.5,3.4,False,False,2026-12-12T05:32:48+00:00,live,,,
+401910097,nba,"Saturday, December 12",ATL,POR,2026-12-13 03:00:00+00:00,-1.5,-3.8,home,-1.5,2.3,False,False,2026-12-12T05:32:48+00:00,live,,,

@@ -225,3 +225,41 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-11T15:01:01+00:00,cbb,401911402,upgrade,2,Memphis Tigers,-1.5,6.0,True
 2026-12-11T15:01:03+00:00,cbb,401906765,new,1,St. John's Red Storm,-4.5,3.5,True
 2026-12-11T15:01:04+00:00,cbb,401906872,new,1,Miami Hurricanes,+1.5,4.7,True
+2026-12-12T05:36:55+00:00,cbb,401921091,new,2,Wagner Seahawks,+1.5,9.5,True
+2026-12-12T05:36:55+00:00,cbb,401925101,new,2,Texas A&M-Corpus Christi Islanders,+17.5,8.7,True
+2026-12-12T05:36:55+00:00,cbb,401909746,new,2,Tennessee Tech Golden Eagles,+24.5,8.6,True
+2026-12-12T05:36:55+00:00,cbb,401925714,new,2,Utah State Aggies,-31.5,7.8,True
+2026-12-12T05:36:55+00:00,cbb,401919025,new,2,Western Kentucky Hilltoppers,-7.5,7.6,True
+2026-12-12T05:36:55+00:00,cbb,401906811,new,2,Oklahoma State Cowboys,-6.5,7.2,True
+2026-12-12T05:36:55+00:00,cbb,401918079,new,2,TCU Horned Frogs,-9.5,6.5,True
+2026-12-12T05:36:55+00:00,cbb,401919853,new,2,UMass Lowell River Hawks,-10.5,6.1,True
+2026-12-12T05:36:55+00:00,cbb,401929401,new,1,Oral Roberts Golden Eagles,-5.5,5.9,True
+2026-12-12T05:36:55+00:00,cbb,401926871,new,1,Milwaukee Panthers,+5.5,5.9,True
+2026-12-12T05:36:55+00:00,cbb,401920778,new,1,Colgate Raiders,-1.5,5.8,True
+2026-12-12T05:36:55+00:00,cbb,401911462,new,1,Sam Houston Bearkats,+13.5,5.8,True
+2026-12-12T05:36:55+00:00,cbb,401921068,new,1,San Francisco Dons,+2.5,5.5,True
+2026-12-12T05:36:55+00:00,cbb,401928627,new,1,Missouri State Bears,+7.5,5.4,True
+2026-12-12T05:36:55+00:00,cbb,401911050,new,1,Western Michigan Broncos,-3.5,5.4,True
+2026-12-12T05:36:57+00:00,cbb,401926071,new,1,Eastern Illinois Panthers,-13.5,5.0,True
+2026-12-12T05:36:57+00:00,cbb,401911191,new,1,South Florida Bulls,+2.5,5.0,True
+2026-12-12T05:36:57+00:00,cbb,401921888,new,1,Illinois Fighting Illini,-30.5,4.6,True
+2026-12-12T05:36:57+00:00,cbb,401909792,new,1,Kansas Jayhawks,+3.5,4.3,True
+2026-12-12T05:36:57+00:00,cbb,401929007,new,1,SE Louisiana Lions,+11.5,4.3,True
+2026-12-12T05:36:57+00:00,cbb,401924813,new,1,Merrimack Warriors,+27.5,4.2,True
+2026-12-12T05:36:57+00:00,cbb,401920465,new,1,Butler Bulldogs,+7.5,4.2,True
+2026-12-12T05:36:57+00:00,cbb,401926109,new,1,Jacksonville State Gamecocks,+1.5,4.1,True
+2026-12-12T05:36:57+00:00,cbb,401906797,new,1,Marquette Golden Eagles,-8.5,4.0,True
+2026-12-12T05:36:57+00:00,cbb,401923319,new,1,Siena Saints,-10.5,3.9,True
+2026-12-12T05:36:57+00:00,cbb,401909520,new,1,North Carolina Tar Heels,+1.5,3.8,True
+2026-12-12T05:36:57+00:00,cbb,401920080,new,1,Old Dominion Monarchs,+11.5,3.8,True
+2026-12-12T05:36:57+00:00,cbb,401925860,new,1,St. Bonaventure Bonnies,-2.5,3.8,True
+2026-12-12T05:36:57+00:00,cbb,401925816,new,1,Stony Brook Seawolves,-3.5,3.8,True
+2026-12-12T05:36:57+00:00,cbb,401911048,new,1,Buffalo Bulls,-7.5,3.8,True
+2026-12-12T05:36:58+00:00,cbb,401929415,new,1,Georgia State Panthers,-13.5,3.8,True
+2026-12-12T05:36:58+00:00,cbb,401921178,new,1,Loyola Chicago Ramblers,-13.5,3.8,True
+2026-12-12T05:36:58+00:00,cbb,401911476,new,1,Southern Utah Thunderbirds,+13.5,3.8,True
+2026-12-12T05:36:58+00:00,cbb,401920891,new,1,Rutgers Scarlet Knights,-2.5,3.4,True
+2026-12-12T05:36:58+00:00,cbb,401920853,new,1,St. Thomas Tommies,-2.5,3.2,True
+2026-12-12T05:37:00+00:00,ncaaf,401862844,withdrawn,0,Navy,-3,0.4,True
+2026-12-12T05:37:02+00:00,nba,401910091,new,2,Washington Wizards,+1.5,5.6,True
+2026-12-12T05:37:03+00:00,nba,401910096,new,1,Utah Jazz,+5.5,3.4,True
