@@ -161,6 +161,7 @@ def nhl_section(out: Path, repo: Path, ledger_dir: Path, report: dict, now: date
                         " played yesterday; the backup goalie is weighted more."
         cards.append(c)
     kick = {v["game_id"]: v["kickoff_utc"] for v in window}
+    site.NAMES["nhl"] = names
     lname = "nhl_locks.csv" if live else "nhl_preview_locks.csv"
     led = Ledger(ledger_dir / lname, extra_cols=LOCK_EXTRA)
     no_edge = {str(c["game_id"]): (f'our win chance is {c["ml_edge"]:.1f} points from the market\'s, under {NO_EDGE_ML:g}')

@@ -680,6 +680,7 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
     now = datetime.now(timezone.utc)
     report = {"built_at": now.isoformat(timespec="seconds")}
     site.BUILT_AT = now
+    site.LEDGER_DIR = ledger_dir
     home_tiles = []
     live_rows = pd.DataFrame({"result": []})     # NFL live picks (the home page counts them); empty if the NFL board fails
 
@@ -695,6 +696,7 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         M = FootballModel("nfl", plays, fb.NFL_SAM, margin_dists=nfl_dists)   # Sam-matched settings + engine
         teams = pd.read_csv(nfldata / "teams.csv")
         names = dict(teams[teams["season"] == teams["season"].max()][["team", "full"]].values)
+        site.NAMES["nfl"] = names
         g26 = games[(games["season"] == 2026) & games["result"].notna()]
         rec = {}
         for t in names:
@@ -1068,6 +1070,7 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         report["nba_backtest"] = {"summary": nsumm, "accuracy": nacc}
         p26 = nba_raw[2026]
         nnames = {r.home_team_abbrev: f"{r.home_team_name} {r.home_team_mascot}" for r in p26.drop_duplicates("home_team_abbrev").itertuples()}
+        site.NAMES["nba"] = nnames
         ids = dict(zip(p26["home_team_abbrev"], p26["home_team_id"]))
         day = "2026-04-10"
         br = N.build(2026, day)
@@ -1403,6 +1406,39 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
     home_tiles.append(("nhl", nhl_summ, nhl_note))
 
     # ------------------------------------------------------------------ home
+    from edgemodels.core import publicrec
+    if not publicrec.SHOW_SEASON:                # public site: this week's record only, on every page
+        publicrec.publish_week_pages(out, ledger_dir, now, site.NAMES)
+        wk = publicrec.week_tiles(ledger_dir, now)
+        tiles = []
+        tw = tl = tp = 0
+        for sp_ in ("nfl", "ncaaf", "nba", "cbb", "nhl"):
+            nm, desc = site.SPORT_NAMES[sp_]
+            W, L, P = (int(x) for x in wk[sp_]["v"].split("-"))
+            tw, tl, tp = tw + W, tl + L, tp + P
+            tiles.append({"k": f"{nm}, {desc}", "v": wk[sp_]["v"], "s": "this week", "href": f"{sp_}/index.html"})
+        tiles += [mlb_tile]
+        big = 'style="font-family:var(--display);font-size:clamp(44px,13vw,64px);font-weight:800;line-height:1;margin:2px 0 6px"'
+        body = (f'<h1>Our number vs the book, every game</h1><p class="lede">We build our own line for every game from '
+                f'play-by-play efficiency, adjusted for the schedule each team actually played, and set it beside the sportsbook '
+                f'line. Picks keep updating until kickoff, and every one is graded after the final.</p>'
+                f'<div class="tiles"><div class="tile"><span class="k">This week, all sports</span><span class="v" {big}>{tw}-{tl}-{tp}</span>'
+                f'<span class="s">{publicrec.week_label("ncaaf", now)} (NFL weeks run Tuesday to Monday)</span></div></div>'
+                '<h2>Pick a sport</h2><div class="tiles">' + "".join(
+                    f'<a class="tile" href="{t["href"]}"><span class="k">{site.e(t["k"])}</span><span class="v">{t["v"]}</span>'
+                    f'<span class="s">{site.e(t["s"])}</span></a>' for t in tiles) + "</div>"
+                '<h2>How a pick gets made</h2><div class="tiles">'
+                '<div class="tile"><span class="k">Start from the plays</span><span class="s">Football uses expected points and success rate on '
+                'every snap, basketball points per possession, hockey expected goals from every shot.</span></div>'
+                '<div class="tile"><span class="k">Adjust for the schedule</span><span class="s">Every team is rated against the opponents it '
+                'actually faced and blended with last season, so a hot start against weak teams does not fool it.</span></div>'
+                '<div class="tile"><span class="k">Check it, then grade it</span><span class="s">Starters are confirmed before a '
+                'pick is made. Each version is saved with a timestamp, and the last one before kickoff is graded.</span></div></div>')
+        site.write(out, "index.html", site.page("TheEsness Predictions", body, 0))
+        site.write(out, "home.html", site.page("TheEsness Predictions", body, 0, standalone=False))
+        (out / "report.json").write_text(json.dumps(_clean(report), indent=1))
+        (out / "alerts.json").write_text(json.dumps(_clean(alerts.payload(now)), indent=1))
+        return report
     start_txt = first_lock_date(ledger_dir / "nfl_locks.csv", ledger_dir / "ncaaf_locks.csv", ledger_dir / "mlb_locks.csv")
     mlb_live = Ledger(ledger_dir / "mlb_locks.csv", extra_cols=["market", "odds"]).load()
     ncaaf_live = Ledger(ledger_dir / "ncaaf_locks.csv").load_graded()

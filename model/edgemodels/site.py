@@ -430,6 +430,8 @@ def _gaps_box(cards, sport, names, tier_record):
 
 
 RECORDS: dict = {}      # sport -> {team key: "W-L"}; set by the builders, shown under every team name on every board
+NAMES: dict = {}        # sport -> {team key: display name}, for the week-only record pages
+LEDGER_DIR = None       # set by run_all: the live boards read this week's record from the ledger
 
 
 def _rec_small(c: dict, side: str) -> str:
@@ -468,6 +470,12 @@ def board(sport: str, title: str, lede: str, cards: list[dict], names: dict, rec
     game come first; live boards of upcoming games stay in schedule order."""
     tier1 = EDGE_TIERS[sport][0]
     records = records or RECORDS.get(sport, {})
+    from .core import publicrec
+    if not publicrec.SHOW_SEASON:            # the public site shows this week's record only (season records are private)
+        stats = [s for s in (stats or []) if not publicrec.is_record_tile(s)]
+        tier_record = None
+        if not newest_first and LEDGER_DIR is not None and sport in publicrec.LOCKS:
+            stats = [publicrec.week_tiles(LEDGER_DIR, BUILT_AT, (sport,))[sport]] + stats
     tiles = "".join(f'<a class="tile" href="{s.get("href", "#board")}"><span class="k">{e(s["k"])}</span>'
                     f'<span class="v">{e(s["v"])}</span><span class="s">{e(s.get("s", ""))}</span></a>' for s in (stats or []))
     days: dict[str, list] = {}

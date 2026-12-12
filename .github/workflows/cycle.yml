@@ -133,6 +133,7 @@ jobs:
             wget -q -r -np -nH --cut-dirs=1 -l 4 -e robots=off -P $W/site "${{ steps.when.outputs.site_url }}/$sp/" || true
           done
           cp -r $W/site $W/_site
+          rm -f $W/_site/report.json            # build details incl. season records: not published
           touch $W/_site/.nojekyll
       - name: telegram alerts
         if: always()
