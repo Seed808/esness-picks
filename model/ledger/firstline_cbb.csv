@@ -304,7 +304,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909498,cbb,"Saturday, December 12",GONZ,CREI,2026-12-13 03:00:00+00:00,1.5,1.7,away,-1.5,0.2,True,False,2026-12-11T14:56:20+00:00,live,,,
 401920313,cbb,"Saturday, December 12",GT,FLA,2026-12-12 17:00:00+00:00,-23.5,-26.3,home,-23.5,2.8,False,False,2026-12-12T05:32:48+00:00,live,,,
 401916293,cbb,"Saturday, December 12",UCF,IU,2026-12-12 17:00:00+00:00,-12.5,-14.3,home,-12.5,1.8,False,False,2026-12-12T05:32:48+00:00,live,,,
-401920897,cbb,"Saturday, December 12",VILL,WIS,2026-12-12 17:00:00+00:00,3.5,1.7,home,3.5,1.8,False,False,2026-12-12T05:32:48+00:00,live,,,
+401920897,cbb,"Saturday, December 12",VILL,WIS,2026-12-12 17:00:00+00:00,3.5,1.7,home,3.5,1.8,False,False,2026-12-12T05:32:48+00:00,live,52.0,60.0,WIN
 401909559,cbb,"Saturday, December 12",GW,BC,2026-12-12 17:00:00+00:00,-2.5,0.1,away,2.5,2.6,False,False,2026-12-12T05:32:48+00:00,live,,,
 401909520,cbb,"Saturday, December 12",UNC,GTWN,2026-12-12 17:00:00+00:00,-1.5,2.3,away,1.5,3.8,False,False,2026-12-12T05:32:48+00:00,live,,,
 401920080,cbb,"Saturday, December 12",ODU,GMU,2026-12-12 17:30:00+00:00,-11.5,-7.7,away,11.5,3.8,False,False,2026-12-12T05:32:48+00:00,live,,,
