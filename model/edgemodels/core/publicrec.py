@@ -77,6 +77,19 @@ def week_tiles(ledger_dir: Path, now, sports=tuple(LOCKS)) -> dict:
     return out
 
 
+def side_tiles(ledger_dir: Path, now, sport: str) -> list[dict]:
+    """This week's over/under and first-line tiles (shown for reference, not part of the pick record)."""
+    out = []
+    for fname, label in (("totals", "Over/under this week"), ("firstline", "First line this week")):
+        f = Path(ledger_dir) / f"{fname}_{sport}.csv"
+        if not f.exists():
+            continue
+        t = week_rows(pd.read_csv(f), sport, now)
+        W, L, P = tally(t)
+        out.append({"k": label, "v": f"{W}-{L}-{P}", "s": "for reference, not in the pick record", "href": f"{fname}.html"})
+    return out
+
+
 def is_record_tile(t: dict) -> bool:
     href = str(t.get("href", "")).split("/")[-1]
     k = str(t.get("k", "")).lower()

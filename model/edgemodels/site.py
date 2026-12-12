@@ -475,7 +475,8 @@ def board(sport: str, title: str, lede: str, cards: list[dict], names: dict, rec
         stats = [s for s in (stats or []) if not publicrec.is_record_tile(s)]
         tier_record = None
         if not newest_first and LEDGER_DIR is not None and sport in publicrec.LOCKS:
-            stats = [publicrec.week_tiles(LEDGER_DIR, BUILT_AT, (sport,))[sport]] + stats
+            stats = ([publicrec.week_tiles(LEDGER_DIR, BUILT_AT, (sport,))[sport]]
+                     + publicrec.side_tiles(LEDGER_DIR, BUILT_AT, sport) + stats)
     tiles = "".join(f'<a class="tile" href="{s.get("href", "#board")}"><span class="k">{e(s["k"])}</span>'
                     f'<span class="v">{e(s["v"])}</span><span class="s">{e(s.get("s", ""))}</span></a>' for s in (stats or []))
     days: dict[str, list] = {}
