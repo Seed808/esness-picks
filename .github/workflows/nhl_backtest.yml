@@ -1,0 +1,33 @@
+name: nhl-backtest
+# Manual only: walk-forward test of the NHL lineup model, using the data from an nhl-rosters run. Results print in
+# the log; nothing is committed.
+on:
+  workflow_dispatch:
+    inputs:
+      data_run:
+        description: "Run id of the nhl-rosters run whose data to use"
+        required: true
+permissions:
+  contents: read
+  actions: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pandas==2.2.3 numpy==2.1.3 scipy==1.14.1 pyarrow==18.1.0 scikit-learn==1.5.2
+      - uses: actions/download-artifact@v4
+        with:
+          name: nhl-data
+          path: nhldata
+          run-id: ${{ inputs.data_run }}
+          github-token: ${{ github.token }}
+      - name: backtest 2025-26 and 2026-27
+        run: |
+          python research/nhl_lineup_bt.py nhldata 2025 bt_2025.csv &
+          python research/nhl_lineup_bt.py nhldata 2026 bt_2026.csv &
+          wait
+          python research/nhl_lineup_eval.py bt_2025.csv bt_2026.csv research/nhl_market_oct_nov_2026.csv | tee -a $GITHUB_STEP_SUMMARY
