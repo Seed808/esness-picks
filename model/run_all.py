@@ -191,6 +191,9 @@ NCAAF_MODEL = "v2 · live from Oct 16, 2026"
 CBB_PICKS_PAUSED = True
 # Dec 11, 2026: 116-126 ATS, 122-147 O/U since Nov 21; the model's gaps from the book showed no predictive value.
 NBA_PICKS_PAUSED = True
+# Dec 11, 2026: 167-172 ATS, 143-168 O/U this season; the model's gaps from the book showed no predictive value,
+# and bowl opt-outs are invisible to it.
+NCAAF_PICKS_PAUSED = True
 CBB_RECORD_FROM = pd.Timestamp("2026-11-16").date()   # college basketball: preview tracker until this Hawaii date
 NO_EDGE = 0.5   # points: a model within half a point of the line takes no side (shown as NO EDGE, not graded)
 
@@ -974,7 +977,11 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
                                 "elo": f'{c["away"]} {el.get("away") or 0:.0f} · {c["home"]} {el.get("home") or 0:.0f} '
                                        f'({elo_src.get((2026, LIVE_W), "")})'}
         syncable = [c for c in ccards if c["game_id"] not in fcs and c["game_id"] not in voided_ids]
-        csync = pickbook.sync(cled, syncable, ckick, carch, now, _clean, "ncaaf", no_edge=no_edge_map(syncable))
+        c_ne = no_edge_map(syncable)
+        if NCAAF_PICKS_PAUSED:          # nothing new is locked; picks already locked stay and are graded
+            c_ne = {str(c["game_id"]): "College football picks paused while the model is rebuilt" for c in syncable
+                    if c.get("edge") is not None}
+        csync = pickbook.sync(cled, syncable, ckick, carch, now, _clean, "ncaaf", no_edge=c_ne)
         alerts.collect("ncaaf", syncable, cnames, ckick, now)        # FBS-vs-FCS and voided games are never picks
         n_new = csync["locked"] + csync["updated"]
         by_id = {c["game_id"]: c for c in syncable}
@@ -1425,6 +1432,10 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         tw = tl = tp = 0
         for sp_ in ("nfl", "ncaaf", "nba", "cbb", "nhl"):
             nm, desc = site.SPORT_NAMES[sp_]
+            if sp_ in publicrec.PAUSED:
+                tiles.append({"k": f"{nm}, {desc}", "v": "Paused", "s": "projections only while the model is rebuilt",
+                              "href": f"{sp_}/index.html"})
+                continue
             W, L, P = (int(x) for x in wk[sp_]["v"].split("-"))
             tw, tl, tp = tw + W, tl + L, tp + P
             tiles.append({"k": f"{nm}, {desc}", "v": wk[sp_]["v"], "s": "this week", "href": f"{sp_}/index.html"})
@@ -1433,7 +1444,7 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         body = (f'<h1>Our number vs the book, every game</h1><p class="lede">We build our own line for every game from '
                 f'play-by-play efficiency, adjusted for the schedule each team actually played, and set it beside the sportsbook '
                 f'line. Picks keep updating until kickoff, and every one is graded after the final.</p>'
-                f'<div class="tiles"><div class="tile"><span class="k">This week, all sports</span><span class="v" {big}>{tw}-{tl}-{tp}</span>'
+                f'<div class="tiles"><div class="tile"><span class="k">This week, live picks</span><span class="v" {big}>{tw}-{tl}-{tp}</span>'
                 f'<span class="s">{publicrec.week_label("ncaaf", now)} (NFL weeks run Tuesday to Monday)</span></div></div>'
                 '<h2>Pick a sport</h2><div class="tiles">' + "".join(
                     f'<a class="tile" href="{t["href"]}"><span class="k">{site.e(t["k"])}</span><span class="v">{t["v"]}</span>'

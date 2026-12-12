@@ -17,6 +17,9 @@ SHOW_SEASON = os.environ.get("SHOW_SEASON_RECORD") == "1"
 LOCKS = {"nfl": "nfl_locks.csv", "ncaaf": "ncaaf_locks.csv", "nba": "nba_locks.csv", "cbb": "cbb_locks.csv",
          "nhl": "nhl_locks.csv", "mlb": "mlb_locks.csv"}
 ML = {"nhl", "mlb"}
+# sports whose record picks are paused (Dec 11, 2026): the site shows "Paused" instead of any record numbers
+PAUSED = {"ncaaf", "nba", "cbb", "nhl"}
+PAUSE_NOTE = "Picks paused while the model is rebuilt. Projections only; picks return when a new version beats the book in testing."
 
 
 def hst_today(now) -> date:
@@ -74,12 +77,16 @@ def week_tiles(ledger_dir: Path, now, sports=tuple(LOCKS)) -> dict:
         w = week_rows(graded(ledger_dir, sp), sp, now)
         W, L, P = tally(w)
         out[sp] = {"k": "This week", "v": f"{W}-{L}-{P}", "s": week_label(sp, now), "href": "record.html", "_week": True}
+        if sp in PAUSED:
+            out[sp] = {"k": "Picks", "v": "Paused", "s": "projections only while the model is rebuilt", "_week": True}
     return out
 
 
 def side_tiles(ledger_dir: Path, now, sport: str) -> list[dict]:
     """This week's over/under and first-line tiles (shown for reference, not part of the pick record)."""
     out = []
+    if sport in PAUSED:
+        return out
     for fname, label in (("totals", "Over/under this week"), ("firstline", "First line this week")):
         f = Path(ledger_dir) / f"{fname}_{sport}.csv"
         if not f.exists():
@@ -125,6 +132,13 @@ def publish_week_pages(out: Path, ledger_dir: Path, now, names_by_sport: dict) -
             continue
         names = names_by_sport.get(sp, {})
         lab = site.SPORT_NAMES.get(sp, (sp.upper(), ""))[0]
+        if sp in PAUSED:
+            body = (f'<p><a href="index.html">Back to the board</a></p><h1>{site.e(lab)}: picks paused</h1>'
+                    f'<p class="lede">{site.e(PAUSE_NOTE)}</p>')
+            for fname in ("record", "firstline", "totals"):
+                if fname == "record" or (d / f"{fname}.html").exists():
+                    site.write(out, f"{sp}/{fname}.html", site.page(f"{lab}: picks paused", body, 1, sp))
+            continue
         w = week_rows(graded(ledger_dir, sp), sp, now)
         w = w[w["result"].isin(["WIN", "LOSS", "PUSH"])] if len(w) else w
         W, L, P = tally(w)
