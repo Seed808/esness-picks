@@ -24,12 +24,22 @@ def main():
     year = int(sys.argv[1]) if len(sys.argv) > 1 else datetime.now(timezone.utc).year
     OUT.mkdir(parents=True, exist_ok=True)
     games = get("/games", year=year, seasonType="regular", division="fbs")
+    try:                                   # bowls and CFP: stored as week 16 + n, like the model numbers them
+        post = get("/games", year=year, seasonType="postseason", division="fbs")
+        for g in post:
+            g["week"] = 16 + int(g.get("week") or 1)
+        games += post
+    except Exception as ex:
+        print("postseason games:", ex)
     (OUT / f"games_{year}.json").write_text(json.dumps(games))
     # the next week to be played = earliest week with an unfinished game
     now = datetime.now(timezone.utc).isoformat()
     upcoming = sorted({g["week"] for g in games if not g.get("completed") and (g.get("startDate") or "") >= now[:10]})
     weeks = upcoming[:1]
     for w in weeks:
+        if w > 16:                                        # postseason: CFBD's current (end of regular season) Elo
+            (OUT / f"elo_{year}_post.json").write_text(json.dumps(get("/ratings/elo", year=year)))
+            continue
         elo = get("/ratings/elo", year=year, week=w)      # CFBD: ratings as of the start of that week
         (OUT / f"elo_{year}_wk{w}.json").write_text(json.dumps(elo))
     (OUT / "last_run.json").write_text(json.dumps({"at": datetime.now(timezone.utc).isoformat(), "year": year,

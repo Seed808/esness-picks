@@ -236,6 +236,17 @@ def nfl_current_week(games: pd.DataFrame, now, season: int = 2026) -> int:
     return int(pending["week"].min()) if len(pending) else int(g["week"].max())
 
 
+CFB_POST_OFFSET = 16     # bowls and the CFP (ESPN/CFBD postseason, which restarts at week 1) become week 16 + n
+
+
+def cfb_week(ev: dict):
+    """Regular-season week, or 16 + n for postseason week n, so bowls never mix with the regular season."""
+    w = (ev.get("week") or {}).get("number")
+    if w is not None and (ev.get("season") or {}).get("type") == 3:
+        return CFB_POST_OFFSET + int(w)
+    return w
+
+
 def espn_ncaaf_events(repo: Path) -> dict:
     """{event id: {week, kickoff_utc, completed, final (away, home)}} from the newest snapshot of every ESPN
     college scoreboard folder."""
@@ -249,7 +260,7 @@ def espn_ncaaf_events(repo: Path) -> dict:
         if stt["completed"]:
             sc = {t["homeAway"]: float(t["score"]) for t in c["competitors"]}
             fin = (sc["away"], sc["home"])
-        out[i] = {"week": (ev.get("week") or {}).get("number"), "kickoff_utc": ev.get("date"), "completed": stt["completed"],
+        out[i] = {"week": cfb_week(ev), "kickoff_utc": ev.get("date"), "completed": stt["completed"],
                   "final": fin, "state": stt["state"], "time_valid": stt["time_valid"], "seen": stamp,
                   "season_type": (ev.get("season") or {}).get("type")}
     return out
@@ -258,8 +269,7 @@ def espn_ncaaf_events(repo: Path) -> dict:
 def ncaaf_current_week(events: dict, now, default: int) -> int:
     """The live college week: the earliest week with a game not yet over (kickoff + 5 h in the future).
     A postponed game whose time has passed does not hold the board back."""
-    # bowl games are ESPN postseason (season type 3) and restart at "week 1": they never set the regular-season week
-    reg = [v for v in events.values() if v.get("season_type") != 3 and v["week"]]
+    reg = [v for v in events.values() if v["week"]]          # bowl weeks are already 16 + n (cfb_week)
     weeks = [v["week"] for v in reg if not v["completed"] and v["kickoff_utc"]
              and pd.Timestamp(v["kickoff_utc"]) + pd.Timedelta(hours=5) > pd.Timestamp(now)]
     if weeks:
@@ -308,13 +318,11 @@ def espn_ncaaf_slate(repo: Path, week: int):
             continue
         for ev in latest_events(folder):
             c = ev["competitions"][0]
-            if (ev.get("season") or {}).get("type") == 3:          # bowls: postseason weeks restart at 1
-                continue
-            if ev.get("week", {}).get("number") == week and c.get("status", {}).get("type", {}).get("completed"):
+            if cfb_week(ev) == week and c.get("status", {}).get("type", {}).get("completed"):
                 sc = {t["homeAway"]: float(t["score"]) for t in c["competitors"]}
                 finals[str(ev["id"])] = (sc["away"], sc["home"])
         for ev, _seen in latest_line_events(folder):      # current line while the game has not started
-            if ev.get("week", {}).get("number") != week or ev["id"] in seen or (ev.get("season") or {}).get("type") == 3:
+            if cfb_week(ev) != week or ev["id"] in seen:
                 continue
             seen.add(ev["id"])
             c = ev["competitions"][0]
