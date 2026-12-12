@@ -87,6 +87,37 @@ def parse(js: dict) -> tuple[list[dict], dict]:
     return [r for r in rows if r["period_type"] != "SO"], game
 
 
+def rosters(year: int, s: requests.Session) -> None:
+    """data/nhl/rosters_{season}.csv: every dressed player in every finished game (from the play-by-play's
+    rosterSpots), for the lineup model. Incremental."""
+    OUT.mkdir(parents=True, exist_ok=True)
+    rp = OUT / f"rosters_{year}.csv"
+    have = set(pd.read_csv(rp)["game_id"].astype(int)) if rp.exists() else set()
+    gp = OUT / f"games_{year}.csv"
+    ids = [int(x) for x in pd.read_csv(gp)["game_id"]] if gp.exists() else []
+    rows, n = [], 0
+    for gid in ids:
+        if gid in have:
+            continue
+        try:
+            js = s.get(URL.format(gid=gid), timeout=25).json()
+        except Exception:
+            time.sleep(2)
+            continue
+        h, a = js["homeTeam"], js["awayTeam"]
+        ab = {h["id"]: h["abbrev"], a["id"]: a["abbrev"]}
+        for r in js.get("rosterSpots", []):
+            nm = f'{(r.get("firstName") or {}).get("default", "")} {(r.get("lastName") or {}).get("default", "")}'.strip()
+            rows.append({"game_id": gid, "date": js.get("gameDate"), "team": ab.get(r.get("teamId"), ""),
+                         "player_id": r.get("playerId"), "name": nm, "pos": r.get("positionCode")})
+        n += 1
+        time.sleep(0.1)
+    if rows:
+        out = pd.concat([pd.read_csv(rp) if rp.exists() else pd.DataFrame(), pd.DataFrame(rows)], ignore_index=True)
+        out.to_csv(rp, index=False)
+    print(f"{year} rosters: {n} new games")
+
+
 def season(year: int, s: requests.Session) -> None:
     OUT.mkdir(parents=True, exist_ok=True)
     gp, sp = OUT / f"games_{year}.csv", OUT / f"shots_{year}.parquet"
@@ -153,10 +184,14 @@ def goalie_names(s: requests.Session) -> None:
 if __name__ == "__main__":
     s = requests.Session()
     s.headers.update(H)
-    years = [int(a) for a in sys.argv[1:]] or [2025, 2026]
+    args = sys.argv[1:]
+    want_rosters = "--rosters" in args
+    years = [int(a) for a in args if a.isdigit()] or [2025, 2026]
     for y in years:
         try:
             season(y, s)
+            if want_rosters or y == max(years):
+                rosters(y, s)
         except Exception as ex:                  # never fail the collector
             print(f"{y}: {type(ex).__name__}: {ex}")
     try:

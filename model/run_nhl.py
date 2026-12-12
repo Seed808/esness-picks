@@ -29,6 +29,8 @@ LOCK_EXTRA = ["market", "odds"]
 # and the model's disagreements under 5 points lost the most (gaps of 3 to 5 points went 15-40 with the v2 model),
 # so they are no longer picks.
 NO_EDGE_ML = 5.0
+# Dec 11, 2026: 1-12 since Dec 3 (12 of 13 picks underdogs). Paused until the lineup-aware model passes a backtest.
+PICKS_PAUSED = True
 
 
 def _clean(o):
@@ -163,6 +165,9 @@ def nhl_section(out: Path, repo: Path, ledger_dir: Path, report: dict, now: date
     led = Ledger(ledger_dir / lname, extra_cols=LOCK_EXTRA)
     no_edge = {str(c["game_id"]): (f'our win chance is {c["ml_edge"]:.1f} points from the market\'s, under {NO_EDGE_ML:g}')
                for c in cards if c.get("ml_edge") is not None and c["ml_edge"] < NO_EDGE_ML}
+    if PICKS_PAUSED:                       # nothing new is locked; picks already locked before this stay as they are
+        no_edge = {str(c["game_id"]): "NHL picks paused while the model is rebuilt with lineup news"
+                   for c in cards if c.get("ml_edge") is not None}
     sync = pickbook.sync(led, cards, kick, ledger_dir / "cards" / ("nhl" if live else "nhl_preview"), now, _clean, "nhl",
                          rows_for=lambda c: [r for r in mp.lock_rows(c) if r["market"] == "moneyline"], no_edge=no_edge)
     if live:

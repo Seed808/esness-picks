@@ -1,0 +1,26 @@
+name: nhl-rosters
+# Manual only: one-time download of past NHL seasons' play-by-play and dressed lineups for building and testing
+# the lineup model. Uploads the files as a run artifact (nothing is committed).
+on:
+  workflow_dispatch:
+    inputs:
+      years:
+        description: "Season start years, e.g. '2024 2025 2026'"
+        default: "2024 2025 2026"
+permissions:
+  contents: read
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pandas==2.2.3 numpy==2.1.3 pyarrow==18.1.0 requests==2.32.3
+      - run: python scripts/fetch_nhl.py ${{ inputs.years }} --rosters
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nhl-data
+          path: data/nhl
+          retention-days: 7
