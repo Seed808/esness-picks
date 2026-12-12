@@ -313,7 +313,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921091,cbb,"Saturday, December 12",UMBC,WAG,2026-12-12 18:00:00+00:00,1.5,-8.0,home,1.5,9.5,False,False,2026-12-12T05:32:48+00:00,live,51.0,62.0,WIN
 401920241,cbb,"Saturday, December 12",DART,UNH,2026-12-12 18:00:00+00:00,1.5,0.5,home,1.5,1.0,False,False,2026-12-12T05:32:48+00:00,live,87.0,75.0,LOSS
 401919813,cbb,"Saturday, December 12",PRIN,LIU,2026-12-12 18:00:00+00:00,5.5,5.6,away,-5.5,0.1,True,False,2026-12-12T05:32:48+00:00,live,83.0,84.0,LOSS
-401911398,cbb,"Saturday, December 12",CAM,GWEB,2026-12-12 18:00:00+00:00,7.5,9.3,away,-7.5,1.8,False,False,2026-12-12T05:32:48+00:00,live,,,
+401911398,cbb,"Saturday, December 12",CAM,GWEB,2026-12-12 18:00:00+00:00,7.5,9.3,away,-7.5,1.8,False,False,2026-12-12T05:32:48+00:00,live,75.0,71.0,LOSS
 401911052,cbb,"Saturday, December 12",M-OH,HPU,2026-12-12 18:00:00+00:00,-9.5,-9.1,away,9.5,0.4,True,False,2026-12-12T05:32:48+00:00,live,69.0,92.0,LOSS
 401916309,cbb,"Saturday, December 12",MINN,SMU,2026-12-12 18:30:00+00:00,1.5,2.8,away,-1.5,1.3,False,False,2026-12-12T05:32:48+00:00,live,,,
 401921888,cbb,"Saturday, December 12",PSU,ILL,2026-12-12 19:00:00+00:00,-30.5,-35.1,home,-30.5,4.6,False,False,2026-12-12T05:32:48+00:00,live,,,
