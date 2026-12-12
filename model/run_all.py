@@ -688,6 +688,8 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
     report = {"built_at": now.isoformat(timespec="seconds")}
     site.BUILT_AT = now
     site.LEDGER_DIR = ledger_dir
+    from edgemodels.core import moneyline
+    moneyline.ESPN_ROOT = data.parent / "theesness-data" / "data" / "espn"
     home_tiles = []
     live_rows = pd.DataFrame({"result": []})     # NFL live picks (the home page counts them); empty if the NFL board fails
 

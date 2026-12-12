@@ -191,7 +191,11 @@ def _pick_text(c, names):
         team = names.get(c[c["pick"]], c[c["pick"]])
         return f'<s>{e(team)} {fmt_line(c["pick_line"])}</s> <span class="res-PUSH"><b>VOID</b></span>'
     if c.get("no_edge"):
-        return f'<span class="res-PUSH"><b>NO EDGE</b></span> <span class="eyebrow">({_f(c["edge"])})</span>'
+        lean = ""
+        if c.get("pick") in ("home", "away") and c.get("pick_line") is not None:
+            lean = (f' · lean {e(names.get(c[c["pick"]], c[c["pick"]]))} {fmt_line(c["pick_line"])}'
+                    f' <span class="eyebrow">not recorded</span>')
+        return f'<span class="res-PUSH"><b>NO EDGE</b></span> <span class="eyebrow">({_f(c["edge"])})</span>{lean}'
     team = names.get(c[c["pick"]], c[c["pick"]])
     return f"{e(team)} {fmt_line(c['pick_line'])} <span class=\"eyebrow\">({_f(c['edge'])})</span>"
 
@@ -246,14 +250,18 @@ def _mlb_lines(c, names):
     if c.get("hold"):
         out += '<dt>Play</dt><dd><span class="res-PUSH"><b>HOLD</b></span> <span class="eyebrow">starter not confirmed</span></dd>'
     elif c.get("no_edge") and c.get("ml_edge") is not None:
+        lean = ""
+        if c.get("ml_pick") in ("home", "away"):
+            lean = (f' · lean {e(names.get(c[c["ml_pick"]], c[c["ml_pick"]]))} {_ml(c.get("ml_odds"))}'
+                    f' <span class="eyebrow">not recorded</span>')
         out += (f'<dt>Play</dt><dd><span class="res-PUSH"><b>NO EDGE</b></span> '
-                f'<span class="eyebrow">({c["ml_edge"]:.1f} pts)</span></dd>')
+                f'<span class="eyebrow">({c["ml_edge"]:.1f} pts)</span>{lean}</dd>')
     elif c.get("ml_pick"):
         hot = c["ml_edge"] >= EDGE_TIERS[c.get("sport", "mlb")][0] and c["ml_ev"] > 0
         team = names.get(c[c["ml_pick"]], c[c["ml_pick"]])
         out += (f'<dt>Play</dt><dd class="{"pick" if hot else ""}">{e(team)} {_ml(c["ml_odds"])} '
                 f'<span class="eyebrow">({c["ml_edge"]:.1f} pts · EV {c["ml_ev"]:+.3f})</span></dd>')
-    out += _total_row(c, c.get("sport", "mlb"))
+    out += _total_row(c, c.get("sport", "mlb")) + _winner_row(c, names)
     if c.get("final_home") is not None:
         res = " ".join(f'<span class="res-{r}">{m} {r}</span>' for m, r in
                        ((c.get("result_label", "ML"), c.get("ml_result")), ("Total", c.get("tot_result"))) if r)
@@ -316,6 +324,42 @@ def total_info(c: dict, sport: str) -> dict | None:
     lvl = 2 if abs(gap) >= t[1] else (1 if abs(gap) >= t[0] else 0)
     return {"book": book, "ours": round(ours, 1), "gap": round(gap, 1), "lean": "OVER" if gap > 0 else "UNDER" if gap < 0 else "EVEN",
             "level": lvl, "p_over": po, "p_under": pu, "p_push": pp}
+
+
+def _side_result(c, side):
+    """WIN / LOSS for a straight-up side once the game is final ('' before)."""
+    fh, fa = c.get("final_home"), c.get("final_away")
+    if fh is None or fa is None or float(fh) == float(fa):
+        return ""
+    r = "WIN" if (float(fh) > float(fa)) == (side == "home") else "LOSS"
+    return f' <span class="res-{r}">{r}</span>'
+
+
+def _winner_row(c, names):
+    m = c.get("mline")
+    if not m:
+        return ""
+    s = m["winner"]
+    p = m["p_winner_home"] if s == "home" else 1 - m["p_winner_home"]
+    return (f'<dt>Winner</dt><dd>{e(names.get(c[s], c[s]))} <span class="eyebrow">{100 * p:.0f}% · our model + the book'
+            f' · not recorded</span>{_side_result(c, s)}</dd>')
+
+
+def _ml_rows(c, names):
+    """Moneyline (book, ours, value lean) and straight-up winner rows for a spread-sport card."""
+    m = c.get("mline")
+    if not m:
+        return ""
+    a, h = names.get(c["away"], c["away"]), names.get(c["home"], c["home"])
+    ours = f'ours {e(h)} {100 * m["p_home"]:.0f}% (fair {_ml(m["fair_home"])} / {_ml(m["fair_away"])})'
+    if m.get("home_ml") is not None:
+        s = m["value_side"]
+        lean = (f' · lean {e(names.get(c[s], c[s]))} {_ml(m["value_odds"])} <span class="eyebrow">({m["value_gap"]:.1f} pts'
+                f' · not recorded)</span>{_side_result(c, s)}')
+        row = f'book {e(h)} {_ml(m["home_ml"])} / {e(a)} {_ml(m["away_ml"])} · {ours}{lean}'
+    else:
+        row = f'{ours} <span class="eyebrow">no book moneyline yet</span>'
+    return f'<dt>Moneyline</dt><dd>{row}</dd>' + _winner_row(c, names)
 
 
 def _total_row(c, sport):
@@ -470,6 +514,11 @@ def board(sport: str, title: str, lede: str, cards: list[dict], names: dict, rec
     game come first; live boards of upcoming games stay in schedule order."""
     tier1 = EDGE_TIERS[sport][0]
     records = records or RECORDS.get(sport, {})
+    try:
+        from .core import moneyline
+        moneyline.enrich(cards, sport)
+    except Exception as ex:                       # a moneyline problem never stops a board
+        print(f"[moneyline] {sport}: {type(ex).__name__}: {ex}")
     from .core import publicrec
     if not publicrec.SHOW_SEASON:            # the public site shows this week's record only (season records are private)
         stats = [s for s in (stats or []) if not publicrec.is_record_tile(s)]
@@ -512,7 +561,7 @@ def board(sport: str, title: str, lede: str, cards: list[dict], names: dict, rec
                    f'<dl class="lines"><dt>Book</dt><dd>{_fav_text(c.get("market_line"), c, names)}</dd>'
                    f'<dt>Ours</dt><dd>{_fav_text(c.get("model_line"), c, names)}</dd>'
                    f'<dt>Play</dt><dd class="{"pick" if hot else ""}">{_pick_text(c, names)}</dd>'
-                   + _total_row(c, sport) +
+                   + _total_row(c, sport) + _ml_rows(c, names) +
                    f'{_result_line(c, names)}{_firstline_row(c)}</dl>{_updated_line(c, names)}')
                 + '<div class="live" hidden></div>'
                 + (f'<a class="more" href="{game_prefix}{e(str(c["game_id"]))}.html">Full breakdown</a>' if links else "")
