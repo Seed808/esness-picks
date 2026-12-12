@@ -1,14 +1,12 @@
 name: cycle
 # schedule re-registered Dec 4, 2026 (no scheduled runs had started after the first push)
-# One job every 30 minutes from 5:07 AM to 9:37 PM Hawaii time (15:07-07:37 UTC), paused overnight:
+# One job every 30 minutes from 5:07 AM to 9:37 PM Hawaii time, paused overnight. Started by an outside timer
+# (cron-job.org calls workflow_dispatch at :07 and :37): GitHub's own schedule ran it only 2-4 times a day.
 #   collect lines, injuries and props -> build every board -> grade finished games -> Telegram alerts
 #   -> save the pick ledger -> publish the site.
 # Kept deliberately light: one job per cycle (no separate collector or watcher, no always-on loop), collected data
 # lives in the Actions cache instead of the repository, and only the pick ledger is committed.
 on:
-  schedule:
-    - cron: "7,37 15-23 * * *"
-    - cron: "7,37 0-7 * * *"
   workflow_dispatch:
     inputs:
       test_alert:
