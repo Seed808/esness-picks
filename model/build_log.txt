@@ -1,7 +1,7 @@
-Sun Dec 13 07:37:57 UTC 2026
+Sun Dec 13 15:08:14 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983        1023       12953          48        2367       14959
+Mem:           15983        1084       12883          47        2376       14898
 Swap:           3071           0        3071
 /dev/root       145G   59G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
@@ -36,8 +36,10 @@ Swap:           3071           0        3071
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:582: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
+/home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:582: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
+  sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 {
- "built_at": "2026-12-13T07:37:58+00:00",
+ "built_at": "2026-12-13T15:08:15+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -120,13 +122,13 @@ Swap:           3071           0        3071
   }
  },
  "nfl_live_week": 14,
- "nfl_questionable_active_rate": 0.6895491803278688,
+ "nfl_questionable_active_rate": 0.6908904810644831,
  "nfl_pickbook": {
   "locked": 0,
-  "updated": 0,
+  "updated": 1,
   "held": 0
  },
- "nfl_locked_now": 0,
+ "nfl_locked_now": 1,
  "nfl_chain_ok": true,
  "nfl_2026_replay": [
   {
@@ -216,11 +218,11 @@ Swap:           3071           0        3071
    },
    {
     "label": "Edge 3.0+",
-    "W": 582,
+    "W": 581,
     "L": 522,
     "P": 12,
-    "pct": 0.5271739130434783,
-    "units": 7.1
+    "pct": 0.5267452402538532,
+    "units": 6.2
    },
    {
     "label": "Edge 6.0+",
@@ -241,8 +243,8 @@ Swap:           3071           0        3071
   ],
   "accuracy": {
    "games": 1679,
-   "model_mae": 13.844431209053008,
-   "model_sd": 17.798522593264945,
+   "model_mae": 13.84437164979154,
+   "model_sd": 17.798002524807742,
    "market_mae": 11.801597051597051,
    "market_sd": 15.030748581180159,
    "lined": 1628
@@ -252,35 +254,35 @@ Swap:           3071           0        3071
  "ncaaf_2026_replay": [
   {
    "label": "All picks",
-   "W": 784,
-   "L": 760,
+   "W": 787,
+   "L": 762,
    "P": 15,
-   "pct": 0.5077720207253886,
-   "units": -47.3
+   "pct": 0.5080697224015494,
+   "units": -46.5
   },
   {
    "label": "Edge 3.0+",
-   "W": 558,
-   "L": 498,
+   "W": 559,
+   "L": 501,
    "P": 8,
-   "pct": 0.5284090909090909,
-   "units": 9.3
+   "pct": 0.5273584905660378,
+   "units": 7.2
   },
   {
    "label": "Edge 6.0+",
-   "W": 364,
-   "L": 308,
+   "W": 363,
+   "L": 307,
    "P": 4,
-   "pct": 0.5416666666666666,
-   "units": 22.9
+   "pct": 0.5417910447761194,
+   "units": 23.0
   },
   {
    "label": "Edge 10.0+",
-   "W": 176,
+   "W": 177,
    "L": 141,
    "P": 3,
-   "pct": 0.555205047318612,
-   "units": 19.0
+   "pct": 0.5566037735849056,
+   "units": 19.9
   }
  ],
  "ncaaf_locked_now": 0,
