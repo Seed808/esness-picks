@@ -364,9 +364,9 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401917569,cbb,"Saturday, December 12",UVU,PAC,2026-12-12 22:00:00+00:00,-3.5,-4.2,home,-3.5,0.7,False,False,2026-12-12T05:32:48+00:00,live,57.0,77.0,WIN
 401909722,cbb,"Saturday, December 12",MERC,SYR,2026-12-12 22:00:00+00:00,-23.5,-25.4,home,-23.5,1.9,False,False,2026-12-12T05:32:48+00:00,live,51.0,91.0,WIN
 401922266,cbb,"Saturday, December 12",IDHO,SDST,2026-12-12 22:30:00+00:00,-4.5,-7.1,home,-4.5,2.6,False,False,2026-12-12T05:32:48+00:00,live,,,
-401920126,cbb,"Saturday, December 12",MONT,CP,2026-12-12 22:30:00+00:00,-4.5,-6.0,home,-4.5,1.5,False,False,2026-12-12T05:32:48+00:00,live,,,
-401911245,cbb,"Saturday, December 12",ELON,RICH,2026-12-12 23:00:00+00:00,-7.5,-7.3,away,7.5,0.2,True,False,2026-12-12T05:32:48+00:00,live,,,
-401909549,cbb,"Saturday, December 12",FIU,XAV,2026-12-12 23:00:00+00:00,-23.5,-21.8,away,23.5,1.7,False,False,2026-12-12T05:32:48+00:00,live,,,
+401920126,cbb,"Saturday, December 12",MONT,CP,2026-12-12 22:30:00+00:00,-4.5,-6.0,home,-4.5,1.5,False,False,2026-12-12T05:32:48+00:00,live,61.0,60.0,LOSS
+401911245,cbb,"Saturday, December 12",ELON,RICH,2026-12-12 23:00:00+00:00,-7.5,-7.3,away,7.5,0.2,True,False,2026-12-12T05:32:48+00:00,live,68.0,87.0,LOSS
+401909549,cbb,"Saturday, December 12",FIU,XAV,2026-12-12 23:00:00+00:00,-23.5,-21.8,away,23.5,1.7,False,False,2026-12-12T05:32:48+00:00,live,73.0,92.0,WIN
 401917568,cbb,"Saturday, December 12",SMC,UNM,2026-12-12 23:30:00+00:00,-4.5,-2.0,away,4.5,2.5,False,False,2026-12-12T05:32:48+00:00,live,,,
 401909510,cbb,"Saturday, December 12",DEP,SLU,2026-12-12 23:30:00+00:00,-2.5,-2.1,away,2.5,0.4,True,False,2026-12-12T05:32:48+00:00,live,,,
 401906797,cbb,"Saturday, December 12",MSST,MARQ,2026-12-12 23:30:00+00:00,-8.5,-12.5,home,-8.5,4.0,False,False,2026-12-12T05:32:48+00:00,live,,,
@@ -401,3 +401,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401920352,cbb,"Sunday, December 13",PEPP,SAC,2026-12-13 22:00:00+00:00,4.5,8.0,away,-4.5,3.5,True,False,2026-12-12T22:38:04+00:00,live,,,
 401920729,cbb,"Sunday, December 13",WIU,IOWA,2026-12-13 23:00:00+00:00,-33.5,-29.9,away,33.5,3.6,True,False,2026-12-12T22:38:04+00:00,live,,,
 401921890,cbb,"Sunday, December 13",UCLA,WASH,2026-12-14 01:00:00+00:00,7.5,11.7,away,-7.5,4.2,True,False,2026-12-12T22:38:04+00:00,live,,,
+401917571,cbb,"Sunday, December 13",LMU,MCN,2026-12-14 00:00:00+00:00,-2.5,-0.6,away,2.5,1.9,True,False,2026-12-13T01:08:02+00:00,live,,,
