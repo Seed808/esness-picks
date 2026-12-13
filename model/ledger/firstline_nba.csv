@@ -31,7 +31,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401937114,nba,"Thursday, December 10",DEN,GS,2026-12-11 03:00:00+00:00,1.5,1.6,away,-1.5,0.1,True,False,2026-12-10T05:42:00+00:00,live,117.0,142.0,LOSS
 401937115,nba,"Thursday, December 10",UTAH,LAL,2026-12-11 03:00:00+00:00,-6.5,-8.1,home,-6.5,1.6,False,False,2026-12-10T05:42:00+00:00,live,120.0,119.0,LOSS
 401937116,nba,"Thursday, December 10",MIN,SAC,2026-12-11 03:00:00+00:00,9.5,10.9,away,-9.5,1.4,False,False,2026-12-10T05:42:00+00:00,live,106.0,109.0,LOSS
-401910090,nba,"Saturday, December 12",MIL,MEM,2026-12-12 22:00:00+00:00,-9.5,-10.5,home,-9.5,1.0,False,False,2026-12-12T05:32:48+00:00,live,,,
+401910090,nba,"Saturday, December 12",MIL,MEM,2026-12-12 22:00:00+00:00,-9.5,-10.5,home,-9.5,1.0,False,False,2026-12-12T05:32:48+00:00,live,103.0,136.0,WIN
 401910091,nba,"Saturday, December 12",CHA,WSH,2026-12-13 00:00:00+00:00,1.5,-4.1,home,1.5,5.6,False,False,2026-12-12T05:32:48+00:00,live,,,
 401910092,nba,"Saturday, December 12",ORL,PHI,2026-12-13 00:30:00+00:00,-3.5,-2.9,away,3.5,0.6,False,False,2026-12-12T05:32:48+00:00,live,,,
 401910093,nba,"Saturday, December 12",GS,CLE,2026-12-13 01:00:00+00:00,-3.5,-1.6,away,3.5,1.9,False,False,2026-12-12T05:32:48+00:00,live,,,
