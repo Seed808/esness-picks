@@ -400,7 +400,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401927376,cbb,"Sunday, December 13",NDSU,ILST,2026-12-13 22:00:00+00:00,-11.5,-16.9,home,-11.5,5.4,True,False,2026-12-12T22:38:04+00:00,live,73.0,94.0,WIN
 401920352,cbb,"Sunday, December 13",PEPP,SAC,2026-12-13 22:00:00+00:00,4.5,8.0,away,-4.5,3.5,True,False,2026-12-12T22:38:04+00:00,live,76.0,63.0,WIN
 401920729,cbb,"Sunday, December 13",WIU,IOWA,2026-12-13 23:00:00+00:00,-33.5,-29.9,away,33.5,3.6,True,False,2026-12-12T22:38:04+00:00,live,49.0,76.0,WIN
-401921890,cbb,"Sunday, December 13",UCLA,WASH,2026-12-14 01:00:00+00:00,7.5,11.7,away,-7.5,4.2,True,False,2026-12-12T22:38:04+00:00,live,,,
+401921890,cbb,"Sunday, December 13",UCLA,WASH,2026-12-14 01:00:00+00:00,7.5,11.7,away,-7.5,4.2,True,False,2026-12-12T22:38:04+00:00,live,91.0,78.0,WIN
 401917571,cbb,"Sunday, December 13",LMU,MCN,2026-12-14 00:00:00+00:00,-2.5,-0.6,away,2.5,1.9,True,False,2026-12-13T01:08:02+00:00,live,75.0,56.0,WIN
 401922214,cbb,"Sunday, December 13",ALCN,FGCU,2026-12-13 17:00:00+00:00,-18.5,-24.6,home,-18.5,6.1,True,False,2026-12-13T03:37:48+00:00,live,76.0,87.0,LOSS
 401906787,cbb,"Sunday, December 13",AAMU,UGA,2026-12-13 19:00:00+00:00,-26.5,-22.4,away,26.5,4.1,True,False,2026-12-13T03:37:48+00:00,live,56.0,92.0,LOSS
