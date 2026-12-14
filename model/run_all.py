@@ -961,6 +961,20 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         site.RECORDS["ncaaf"] = {t: f'{sum(x["pf"] > x["pa"] for x in gs)}-{sum(x["pf"] < x["pa"] for x in gs)}' for t, gs in _cfs.items()}
         _cf_np, _cf_ids = nopick_map(ledger_dir, "ncaaf", "ncaaf_locks.csv")
         _cf_lw = {int(cevents[g]["week"]) for g in _cf_ids if g in cevents and cevents[g].get("week")}
+        try:                                       # diagnostics for a game missing from the site (Army-Navy, Dec 12)
+            _an = "401862844"
+            _ev = cevents.get(_an, {})
+            _w = _ev.get("week")
+            _pw = sorted(set(C.tg[2026].loc[C.tg[2026]["game_id"].astype(str) == _an, "week"].tolist())) if "game_id" in C.tg[2026] else "no id col"
+            _sl = cslate(int(_w)) if _w else None
+            _es, _ = espn_ncaaf_slate(crepo, int(_w)) if _w else (None, None)
+            report["debug_army_navy"] = {"espn_week": _w, "final": _ev.get("final"), "season_type": _ev.get("season_type"),
+                                         "pbp_weeks": _pw, "pbp_last": PBP_LAST, "live_w": LIVE_W, "replay_weeks_max": max(replay_weeks),
+                                         "in_cslate": bool(_sl is not None and _an in set(_sl["game_id"].astype(str))),
+                                         "in_espn_slate": bool(_es is not None and len(_es) and _an in set(_es["game_id"].astype(str))),
+                                         "espn_slate_n": None if _es is None else len(_es)}
+        except Exception as _ex:
+            report["debug_army_navy"] = f"{type(_ex).__name__}: {_ex}"
         crows = season_pages(out, "ncaaf", "NCAAF", C, 2026, replay_weeks, cslate, cnames, cacc["model_sd"],
                              f"Wk {LIVE_W} · live", game_pages=False, locked=clocked, archive_dir=ledger_dir / "cards" / "ncaaf",
                              nopick=_cf_np, live_weeks=_cf_lw)
