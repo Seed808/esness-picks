@@ -1,7 +1,7 @@
-Mon Dec 14 04:37:50 UTC 2026
+Mon Dec 14 05:07:42 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983        1188       12591          47        2566       14794
+Mem:           15983        1112       12668          48        2565       14870
 Swap:           3071           0        3071
 /dev/root       145G   60G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
@@ -39,7 +39,7 @@ Swap:           3071           0        3071
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:582: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 {
- "built_at": "2026-12-14T04:37:51+00:00",
+ "built_at": "2026-12-14T05:07:43+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -168,10 +168,10 @@ Swap:           3071           0        3071
   {
    "label": "All picks",
    "W": 10,
-   "L": 11,
+   "L": 12,
    "P": 0,
-   "pct": 0.47619047619047616,
-   "units": -1.9
+   "pct": 0.45454545454545453,
+   "units": -2.9
   },
   {
    "label": "Edge 3.0+",
