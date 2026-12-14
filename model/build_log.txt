@@ -1,9 +1,9 @@
-Mon Dec 14 00:07:57 UTC 2026
+Mon Dec 14 00:37:51 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15700        1488       12120          47        2445       14211
+Mem:           15983        1100       12741          47        2503       14882
 Swap:           3071           0        3071
-/dev/mapper/cow-root  145G   56G   89G  39% /
+/dev/root       145G   60G   86G  41% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
   "neutral_site": p["neutral_site"].fillna(False).astype(bool),
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:927: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
@@ -39,7 +39,7 @@ Swap:           3071           0        3071
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:582: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 {
- "built_at": "2026-12-14T00:07:57+00:00",
+ "built_at": "2026-12-14T00:37:52+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -167,19 +167,19 @@ Swap:           3071           0        3071
  "nfl_live": [
   {
    "label": "All picks",
-   "W": 9,
-   "L": 9,
+   "W": 10,
+   "L": 11,
    "P": 0,
-   "pct": 0.5,
-   "units": -0.8
+   "pct": 0.47619047619047616,
+   "units": -1.9
   },
   {
    "label": "Edge 3.0+",
    "W": 1,
-   "L": 3,
+   "L": 4,
    "P": 0,
-   "pct": 0.25,
-   "units": -2.1
+   "pct": 0.2,
+   "units": -3.1
   },
   {
    "label": "Edge 6.0+",
