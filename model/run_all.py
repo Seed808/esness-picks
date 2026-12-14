@@ -933,17 +933,21 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         PBP_LAST = int(C.tg[2026]["week"].max())
 
         def cslate(w):
-            """Past-week slate: from the play-by-play while it covers the week, otherwise from the ESPN scoreboards."""
+            """Past-week slate: the play-by-play's games, plus any finished game ESPN has for the week that the
+            play-by-play does not have yet (it can lag days; Army-Navy, Dec 12, 2026 dropped off the site that way)."""
             sl = slate_from_plays(C.tg[2026], w)
-            if not sl.empty or w <= PBP_LAST:
-                return sl
-            sl, _ = espn_ncaaf_slate(crepo, w)
-            if sl.empty:
+            es, _ = espn_ncaaf_slate(crepo, w)
+            if es.empty:
                 return sl
             fin = {k: v["final"] for k, v in cevents.items() if v.get("final")}
-            return sl.assign(date=pd.to_datetime(sl["kickoff_utc"]).dt.tz_convert("Pacific/Honolulu").dt.strftime("%Y-%m-%d"),
-                             away_score=[fin.get(g, (np.nan, np.nan))[0] for g in sl["game_id"]],
-                             home_score=[fin.get(g, (np.nan, np.nan))[1] for g in sl["game_id"]])
+            es = es[es["game_id"].isin(set(fin)) & ~es["game_id"].astype(str).isin(set(sl["game_id"].astype(str)) if len(sl) else set())]
+            if es.empty:
+                return sl
+            es = es.assign(date=pd.to_datetime(es["kickoff_utc"]).dt.tz_convert("Pacific/Honolulu").dt.strftime("%Y-%m-%d"),
+                           away_score=[fin[g][0] for g in es["game_id"]], home_score=[fin[g][1] for g in es["game_id"]])
+            print(f"[ncaaf] week {w}: {len(es)} finished game(s) from ESPN not yet in the play-by-play: "
+                  + ", ".join(f"{r.away} at {r.home}" for r in es.itertuples()))
+            return pd.concat([sl, es], ignore_index=True) if len(sl) else es
         cnames = {t: t for t in set(C.tg[2026]["off"])}
         # live week: slate and first-seen lines from the collected ESPN scoreboards (ESPN ids = cfbfastR game ids)
         LIVE_W = ncaaf_current_week(cevents, now, default=7)      # rolls on its own once the week's games are over
