@@ -1,9 +1,9 @@
-Mon Dec 14 05:07:42 UTC 2026
+Mon Dec 14 05:37:50 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983        1112       12668          48        2565       14870
+Mem:           15700        1319       12215          47        2519       14380
 Swap:           3071           0        3071
-/dev/root       145G   60G   86G  41% /
+/dev/mapper/cow-root  145G   56G   89G  39% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
   "neutral_site": p["neutral_site"].fillna(False).astype(bool),
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:927: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
@@ -39,7 +39,7 @@ Swap:           3071           0        3071
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:582: UserWarning: Could not infer format, so each element will be parsed individually, falling back to `dateutil`. To ensure parsing is consistent and as-expected, please specify a format.
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 {
- "built_at": "2026-12-14T05:07:43+00:00",
+ "built_at": "2026-12-14T05:37:51+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
