@@ -273,6 +273,50 @@ def grade(gp: dict, actual: dict) -> dict:
     return gp
 
 
+def espn_nba_box(repo, game_id: str) -> dict:
+    """Final player stats from ESPN's game summary (ready minutes after the final), saved once per game in
+    data/espn/nba/box/{id}.json. The sportsdataverse box file can lag a day or more, longer than a game stays on the board."""
+    import json
+    from pathlib import Path
+    p = Path(repo) / "data" / "espn" / "nba" / "box" / f"{game_id}.json"
+    if p.exists():
+        return json.loads(p.read_text())
+    try:
+        import requests
+        s = requests.get("https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary",
+                         params={"event": str(game_id)}, headers={"User-Agent": "Mozilla/5.0 (personal sports model)"},
+                         timeout=20).json()
+    except Exception:
+        return {}
+    comp = ((s.get("header") or {}).get("competitions") or [{}])[0]
+    if not (((comp.get("status") or {}).get("type") or {}).get("completed")):
+        return {}
+    out = {}
+    for team in (s.get("boxscore") or {}).get("players", []):
+        for st in team.get("statistics", []):
+            lab = [str(x).upper() for x in (st.get("labels") or st.get("names") or [])]
+            ix = {k: lab.index(k) for k in ("MIN", "PTS", "REB", "AST", "3PT") if k in lab}
+            if len(ix) < 5:
+                continue
+            for a in st.get("athletes", []):
+                v = a.get("stats") or []
+                if len(v) <= max(ix.values()) or a.get("didNotPlay"):
+                    continue
+                try:
+                    if float(str(v[ix["MIN"]]).split(":")[0] or 0) <= 0:
+                        continue
+                    pts, reb, ast = float(v[ix["PTS"]]), float(v[ix["REB"]]), float(v[ix["AST"]])
+                    thr = float(str(v[ix["3PT"]]).split("-")[0])
+                except (ValueError, TypeError):
+                    continue
+                out[str((a.get("athlete") or {}).get("id"))] = {"points": pts, "rebounds": reb, "assists": ast, "threes": thr,
+                                                               "pra": pts + reb + ast, "pr": pts + reb, "pa": pts + ast, "ar": ast + reb}
+    if out:
+        p.parent.mkdir(parents=True, exist_ok=True)
+        p.write_text(json.dumps(out))
+    return out
+
+
 def nba_actual(box: pd.DataFrame, game_id: str) -> dict:
     g = box[(box["game_id"].astype(str) == str(game_id)) & (box["minutes"].fillna(0) > 0)]
     out = {}

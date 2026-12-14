@@ -1212,7 +1212,8 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
                         pl = BP.nba_players(c, NP, mkt, bath, injs, pace, now)
                         return BP.build_game("nba", mkt, pl, seen)
                     write_props(out, "nba", lcards, lnames, ledger_dir, now, _nba_make,
-                                actual=lambda c, gp: BP.nba_actual(bx[2027], c["game_id"]) if 2027 in bx else None)
+                                actual=lambda c, gp: BP.espn_nba_box(nrepo, c["game_id"])
+                                or (BP.nba_actual(bx[2027], c["game_id"]) if 2027 in bx else None))
             except Exception as ex:
                 print(f"[props] nba: {type(ex).__name__}: {ex}")
             nvoids = {str(r["game_id"]): r for r in nled.voids().to_dict("records") if r.get("kind", "void") == "void"}
