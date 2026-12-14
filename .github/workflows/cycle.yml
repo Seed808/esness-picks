@@ -30,6 +30,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           path: theesness-data          # the build finds the project next to its data folder under this name
+          ref: main                     # the newest saved ledger, even for a run that waited behind another one
           fetch-depth: 1
       - uses: actions/setup-python@v5
         with:
