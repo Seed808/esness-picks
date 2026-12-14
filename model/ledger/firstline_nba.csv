@@ -51,3 +51,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401910107,nba,"Monday, December 14",WSH,BOS,2026-12-15 00:30:00+00:00,-11.5,-8.6,away,11.5,2.9,True,False,2026-12-14T03:38:13+00:00,live,,,
 401910109,nba,"Monday, December 14",MIL,DAL,2026-12-15 01:00:00+00:00,-6.5,-9.5,home,-6.5,3.0,True,False,2026-12-14T03:38:13+00:00,live,,,
 401910112,nba,"Monday, December 14",ATL,PHX,2026-12-15 02:00:00+00:00,-2.5,-1.9,away,2.5,0.6,True,False,2026-12-14T03:38:13+00:00,live,,,
+401910108,nba,"Monday, December 14",MIA,CHI,2026-12-15 01:00:00+00:00,8.5,8.1,home,8.5,0.4,True,False,2026-12-14T04:08:06+00:00,live,,,
