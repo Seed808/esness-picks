@@ -69,6 +69,7 @@ jobs:
           for y in 2025 2026; do
             get $R/injuries/injuries_$y.parquet $D/nfl/injuries_$y.parquet
             get $R/weekly_rosters/roster_weekly_$y.parquet $D/nfl/roster_weekly_$y.parquet
+            get $R/snap_counts/snap_counts_$y.parquet $D/nfl/snap_counts_$y.parquet || true
           done
           get $S/espn_nba_pbp/play_by_play_2027.parquet $D/nba/play_by_play_2027.parquet
           for y in 2026 2027; do get $S/espn_nba_player_boxscores/player_box_$y.parquet $D/nba/player_box_$y.parquet; done

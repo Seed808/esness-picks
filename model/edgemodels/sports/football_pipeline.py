@@ -97,9 +97,15 @@ class FootballModel:
                 gp = fb.project_game_sam(fr, cfg, g, qa)
             else:
                 gp = fb.project_game(fr, pm, cfg, g, qa)
+            ia, ih = g.get("away_inj"), g.get("home_inj")       # non-QB injuries (nfl_player_value), live board only
+            if isinstance(ia, dict) and isinstance(ih, dict):
+                gp.away_parts["Injuries"] = -ia["off"] + ih["def"]
+                gp.home_parts["Injuries"] = -ih["off"] + ia["def"]
             card = gp.card(_num(g.get("spread_home")), _num(g.get("total")),
                            margin_sd or cfg.margin_sd, total_sd or cfg.total_sd, self.margin_dists.get(season))
             card["qb"] = qb_rows
+            if isinstance(ia, dict) and isinstance(ih, dict):
+                card["injuries"] = {"away": ia, "home": ih}
             card["week"] = week
             card["rest"] = {"away": g.get("away_rest"), "home": g.get("home_rest")}
             card["kickoff"] = g.get("kickoff", "")

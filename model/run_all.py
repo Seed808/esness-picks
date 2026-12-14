@@ -769,10 +769,23 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
             if e.get("time_valid", True):
                 kick[gid] = str(pd.Timestamp(e["kickoff_utc"]))
         slate["date"] = pd.to_datetime(slate["date"]).dt.strftime("%A, %B %-d")
+        AV = nfl_injuries.Availability(*nfl_injuries.load(2026, data / "nfl"))
+        _sc = data / "nfl" / "snap_counts_2026.parquet"
+        if _sc.exists():                           # non-QB injuries move the game line (nfl_player_value)
+            from edgemodels.sports.nfl_player_value import PlayerValue
+            PV = PlayerValue(pd.read_parquet(_sc), AV.ros)
+            slate["away_inj"], slate["home_inj"] = None, None
+            slate["away_inj"] = slate["away_inj"].astype(object); slate["home_inj"] = slate["home_inj"].astype(object)
+            for i, r in slate.iterrows():
+                for side in ("away", "home"):
+                    slate.at[i, f"{side}_inj"] = PV.game_adjustment(r[side], NFL_W, AV.for_team(NFL_W, r[side]))
+            report["nfl_injury_points"] = {f'{r.away}@{r.home}': [r.away_inj["off"], r.away_inj["def"], r.home_inj["off"], r.home_inj["def"]]
+                                           for r in slate.itertuples()}
+        else:
+            print("[nfl] no snap counts file yet: non-QB injuries not in the lines this run")
         built = M.build(2026, NFL_W)
         cards = M.project_slate(2026, NFL_W, slate, margin_sd=acc["model_sd"], built=built)
         P = FootballProps(built[4], built[0], acc["model_sd"], 13.1)
-        AV = nfl_injuries.Availability(*nfl_injuries.load(2026, data / "nfl"))
         report["nfl_questionable_active_rate"] = AV.q
         for c in cards:
             c["records"] = rec
@@ -784,7 +797,8 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
             sa, sh = starters[(c["game_id"], "away")], starters[(c["game_id"], "home")]
             c["starters"] = f'{sa.get("starter") or "?"} / {sh.get("starter") or "?"}'
             c["inputs_used"] = {"qb": [sa, sh], "line": line_seen.get(c["game_id"]),
-                                "injury_report": f"nflverse Week {NFL_W} report + ESPN injury list"}
+                                "injury_report": f"nflverse Week {NFL_W} report + ESPN injury list; non-QB players out move the line "
+                                                 "(position value x snap share, last 4 games)"}
         # picks update until kickoff: newest roster + newest line; the last version before kickoff is graded
         led = Ledger(ledger_dir / "nfl_locks.csv")
         sync_stats = pickbook.sync(led, cards, kick, ledger_dir / "cards" / "nfl", now, _clean, "nfl", held=held,
