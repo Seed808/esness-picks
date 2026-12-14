@@ -427,3 +427,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921737,cbb,"Monday, December 14",ASU,ORST,2026-12-15 03:00:00+00:00,1.5,-5.2,home,1.5,6.7,True,False,2026-12-13T22:37:48+00:00,live,,,
 401921730,cbb,"Monday, December 14",UNCO,STAN,2026-12-15 03:00:00+00:00,-22.5,-20.7,away,22.5,1.8,True,False,2026-12-13T22:37:48+00:00,live,,,
 401926860,cbb,"Monday, December 14",TOW,HOW,2026-12-15 00:00:00+00:00,1.5,1.0,home,1.5,0.5,True,False,2026-12-14T01:07:56+00:00,live,,,
+401912713,cbb,"Tuesday, December 15",UNC,NCSU,2026-12-16 00:00:00+00:00,1.5,0.2,home,1.5,1.3,True,False,2026-12-14T20:08:07+00:00,live,,,
