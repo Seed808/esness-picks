@@ -461,3 +461,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909767,cbb,"Tuesday, December 15",CP,COLO,2026-12-16 02:00:00+00:00,-17.5,-16.4,away,17.5,1.1,True,False,2026-12-14T21:08:03+00:00,live,,,
 401909734,cbb,"Tuesday, December 15",GWEB,WAKE,2026-12-16 02:00:00+00:00,-28.5,-33.6,home,-28.5,5.1,True,False,2026-12-14T21:08:03+00:00,live,,,
 401917574,cbb,"Tuesday, December 15",APSU,SEA,2026-12-16 03:00:00+00:00,-14.5,-15.5,home,-14.5,1.0,True,False,2026-12-14T21:08:03+00:00,live,,,
+401920375,cbb,"Tuesday, December 15",UCSD,STMN,2026-12-16 01:00:00+00:00,-6.5,-15.2,home,-6.5,8.7,True,False,2026-12-14T21:37:58+00:00,live,,,
