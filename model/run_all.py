@@ -609,6 +609,19 @@ def season_pages(out, sport, label, model, season, weeks, slate_fn, names, margi
                 if c.get("locked"):
                     continue
                 kind, why = (nopick or {}).get(str(c["game_id"]), ("no_edge", "No pick: never locked before kickoff"))
+                hp = Path(archive_dir) / f"{c['game_id']}.history.json" if archive_dir else None
+                if c.get("market_line") is None and hp is not None and hp.exists():
+                    try:                            # the feed has no line for it: show the last live line
+                        hs = [h for h in json.loads(hp.read_text()) if h.get("market_line") is not None]
+                        if hs:                      # and the live model numbers, not a replay that saw the game
+                            c["market_line"] = hs[-1]["market_line"]
+                            if hs[-1].get("model_line") is not None and c.get("proj_away") is not None:
+                                tot = float(c["proj_away"]) + float(c["proj_home"])
+                                c["model_line"] = hs[-1]["model_line"]
+                                c["proj_away"] = round((tot + c["model_line"]) / 2, 1)
+                                c["proj_home"] = round((tot - c["model_line"]) / 2, 1)
+                    except (ValueError, KeyError, TypeError):
+                        pass
                 c[kind] = why
                 c["live_nopick"] = True
                 c["kickoff"] = f'{c.get("kickoff") or ""} · {"HOLD" if kind == "hold" else "NO EDGE"} live, no official pick'
@@ -932,10 +945,26 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         cevents = espn_ncaaf_events(crepo)
         PBP_LAST = int(C.tg[2026]["week"].max())
 
+        # The play-by-play sometimes files a late game under the week before (Army-Navy, Dec 12, 2026 sat in week 15
+        # with the Dec 5 title games). A game played 6+ days after its week's first game belongs to the next week.
+        _hg = C.tg[2026][C.tg[2026]["off"] == C.tg[2026]["home"]][["game_id", "week", "date"]].copy()
+        _hg["d"] = pd.to_datetime(_hg["date"], errors="coerce", utc=True)
+        _hg["first"] = _hg.groupby("week")["d"].transform("min")
+        _moved = {str(r.game_id): int(r.week) + 1 for r in _hg.itertuples()
+                  if pd.notna(r.d) and pd.notna(r.first) and (r.d - r.first).days >= 6}
+        if _moved:
+            print(f"[ncaaf] moved to the next week (played 6+ days after the week began): {_moved}")
+
         def cslate(w):
             """Past-week slate: the play-by-play's games, plus any finished game ESPN has for the week that the
             play-by-play does not have yet (it can lag days; Army-Navy, Dec 12, 2026 dropped off the site that way)."""
             sl = slate_from_plays(C.tg[2026], w)
+            if len(_moved):                         # late games the play-by-play files under the week before
+                sl = sl[~sl["game_id"].astype(str).isin({g for g, mw in _moved.items() if mw != w})]
+                prev = slate_from_plays(C.tg[2026], w - 1)
+                prev = prev[prev["game_id"].astype(str).isin({g for g, mw in _moved.items() if mw == w})]
+                if len(prev):
+                    sl = pd.concat([sl, prev], ignore_index=True) if len(sl) else prev.reset_index(drop=True)
             es, _ = espn_ncaaf_slate(crepo, w)
             if es.empty:
                 return sl
@@ -961,10 +990,11 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         site.RECORDS["ncaaf"] = {t: f'{sum(x["pf"] > x["pa"] for x in gs)}-{sum(x["pf"] < x["pa"] for x in gs)}' for t, gs in _cfs.items()}
         _cf_np, _cf_ids = nopick_map(ledger_dir, "ncaaf", "ncaaf_locks.csv")
         _cf_lw = {int(cevents[g]["week"]) for g in _cf_ids if g in cevents and cevents[g].get("week")}
+        _cf_lw |= {_moved[g] for g in _cf_ids if g not in cevents and g in _moved}     # ESPN copy no longer cached
         try:                                       # diagnostics for a game missing from the site (Army-Navy, Dec 12)
             _an = "401862844"
             _ev = cevents.get(_an, {})
-            _w = _ev.get("week")
+            _w = _ev.get("week") or _moved.get(_an)
             _pw = sorted(set(C.tg[2026].loc[C.tg[2026]["game_id"].astype(str) == _an, "week"].tolist())) if "game_id" in C.tg[2026] else "no id col"
             _sl = cslate(int(_w)) if _w else None
             _es, _ = espn_ncaaf_slate(crepo, int(_w)) if _w else (None, None)

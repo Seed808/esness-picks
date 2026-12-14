@@ -127,7 +127,7 @@ jobs:
           set -e
           tail -c 20000 $W/run_out.txt >> $L
           echo "exit code: $rc" >> $L
-          grep -a "^\[ncaaf\] week" $W/run_out.txt | tail -5 || true
+          grep -a "^\[ncaaf\]" $W/run_out.txt | tail -5 || true
           python -c "import json; print('army-navy check:', json.load(open('$W/site/report.json')).get('debug_army_navy'))" 2>/dev/null || true
           [ $rc -eq 0 ]
           for sp in $(python -c "import json; print(' '.join(json.load(open('$W/site/report.json')).get('failed_sports', [])))" 2>/dev/null); do
