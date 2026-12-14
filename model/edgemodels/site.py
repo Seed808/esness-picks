@@ -250,10 +250,10 @@ def _mlb_lines(c, names):
     if c.get("hold"):
         out += '<dt>Play</dt><dd><span class="res-PUSH"><b>HOLD</b></span> <span class="eyebrow">starter not confirmed</span></dd>'
     elif c.get("no_edge") and c.get("ml_edge") is not None:
-        lean = ""
-        if c.get("ml_pick") in ("home", "away"):
-            lean = (f' · lean {e(names.get(c[c["ml_pick"]], c[c["ml_pick"]]))} {_ml(c.get("ml_odds"))}'
-                    f' <span class="eyebrow">not recorded</span>')
+        # unrecorded lean = the side we expect to win (same as the Winner row), never an underdog price lean
+        w = (c.get("mline") or {}).get("winner") or ("home" if c.get("p_home", 0.5) >= 0.5 else "away")
+        lean = (f' · lean {e(names.get(c[w], c[w]))} {_ml(c.get(w + "_ml"))}'
+                f' <span class="eyebrow">not recorded</span>')
         out += (f'<dt>Play</dt><dd><span class="res-PUSH"><b>NO EDGE</b></span> '
                 f'<span class="eyebrow">({c["ml_edge"]:.1f} pts)</span>{lean}</dd>')
     elif c.get("ml_pick"):
