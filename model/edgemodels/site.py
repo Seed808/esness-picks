@@ -354,8 +354,11 @@ def _ml_rows(c, names):
     ours = f'ours {e(h)} {100 * m["p_home"]:.0f}% (fair {_ml(m["fair_home"])} / {_ml(m["fair_away"])})'
     if m.get("home_ml") is not None:
         s = m["value_side"]
-        lean = (f' · lean {e(names.get(c[s], c[s]))} {_ml(m["value_odds"])} <span class="eyebrow">({m["value_gap"]:.1f} pts'
-                f' · not recorded)</span>{_side_result(c, s)}')
+        if s == m["winner"]:               # a price lean only when it is on the side we expect to win
+            lean = (f' · value {e(names.get(c[s], c[s]))} {_ml(m["value_odds"])} <span class="eyebrow">({m["value_gap"]:.1f} pts'
+                    f' · not recorded)</span>{_side_result(c, s)}')
+        else:                              # no "lean" on a team the card expects to lose (Rams at SF, Dec 13)
+            lean = ' <span class="eyebrow">· no moneyline value on the expected winner</span>'
         row = f'book {e(h)} {_ml(m["home_ml"])} / {e(a)} {_ml(m["away_ml"])} · {ours}{lean}'
     else:
         row = f'{ours} <span class="eyebrow">no book moneyline yet</span>'
