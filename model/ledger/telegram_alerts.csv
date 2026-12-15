@@ -372,3 +372,9 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-15T22:14:55+00:00,nba,401910119,new,2,Phoenix Suns,+5.5,5.7,True
 2026-12-15T22:42:55+00:00,nba,401910125,new,2,Memphis Grizzlies,+1.5,6.4,True
 2026-12-15T22:42:57+00:00,cbb,401918953,new,1,Long Island University Sharks,+34.5,3.1,True
+2026-12-15T23:15:09+00:00,cbb,401921725,new,2,Miami Hurricanes,-46.5,6.3,True
+2026-12-15T23:15:09+00:00,cbb,401921145,new,1,Elon Phoenix,-4.5,4.7,True
+2026-12-15T23:15:09+00:00,cbb,401909723,new,1,Syracuse Orange,-30.5,4.1,True
+2026-12-15T23:15:09+00:00,cbb,401921758,new,1,UCF Knights,-16.5,3.5,True
+2026-12-15T23:15:09+00:00,cbb,401921111,new,1,Southern Indiana Screaming Eagles,+2.5,3.3,True
+2026-12-15T23:15:09+00:00,cbb,401922236,new,1,UNC Asheville Bulldogs,+9.5,3.0,True
