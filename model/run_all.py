@@ -188,12 +188,12 @@ def first_lock_date(*paths) -> str:
 
 NCAAF_MODEL = "v2 · live from Oct 16, 2026"
 # Dec 11, 2026: 239-286 ATS, 599-566 O/U since Nov 16; the model's gaps from the book showed no predictive value.
-CBB_PICKS_PAUSED = True
+CBB_PICKS_PAUSED = False
 # Dec 11, 2026: 116-126 ATS, 122-147 O/U since Nov 21; the model's gaps from the book showed no predictive value.
-NBA_PICKS_PAUSED = True
+NBA_PICKS_PAUSED = False
 # Dec 11, 2026: 167-172 ATS, 143-168 O/U this season; the model's gaps from the book showed no predictive value,
 # and bowl opt-outs are invisible to it.
-NCAAF_PICKS_PAUSED = True
+NCAAF_PICKS_PAUSED = False
 CBB_RECORD_FROM = pd.Timestamp("2026-11-16").date()   # college basketball: preview tracker until this Hawaii date
 NO_EDGE = 0.5   # points: a model within half a point of the line takes no side (shown as NO EDGE, not graded)
 

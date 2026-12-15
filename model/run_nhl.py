@@ -30,7 +30,7 @@ LOCK_EXTRA = ["market", "odds"]
 # so they are no longer picks.
 NO_EDGE_ML = 5.0
 # Dec 11, 2026: 1-12 since Dec 3 (12 of 13 picks underdogs). Paused until the lineup-aware model passes a backtest.
-PICKS_PAUSED = True
+PICKS_PAUSED = False
 
 
 def _clean(o):

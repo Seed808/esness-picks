@@ -18,7 +18,7 @@ LOCKS = {"nfl": "nfl_locks.csv", "ncaaf": "ncaaf_locks.csv", "nba": "nba_locks.c
          "nhl": "nhl_locks.csv", "mlb": "mlb_locks.csv"}
 ML = {"nhl", "mlb"}
 # sports whose record picks are paused (Dec 11, 2026): the site shows "Paused" instead of any record numbers
-PAUSED = {"ncaaf", "nba", "cbb", "nhl"}
+PAUSED: set = set()           # Dec 15, 2026: all sports live again
 PAUSE_NOTE = "Picks paused while the model is rebuilt. Projections only; picks return when a new version beats the book in testing."
 
 
