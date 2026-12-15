@@ -354,3 +354,6 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-15T20:15:49+00:00,cbb,401906766,new,1,South Florida Bulls,+7.5,5.9,True
 2026-12-15T20:15:51+00:00,cbb,401921069,new,1,Texas State Bobcats,-8.5,4.7,True
 2026-12-15T20:15:53+00:00,cbb,401917576,new,1,Portland Pilots,+10.5,3.3,True
+2026-12-15T21:15:31+00:00,cbb,401917943,new,1,Central Arkansas Bears,-11.5,3.9,True
+2026-12-15T21:15:33+00:00,cbb,401926136,new,1,Rutgers Scarlet Knights,-23.5,5.4,True
+2026-12-15T21:15:34+00:00,cbb,401911945,new,2,Georgia Southern Eagles,-2.5,6.0,True
