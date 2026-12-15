@@ -357,3 +357,9 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-15T21:15:31+00:00,cbb,401917943,new,1,Central Arkansas Bears,-11.5,3.9,True
 2026-12-15T21:15:33+00:00,cbb,401926136,new,1,Rutgers Scarlet Knights,-23.5,5.4,True
 2026-12-15T21:15:34+00:00,cbb,401911945,new,2,Georgia Southern Eagles,-2.5,6.0,True
+2026-12-15T21:44:50+00:00,nba,401910118,new,2,LA Clippers,+2.5,5.4,True
+2026-12-15T21:44:52+00:00,cbb,401906788,new,1,West Georgia Wolves,+31.5,4.4,True
+2026-12-15T21:44:54+00:00,cbb,401928816,new,2,Toledo Rockets,-6.5,6.4,True
+2026-12-15T21:44:56+00:00,cbb,401911055,new,1,Bowling Green Falcons,+2.5,4.2,True
+2026-12-15T21:44:57+00:00,cbb,401906857,new,1,Morehead State Eagles,+31.5,3.9,True
+2026-12-15T21:44:59+00:00,cbb,401911950,new,1,Louisiana Tech Bulldogs,-1.5,4.1,True

@@ -1,4 +1,7 @@
-[alerts] new cbb 401917943: sent
-[alerts] new cbb 401926136: sent
-[alerts] new cbb 401911945: sent
-[alerts] 3 alert(s) recorded; 146 live cards checked
+[alerts] new nba 401910118: sent
+[alerts] new cbb 401906788: sent
+[alerts] new cbb 401928816: sent
+[alerts] new cbb 401911055: sent
+[alerts] new cbb 401906857: sent
+[alerts] new cbb 401911950: sent
+[alerts] 6 alert(s) recorded; 156 live cards checked
