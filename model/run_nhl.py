@@ -164,7 +164,7 @@ def nhl_section(out: Path, repo: Path, ledger_dir: Path, report: dict, now: date
     site.NAMES["nhl"] = names
     lname = "nhl_locks.csv" if live else "nhl_preview_locks.csv"
     led = Ledger(ledger_dir / lname, extra_cols=LOCK_EXTRA)
-    no_edge = {str(c["game_id"]): (f'our win chance is {c["ml_edge"]:.1f} points from the market\'s, under {NO_EDGE_ML:g}')
+    no_edge = {str(c["game_id"]): (f'expected winner at {50 + c["ml_edge"]:.0f}%, under {50 + NO_EDGE_ML:g}%')
                for c in cards if c.get("ml_edge") is not None and c["ml_edge"] < NO_EDGE_ML}
     if PICKS_PAUSED:                       # nothing new is locked; picks already locked before this stay as they are
         no_edge = {str(c["game_id"]): "NHL picks paused while the model is rebuilt with lineup news"
@@ -206,7 +206,7 @@ def nhl_section(out: Path, repo: Path, ledger_dir: Path, report: dict, now: date
     big = max(withl, key=lambda c: c["ml_edge"]) if withl else None
     stats = [{"k": lab, "v": f'{summ[0]["W"]}-{summ[0]["L"]}-{summ[0]["P"]}',
               "s": f"{len(rows)} picks locked" + ("" if live else f" · record starts {NHL_RECORD_FROM:%b %-d}"), "href": "record.html"},
-             {"k": f"Win-chance gap {NO_EDGE_ML:g}+", "v": str(sum(c["ml_edge"] >= NO_EDGE_ML for c in withl)), "s": "points over the no-vig market"}]
+             {"k": f"Winner {50 + NO_EDGE_ML:g}%+", "v": str(sum(c["ml_edge"] >= NO_EDGE_ML for c in withl)), "s": "games with a pick (book 70% + ours 30%)"}]
     if big:
         stats.append({"k": "Biggest gap", "v": f'{big["ml_edge"]:.1f}', "s": f'{names.get(big["away"], big["away"])} at '
                       f'{names.get(big["home"], big["home"])}', "href": f'game/{big["game_id"]}.html'})
@@ -215,9 +215,9 @@ def nhl_section(out: Path, repo: Path, ledger_dir: Path, report: dict, now: date
     alerts.audit_times("nhl", cards, kick, ev, now)
     lede = ("Expected goals from every unblocked shot (distance, angle, rebound, shot type, man advantage), opponent-adjusted "
             "team ratings for and against (a quarter from actual goals), the probable starting goalie's goals saved above "
-            "expected, and a cost for playing the second night of a back-to-back. Picks are on the moneyline, only when our "
-            f"win chance beats DraftKings' no-vig chance by {NO_EDGE_ML:g}+ points; under that the card says NO EDGE and nothing is "
-            "graded. Picks update until puck drop; the last version is graded. Model v2 from Nov 17, 2026: before that every "
+            "expected, and a cost for playing the second night of a back-to-back. Picks are on the moneyline: the team we expect "
+            f"to win (DraftKings' no-vig chance 70%, ours 30%), when that is {50 + NO_EDGE_ML:g}% or more; under that the card says "
+            "NO EDGE and nothing is graded. From Dec 15, 2026 picks are the expected winner, not the better price. Picks update until puck drop; the last version is graded. Model v2 from Nov 17, 2026: before that every "
             "game with a line was a pick. ")
     lede += "" if live else (f"PREVIEW: until {NHL_RECORD_FROM:%B %-d} picks go on a separate preview tracker, not the record, and "
                              "send no alerts.")

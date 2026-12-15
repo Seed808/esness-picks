@@ -14,6 +14,8 @@ NHL model on real play-by-play (scripts/fetch_nhl.py -> data/nhl).
 """
 from __future__ import annotations
 
+import math
+
 import numpy as np
 import pandas as pd
 
@@ -191,11 +193,15 @@ class NHLModel:
         c["home_ml"], c["away_ml"] = hm, am
         if hm is not None and am is not None:
             mh, ma = no_vig(american_to_prob(hm), american_to_prob(am))
-            side = "home" if p_home > mh else "away"
-            p = p_home if side == "home" else 1 - p_home
+            # Dec 15, 2026: the pick is the team we expect to win (book 70%, our model 30%, the same blend as the
+            # Winner row on every card), not the better price. ml_edge = points above a coin flip (55% -> 5.0).
+            lg = lambda x: math.log(min(max(x, 1e-6), 1 - 1e-6) / (1 - min(max(x, 1e-6), 1 - 1e-6)))
+            pw = 1 / (1 + math.exp(-(0.7 * lg(mh) + 0.3 * lg(p_home))))
+            side = "home" if pw >= 0.5 else "away"
+            p = pw if side == "home" else 1 - pw
             odds = hm if side == "home" else am
-            c.update(market_p_home=mh, ml_pick=side, ml_odds=odds, ml_prob=p, ml_edge=round(100 * abs(p_home - mh), 1),
-                     ml_ev=ev_per_unit(p, odds))
+            c.update(market_p_home=mh, ml_pick=side, ml_odds=odds, ml_prob=p, ml_edge=round(100 * (p - 0.5), 1),
+                     ml_ev=ev_per_unit(p, odds), p_winner_home=pw)
         if g.get("total") is not None:
             T = float(g["total"])
             po, pu = float((tot > T).mean()), float((tot < T).mean())
