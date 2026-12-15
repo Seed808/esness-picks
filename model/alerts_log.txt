@@ -1,8 +1,2 @@
-[alerts] digest cbb part 1: 15 plays sent
-[alerts] digest cbb part 2: 2 plays sent
-[alerts] digest ncaaf part 1: 15 plays sent
-[alerts] digest ncaaf part 2: 7 plays sent
-[alerts] new nfl 2026_15_JAX_HOU: sent
-[alerts] withdrawn nfl 2026_15_NYJ_ARI: sent
-[alerts] new nba 401910116: sent
-[alerts] 42 alert(s) recorded; 131 live cards checked
+[alerts] new cbb 401921039: sent
+[alerts] 1 alert(s) recorded; 131 live cards checked

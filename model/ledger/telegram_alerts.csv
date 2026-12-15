@@ -348,3 +348,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-15T15:16:29+00:00,nfl,2026_15_JAX_HOU,new,1,Jacksonville Jaguars,+3.5,4.3,True
 2026-12-15T15:16:31+00:00,nfl,2026_15_NYJ_ARI,withdrawn,0,Arizona Cardinals,+3.5,3.1,True
 2026-12-15T15:16:33+00:00,nba,401910116,new,1,Portland Trail Blazers,+1.5,4.2,True
+2026-12-15T15:42:24+00:00,cbb,401921039,new,1,Tulsa Golden Hurricane,-23.5,3.1,True
