@@ -142,11 +142,15 @@ def project(br: mb.BaseballRatings, cfg: mb.BaseballConfig, g: dict) -> dict:
     c["home_ml"], c["away_ml"] = hm, am
     if hm is not None and am is not None:
         mh, ma = no_vig(american_to_prob(hm), american_to_prob(am))
-        side = "home" if p_home > mh else "away"
-        p = p_home if side == "home" else 1 - p_home
+        # Dec 15, 2026: the pick is the team we expect to win (book 70%, ours 30%), not the better price;
+        # ml_edge = points above a coin flip
+        from ..core.moneyline import blend_winner
+        pw = blend_winner(mh, p_home)
+        side = "home" if pw >= 0.5 else "away"
+        p = pw if side == "home" else 1 - pw
         odds = hm if side == "home" else am
-        c.update(market_p_home=mh, ml_pick=side, ml_odds=odds, ml_prob=p,
-                 ml_edge=round(100 * abs(p_home - mh), 1), ml_ev=ev_per_unit(p, odds))
+        c.update(market_p_home=mh, ml_pick=side, ml_odds=odds, ml_prob=p, p_winner_home=pw,
+                 ml_edge=round(100 * (p - 0.5), 1), ml_ev=ev_per_unit(p, odds))
     if g.get("total") is not None:
         T = float(g["total"])
         po, pu = float((tot > T).mean()), float((tot < T).mean())

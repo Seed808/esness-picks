@@ -202,6 +202,12 @@ class NHLModel:
             odds = hm if side == "home" else am
             c.update(market_p_home=mh, ml_pick=side, ml_odds=odds, ml_prob=p, ml_edge=round(100 * (p - 0.5), 1),
                      ml_ev=ev_per_unit(p, odds), p_winner_home=pw)
+        if g.get("home_pl") in (-1.5, 1.5):        # puck line: chance each side covers, from the same simulation
+            fav = "home" if g["home_pl"] < 0 else "away"
+            pf = c["p_home_by2"] if fav == "home" else c["p_away_by2"]
+            side = fav if pf >= 0.5 else ("away" if fav == "home" else "home")
+            c["puck"] = {"fav": fav, "p_fav_cover": pf, "home_line": g["home_pl"], "home_odds": g.get("home_pl_odds"),
+                         "away_odds": g.get("away_pl_odds"), "side": side, "p": pf if side == fav else 1 - pf}
         if g.get("total") is not None:
             T = float(g["total"])
             po, pu = float((tot > T).mean()), float((tot < T).mean())

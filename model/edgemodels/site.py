@@ -255,12 +255,25 @@ def _mlb_lines(c, names):
         lean = (f' · lean {e(names.get(c[w], c[w]))} {_ml(c.get(w + "_ml"))}'
                 f' <span class="eyebrow">not recorded</span>')
         out += (f'<dt>Play</dt><dd><span class="res-PUSH"><b>NO EDGE</b></span> '
-                f'<span class="eyebrow">({c["ml_edge"]:.1f} pts)</span>{lean}</dd>')
+                f'<span class="eyebrow">({50 + c["ml_edge"]:.0f}% to win)</span>{lean}</dd>')
     elif c.get("ml_pick"):
         hot = c["ml_edge"] >= EDGE_TIERS[c.get("sport", "mlb")][0] and c["ml_ev"] > 0
         team = names.get(c[c["ml_pick"]], c[c["ml_pick"]])
         out += (f'<dt>Play</dt><dd class="{"pick" if hot else ""}">{e(team)} {_ml(c["ml_odds"])} '
-                f'<span class="eyebrow">({c["ml_edge"]:.1f} pts · EV {c["ml_ev"]:+.3f})</span></dd>')
+                f'<span class="eyebrow">({50 + c["ml_edge"]:.0f}% to win)</span></dd>')
+    pk = c.get("puck")
+    if pk:                                        # NHL puck line: shown, never recorded
+        hl = pk["home_line"]
+        book = (f'{e(h)} {hl:+g} {_ml(pk.get("home_odds"))} / {e(a)} {-hl:+g} {_ml(pk.get("away_odds"))}')
+        fav = h if pk["fav"] == "home" else a
+        s_ = pk["side"]
+        sl = hl if s_ == "home" else -hl
+        res = ""
+        if c.get("final_home") is not None and c.get("final_away") is not None:
+            mg = (c["final_home"] - c["final_away"]) * (1 if s_ == "home" else -1)
+            res = f' <span class="res-{"WIN" if mg + sl > 0 else "LOSS"}">{"WIN" if mg + sl > 0 else "LOSS"}</span>'
+        out += (f'<dt>Puck line</dt><dd>book {book} · ours {e(fav)} by 2+ {100 * pk["p_fav_cover"]:.0f}% · '
+                f'lean {e(names.get(c[s_], c[s_]))} {sl:+g} {100 * pk["p"]:.0f}% <span class="eyebrow">not recorded</span>{res}</dd>')
     out += _total_row(c, c.get("sport", "mlb")) + _winner_row(c, names)
     if c.get("final_home") is not None:
         res = " ".join(f'<span class="res-{r}">{m} {r}</span>' for m, r in

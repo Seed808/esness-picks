@@ -208,8 +208,10 @@ def market_view(sims: dict, cfg: BaseballConfig = MLB, home_ml=None, away_ml=Non
         ph, pa = no_vig(american_to_prob(home_ml), american_to_prob(away_ml))
         out["market_p_home"] = ph
         out["ml_edge_home"] = out["p_home"] - ph
-        side = "home" if out["p_home"] > ph else "away"
-        p = out["p_home"] if side == "home" else 1 - out["p_home"]
+        from ..core.moneyline import blend_winner          # Dec 15, 2026: expected winner, not the better price
+        pw = blend_winner(ph, out["p_home"])
+        side = "home" if pw >= 0.5 else "away"
+        p = pw if side == "home" else 1 - pw
         out["ml_pick"] = side
         out["ml_ev"] = ev_per_unit(p, home_ml if side == "home" else away_ml)
     tot = sims["home"] + sims["away"]

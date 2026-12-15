@@ -23,6 +23,13 @@ ESPN_ROOT: Path | None = None                         # set by run_all: <repo>/d
 _index: dict = {}
 
 
+def blend_winner(p_book: float, p_ours: float, w: float = None) -> float:
+    """Chance the home team wins: book and our model blended on the log-odds scale (WINNER_MODEL_WEIGHT on ours)."""
+    w = WINNER_MODEL_WEIGHT if w is None else w
+    lg = lambda x: math.log(min(max(x, 1e-6), 1 - 1e-6) / (1 - min(max(x, 1e-6), 1 - 1e-6)))
+    return 1 / (1 + math.exp(-((1 - w) * lg(p_book) + w * lg(p_ours))))
+
+
 def _odds(x):
     if isinstance(x, dict):
         for k in ("close", "current", "open"):

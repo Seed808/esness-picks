@@ -62,6 +62,17 @@ def _odds(d):
     return None
 
 
+def _line(d):
+    d = d or {}
+    for k in ("close", "open"):
+        v = (d.get(k) or {}).get("line")
+        try:
+            return float(str(v).replace("+", ""))
+        except (TypeError, ValueError):
+            continue
+    return None
+
+
 def espn_events(repo: Path) -> dict:
     """event id -> teams, names, kickoff, final score, newest pre-game moneyline / total (DraftKings via ESPN)."""
     out = {}
@@ -97,6 +108,10 @@ def espn_events(repo: Path) -> dict:
                     if hm is not None and am is not None:
                         row.update(home_ml=hm, away_ml=am, total=o.get("overUnder"), over_odds=_odds(tot.get("over")),
                                    under_odds=_odds(tot.get("under")), line_seen=f.stem)
+                        ps = o.get("pointSpread") or {}          # puck line (-1.5 / +1.5), shown, never recorded
+                        hl = _line(ps.get("home"))
+                        if hl is not None:
+                            row.update(home_pl=hl, home_pl_odds=_odds(ps.get("home")), away_pl_odds=_odds(ps.get("away")))
     return out
 
 
@@ -134,7 +149,7 @@ def nhl_section(out: Path, repo: Path, ledger_dir: Path, report: dict, now: date
         g = {"game_id": v["game_id"], "date": (ko - pd.Timedelta(hours=10)).strftime("%A, %B %-d"), "away": ma, "home": mh,
              "date_utc": v["kickoff_utc"], "home_b2b": (d - pd.Timedelta(days=1)) in played.get(v["home"], set()),
              "away_b2b": (d - pd.Timedelta(days=1)) in played.get(v["away"], set()),
-             **{k: v.get(k) for k in ("home_ml", "away_ml", "total", "over_odds", "under_odds")}}
+             **{k: v.get(k) for k in ("home_ml", "away_ml", "total", "over_odds", "under_odds", "home_pl", "home_pl_odds", "away_pl_odds")}}
         named = {}
         for side in ("away", "home"):
             pr = (v.get("probables") or {}).get(side)
