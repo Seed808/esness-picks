@@ -303,3 +303,6 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-12T06:12:57+00:00,cbb,401911462,withdrawn,0,Sam Houston Bearkats,+13.5,5.8,True
 2026-12-12T06:12:59+00:00,cbb,401929007,withdrawn,0,SE Louisiana Lions,+11.5,4.3,True
 2026-12-12T23:41:14+00:00,nfl,2026_14_CHI_MIA,upgrade,2,Miami Dolphins,+17.5,6.1,True
+2026-12-15T06:13:28+00:00,nfl,2026_15_SEA_PHI,new,1,Philadelphia Eagles,+11.5,3.3,True
+2026-12-15T06:13:29+00:00,nfl,2026_15_CIN_CAR,new,1,Carolina Panthers,+3.5,3.8,True
+2026-12-15T06:13:31+00:00,nfl,2026_15_NYJ_ARI,new,1,Arizona Cardinals,+3.5,3.1,True
