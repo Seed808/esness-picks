@@ -306,3 +306,45 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-15T06:13:28+00:00,nfl,2026_15_SEA_PHI,new,1,Philadelphia Eagles,+11.5,3.3,True
 2026-12-15T06:13:29+00:00,nfl,2026_15_CIN_CAR,new,1,Carolina Panthers,+3.5,3.8,True
 2026-12-15T06:13:31+00:00,nfl,2026_15_NYJ_ARI,new,1,Arizona Cardinals,+3.5,3.1,True
+2026-12-15T15:16:22+00:00,cbb,401920375,new,2,St. Thomas Tommies,-5.5,9.7,True
+2026-12-15T15:16:22+00:00,cbb,401920909,new,2,Delaware Blue Hens,+7.5,9.4,True
+2026-12-15T15:16:22+00:00,cbb,401906798,new,2,Mississippi Valley State Delta Devils,+32.5,6.4,True
+2026-12-15T15:16:22+00:00,cbb,401911192,new,1,UT Rio Grande Valley Vaqueros,+12.5,5.4,True
+2026-12-15T15:16:22+00:00,cbb,401928798,new,1,Sam Houston Bearkats,-5.5,5.3,True
+2026-12-15T15:16:22+00:00,cbb,401926872,new,1,Milwaukee Panthers,+4.5,4.9,True
+2026-12-15T15:16:22+00:00,cbb,401922511,new,1,Evansville Purple Aces,+3.5,4.7,True
+2026-12-15T15:16:22+00:00,cbb,401916322,new,1,Stony Brook Seawolves,+18.5,4.3,True
+2026-12-15T15:16:22+00:00,cbb,401920689,new,1,Delaware State Hornets,+41.5,4.2,True
+2026-12-15T15:16:22+00:00,cbb,401920968,new,1,North Alabama Lions,+1.5,4.1,True
+2026-12-15T15:16:22+00:00,cbb,401918080,new,1,South Carolina Gamecocks,-3.5,4.1,True
+2026-12-15T15:16:22+00:00,cbb,401911258,new,1,Saint Louis Billikens,-40.5,4.0,True
+2026-12-15T15:16:22+00:00,cbb,401909499,new,1,Creighton Bluejays,-31.5,3.8,True
+2026-12-15T15:16:22+00:00,cbb,401920892,new,1,Seton Hall Pirates,-20.5,3.7,True
+2026-12-15T15:16:22+00:00,cbb,401917575,new,1,Pacific Tigers,+1.5,3.1,True
+2026-12-15T15:16:24+00:00,cbb,401909734,new,1,Wake Forest Demon Deacons,-30.5,3.1,True
+2026-12-15T15:16:24+00:00,cbb,401922512,new,1,Indiana State Sycamores,+11.5,3.0,True
+2026-12-15T15:16:26+00:00,ncaaf,401874395,new,2,LSU,-6.5,12.3,True
+2026-12-15T15:16:26+00:00,ncaaf,401915245,new,2,Oregon State,-2.5,11.9,True
+2026-12-15T15:16:26+00:00,ncaaf,401874427,new,2,Louisville,+7.5,11.4,True
+2026-12-15T15:16:26+00:00,ncaaf,401874406,new,2,Alabama,-14,11.0,True
+2026-12-15T15:16:26+00:00,ncaaf,401874426,new,2,Oregon,-4,10.9,True
+2026-12-15T15:16:26+00:00,ncaaf,401874413,new,2,UTSA,+8.5,9.7,True
+2026-12-15T15:16:26+00:00,ncaaf,401874418,new,2,James Madison,-3.5,8.9,True
+2026-12-15T15:16:26+00:00,ncaaf,401874423,new,2,Army,+3.5,7.2,True
+2026-12-15T15:16:26+00:00,ncaaf,401874428,new,2,Penn State,+3,6.5,True
+2026-12-15T15:16:26+00:00,ncaaf,401874429,new,2,Nebraska,+3,6.2,True
+2026-12-15T15:16:26+00:00,ncaaf,401874405,new,1,Florida Atlantic,+2.5,5.9,True
+2026-12-15T15:16:26+00:00,ncaaf,401874403,new,1,Tulsa,-6,4.9,True
+2026-12-15T15:16:26+00:00,ncaaf,401874419,new,1,Illinois,+6.5,4.7,True
+2026-12-15T15:16:26+00:00,ncaaf,401874295,new,1,Indiana,+1.5,4.6,True
+2026-12-15T15:16:26+00:00,ncaaf,401874425,new,1,Oklahoma State,+2.5,4.6,True
+2026-12-15T15:16:27+00:00,ncaaf,401874411,new,1,Washington,-6,4.5,True
+2026-12-15T15:16:27+00:00,ncaaf,401874298,new,1,Miami,-7,4.3,True
+2026-12-15T15:16:27+00:00,ncaaf,401874412,new,1,Jacksonville State,+2.5,4.1,True
+2026-12-15T15:16:27+00:00,ncaaf,401874404,new,1,North Texas,-11.5,4.0,True
+2026-12-15T15:16:27+00:00,ncaaf,401874417,new,1,Northwestern,-1.5,4.0,True
+2026-12-15T15:16:27+00:00,ncaaf,401932016,new,1,Fresno State,-4,3.6,True
+2026-12-15T15:16:27+00:00,ncaaf,401874416,new,1,UNLV,-2.5,3.3,True
+2026-12-15T15:16:29+00:00,nfl,2026_15_JAX_HOU,new,1,Jacksonville Jaguars,+3.5,4.3,True
+2026-12-15T15:16:31+00:00,nfl,2026_15_NYJ_ARI,withdrawn,0,Arizona Cardinals,+3.5,3.1,True
+2026-12-15T15:16:33+00:00,nba,401910116,new,1,Portland Trail Blazers,+1.5,4.2,True
