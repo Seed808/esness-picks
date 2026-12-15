@@ -350,3 +350,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-15T15:16:33+00:00,nba,401910116,new,1,Portland Trail Blazers,+1.5,4.2,True
 2026-12-15T15:42:24+00:00,cbb,401921039,new,1,Tulsa Golden Hurricane,-23.5,3.1,True
 2026-12-15T16:43:21+00:00,nba,401910116,upgrade,2,Portland Trail Blazers,+2.5,5.2,True
+2026-12-15T17:44:54+00:00,cbb,401911192,upgrade,2,UT Rio Grande Valley Vaqueros,+13.5,6.4,True
