@@ -257,7 +257,7 @@ def _mlb_lines(c, names):
         out += (f'<dt>Play</dt><dd><span class="res-PUSH"><b>NO EDGE</b></span> '
                 f'<span class="eyebrow">({50 + c["ml_edge"]:.0f}% to win)</span>{lean}</dd>')
     elif c.get("ml_pick"):
-        hot = c["ml_edge"] >= EDGE_TIERS[c.get("sport", "mlb")][0] and c["ml_ev"] > 0
+        hot = c["ml_edge"] >= 10          # 60%+ to win: highlighted
         team = names.get(c[c["ml_pick"]], c[c["ml_pick"]])
         out += (f'<dt>Play</dt><dd class="{"pick" if hot else ""}">{e(team)} {_ml(c["ml_odds"])} '
                 f'<span class="eyebrow">({50 + c["ml_edge"]:.0f}% to win)</span></dd>')
