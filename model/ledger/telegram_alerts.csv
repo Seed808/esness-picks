@@ -370,3 +370,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-15T22:14:53+00:00,cbb,401920199,new,1,Maryland Eastern Shore Hawks,+28.5,4.1,True
 2026-12-15T22:14:53+00:00,cbb,401922243,new,1,Wright State Raiders,-16.5,4.0,True
 2026-12-15T22:14:55+00:00,nba,401910119,new,2,Phoenix Suns,+5.5,5.7,True
+2026-12-15T22:42:55+00:00,nba,401910125,new,2,Memphis Grizzlies,+1.5,6.4,True
+2026-12-15T22:42:57+00:00,cbb,401918953,new,1,Long Island University Sharks,+34.5,3.1,True
