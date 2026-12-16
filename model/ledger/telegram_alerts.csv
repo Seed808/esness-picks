@@ -386,3 +386,7 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-16T05:13:02+00:00,cbb,401917180,new,1,UT Martin Skyhawks,+8.5,3.4,True
 2026-12-16T06:13:38+00:00,nba,401910121,new,1,Orlando Magic,-3.5,3.4,True
 2026-12-16T06:13:39+00:00,nba,401910123,new,1,Toronto Raptors,+1.5,2.6,True
+2026-12-16T15:13:52+00:00,nba,401910123,withdrawn,0,San Antonio Spurs,+1.5,0.2,True
+2026-12-16T15:13:53+00:00,cbb,401921145,upgrade,2,Elon Phoenix,-2.5,6.6,True
+2026-12-16T15:13:55+00:00,cbb,401906766,upgrade,2,South Florida Bulls,+7.5,6.3,True
+2026-12-16T15:13:57+00:00,cbb,401906857,upgrade,2,Morehead State Eagles,+32.5,6.0,True

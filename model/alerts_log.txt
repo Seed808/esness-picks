@@ -1,1 +1,5 @@
-[alerts] 0 alert(s) recorded; 125 live cards checked
+[alerts] withdrawn nba 401910123: sent
+[alerts] upgrade cbb 401921145: sent
+[alerts] upgrade cbb 401906766: sent
+[alerts] upgrade cbb 401906857: sent
+[alerts] 4 alert(s) recorded; 145 live cards checked
