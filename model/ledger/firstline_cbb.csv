@@ -506,3 +506,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921111,cbb,"Wednesday, December 16",BELL,USI,2026-12-17 01:00:00+00:00,2.5,-0.8,home,2.5,3.3,False,False,2026-12-15T23:08:00+00:00,live,,,
 401919834,cbb,"Wednesday, December 16",MERC,NU,2026-12-17 01:00:00+00:00,-14.5,-15.3,home,-14.5,0.8,False,False,2026-12-15T23:08:00+00:00,live,,,
 401922256,cbb,"Wednesday, December 16",ALST,UWF,2026-12-17 00:00:00+00:00,-5.5,-13.0,home,-5.5,7.5,False,False,2026-12-16T00:37:50+00:00,live,,,
+401922513,cbb,"Thursday, December 17",ILST,MUR,2026-12-17 23:00:00+00:00,-9.5,-7.1,away,9.5,2.4,False,False,2026-12-16T20:38:06+00:00,live,,,

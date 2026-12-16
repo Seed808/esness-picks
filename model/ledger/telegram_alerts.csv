@@ -395,3 +395,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-16T19:45:50+00:00,nfl,2026_15_NYJ_ARI,back,1,Arizona Cardinals,+4.5,3.8,True
 2026-12-16T19:45:51+00:00,cbb,401906788,withdrawn,0,West Georgia Wolves,+27.5,0.1,True
 2026-12-16T20:12:58+00:00,cbb,401911949,new,1,UL Monroe Warhawks,+10.5,3.4,True
+2026-12-16T20:46:03+00:00,cbb,401902285,new,1,Butler Bulldogs,-22.5,3.0,True
+2026-12-16T20:46:05+00:00,cbb,401916310,new,1,Minnesota Golden Gophers,-28.5,3.7,True
