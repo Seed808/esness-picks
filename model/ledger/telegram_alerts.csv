@@ -392,3 +392,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-16T15:13:57+00:00,cbb,401906857,upgrade,2,Morehead State Eagles,+32.5,6.0,True
 2026-12-16T18:13:39+00:00,ncaaf,401874409,new,1,Miami (OH),+3,3.0,True
 2026-12-16T18:44:14+00:00,nba,401910123,back,1,San Antonio Spurs,+4.5,3.3,True
+2026-12-16T19:45:50+00:00,nfl,2026_15_NYJ_ARI,back,1,Arizona Cardinals,+4.5,3.8,True
+2026-12-16T19:45:51+00:00,cbb,401906788,withdrawn,0,West Georgia Wolves,+27.5,0.1,True
