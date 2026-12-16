@@ -84,9 +84,9 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401892935,nhl,"Tuesday, December 15",TB,PIT,2026-12-16 00:00:00+00:00,-135.0,0.38,away,0.0,0.8,True,False,2026-12-14T17:37:55+00:00,live,2.0,6.0,LOSS
 401892936,nhl,"Tuesday, December 15",CAR,CBJ,2026-12-16 00:00:00+00:00,-250.0,1.16,away,0.0,0.1,True,False,2026-12-14T17:37:55+00:00,live,8.0,2.0,WIN
 401892933,nhl,"Tuesday, December 15",LA,DET,2026-12-16 00:30:00+00:00,-102.0,-0.12,home,0.0,4.0,True,False,2026-12-14T17:37:55+00:00,live,0.0,3.0,WIN
-401892937,nhl,"Tuesday, December 15",WPG,STL,2026-12-16 01:00:00+00:00,-125.0,-0.31,home,0.0,2.3,True,False,2026-12-14T17:37:55+00:00,live,,,
-401892938,nhl,"Tuesday, December 15",SEA,NSH,2026-12-16 01:00:00+00:00,-185.0,-0.8,home,0.0,1.3,True,False,2026-12-14T17:37:55+00:00,live,,,
-401892939,nhl,"Tuesday, December 15",TOR,MIN,2026-12-16 01:00:00+00:00,164.0,-0.69,away,0.0,1.9,True,False,2026-12-14T17:37:55+00:00,live,,,
+401892937,nhl,"Tuesday, December 15",WPG,STL,2026-12-16 01:00:00+00:00,-125.0,-0.31,home,0.0,2.3,True,False,2026-12-14T17:37:55+00:00,live,2.0,1.0,LOSS
+401892938,nhl,"Tuesday, December 15",SEA,NSH,2026-12-16 01:00:00+00:00,-185.0,-0.8,home,0.0,1.3,True,False,2026-12-14T17:37:55+00:00,live,8.0,2.0,LOSS
+401892939,nhl,"Tuesday, December 15",TOR,MIN,2026-12-16 01:00:00+00:00,164.0,-0.69,away,0.0,1.9,True,False,2026-12-14T17:37:55+00:00,live,2.0,3.0,LOSS
 401892940,nhl,"Tuesday, December 15",NYI,UTA,2026-12-16 02:00:00+00:00,110.0,-0.16,away,0.0,1.5,True,False,2026-12-14T17:37:55+00:00,live,,,
 401892941,nhl,"Tuesday, December 15",WSH,DAL,2026-12-16 02:30:00+00:00,114.0,-0.16,away,0.0,2.8,True,False,2026-12-14T17:37:55+00:00,live,,,
 401892942,nhl,"Wednesday, December 16",NYR,PHI,2026-12-17 00:30:00+00:00,-148.0,-0.41,home,0.0,7.2,False,False,2026-12-15T16:38:05+00:00,live,,,
