@@ -397,3 +397,11 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-16T20:12:58+00:00,cbb,401911949,new,1,UL Monroe Warhawks,+10.5,3.4,True
 2026-12-16T20:46:03+00:00,cbb,401902285,new,1,Butler Bulldogs,-22.5,3.0,True
 2026-12-16T20:46:05+00:00,cbb,401916310,new,1,Minnesota Golden Gophers,-28.5,3.7,True
+2026-12-16T21:16:12+00:00,cbb,401924782,new,2,Wagner Seahawks,-2.5,7.7,True
+2026-12-16T21:16:12+00:00,cbb,401906812,new,2,Jackson State Tigers,+28.5,6.8,True
+2026-12-16T21:16:12+00:00,cbb,401920730,new,1,Bethune-Cookman Wildcats,+25.5,5.8,True
+2026-12-16T21:16:12+00:00,cbb,401920927,new,1,Nebraska Cornhuskers,-33.5,5.6,True
+2026-12-16T21:16:12+00:00,cbb,401920813,new,1,Texas A&M Aggies,-41.5,4.1,True
+2026-12-16T21:16:12+00:00,cbb,401925634,new,1,Coppin State Eagles,+21.5,4.0,True
+2026-12-16T21:16:12+00:00,cbb,401928809,new,1,Green Bay Phoenix,+1.5,3.2,True
+2026-12-16T21:16:14+00:00,nfl,2026_15_DAL_LA,new,1,Los Angeles Rams,-3,3.4,True
