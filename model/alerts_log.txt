@@ -1,2 +1,2 @@
-[alerts] new ncaaf 401874409: sent
+[alerts] back nba 401910123: sent
 [alerts] 1 alert(s) recorded; 145 live cards checked
