@@ -406,3 +406,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-16T21:16:12+00:00,cbb,401928809,new,1,Green Bay Phoenix,+1.5,3.2,True
 2026-12-16T21:16:14+00:00,nfl,2026_15_DAL_LA,new,1,Los Angeles Rams,-3,3.4,True
 2026-12-16T22:13:44+00:00,nba,401910120,new,1,Golden State Warriors,+5.5,2.7,True
+2026-12-16T23:46:05+00:00,nba,401910123,flip,1,Toronto Raptors,+1.5,4.4,True
+2026-12-16T23:46:07+00:00,cbb,401920730,upgrade,2,Bethune-Cookman Wildcats,+26.5,6.8,True
