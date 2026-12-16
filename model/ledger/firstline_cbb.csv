@@ -427,7 +427,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921737,cbb,"Monday, December 14",ASU,ORST,2026-12-15 03:00:00+00:00,1.5,-5.2,home,1.5,6.7,True,False,2026-12-13T22:37:48+00:00,live,81.0,83.0,WIN
 401921730,cbb,"Monday, December 14",UNCO,STAN,2026-12-15 03:00:00+00:00,-22.5,-20.7,away,22.5,1.8,True,False,2026-12-13T22:37:48+00:00,live,80.0,92.0,WIN
 401926860,cbb,"Monday, December 14",TOW,HOW,2026-12-15 00:00:00+00:00,1.5,1.0,home,1.5,0.5,True,False,2026-12-14T01:07:56+00:00,live,78.0,49.0,LOSS
-401912713,cbb,"Tuesday, December 15",UNC,NCSU,2026-12-16 00:00:00+00:00,1.5,0.2,home,1.5,1.3,True,False,2026-12-14T20:08:07+00:00,live,,,
+401912713,cbb,"Tuesday, December 15",UNC,NCSU,2026-12-16 00:00:00+00:00,1.5,0.2,home,1.5,1.3,True,False,2026-12-14T20:08:07+00:00,live,86.0,84.0,LOSS
 401924885,cbb,"Tuesday, December 15",SIE,MONM,2026-12-15 22:00:00+00:00,6.5,5.5,home,6.5,1.0,True,False,2026-12-14T20:37:52+00:00,live,78.0,77.0,WIN
 401920968,cbb,"Tuesday, December 15",UNA,MORE,2026-12-15 22:00:00+00:00,1.5,2.6,away,-1.5,1.1,True,False,2026-12-14T20:37:52+00:00,live,69.0,80.0,LOSS
 401916322,cbb,"Tuesday, December 15",STBK,OSU,2026-12-15 23:00:00+00:00,-20.5,-14.2,away,20.5,6.3,True,False,2026-12-14T20:37:52+00:00,live,76.0,99.0,LOSS
@@ -438,14 +438,14 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401922512,cbb,"Tuesday, December 15",INST,UIC,2026-12-16 00:00:00+00:00,-11.5,-8.5,away,11.5,3.0,True,False,2026-12-14T20:37:52+00:00,live,64.0,79.0,LOSS
 401921195,cbb,"Tuesday, December 15",IONA,CLT,2026-12-16 00:00:00+00:00,-13.5,-15.7,home,-13.5,2.2,True,False,2026-12-14T20:37:52+00:00,live,71.0,84.0,LOSS
 401920909,cbb,"Tuesday, December 15",DEL,DUQ,2026-12-16 00:00:00+00:00,-7.5,1.9,away,7.5,9.4,True,False,2026-12-14T20:37:52+00:00,live,71.0,68.0,WIN
-401920892,cbb,"Tuesday, December 15",UNCG,HALL,2026-12-16 00:00:00+00:00,-22.5,-24.2,home,-22.5,1.7,True,False,2026-12-14T20:37:52+00:00,live,,,
+401920892,cbb,"Tuesday, December 15",UNCG,HALL,2026-12-16 00:00:00+00:00,-22.5,-24.2,home,-22.5,1.7,True,False,2026-12-14T20:37:52+00:00,live,61.0,76.0,LOSS
 401920418,cbb,"Tuesday, December 15",NCCU,HPU,2026-12-16 00:00:00+00:00,-31.5,-29.7,away,31.5,1.8,True,False,2026-12-14T20:37:52+00:00,live,58.0,86.0,WIN
 401911192,cbb,"Tuesday, December 15",RGV,DAY,2026-12-16 00:00:00+00:00,-11.5,-7.1,away,11.5,4.4,True,False,2026-12-14T20:37:52+00:00,live,55.0,67.0,LOSS
-401909713,cbb,"Tuesday, December 15",DREX,PITT,2026-12-16 00:00:00+00:00,-20.5,-21.3,home,-20.5,0.8,True,False,2026-12-14T20:37:52+00:00,live,,,
+401909713,cbb,"Tuesday, December 15",DREX,PITT,2026-12-16 00:00:00+00:00,-20.5,-21.3,home,-20.5,0.8,True,False,2026-12-14T20:37:52+00:00,live,67.0,93.0,WIN
 401917943,cbb,"Tuesday, December 15",ETAM,CARK,2026-12-16 00:30:00+00:00,-13.5,-15.4,home,-13.5,1.9,True,False,2026-12-14T20:37:52+00:00,live,,,
-401906798,cbb,"Tuesday, December 15",MVSU,MSST,2026-12-16 00:30:00+00:00,-32.5,-26.1,away,32.5,6.4,True,False,2026-12-14T20:37:52+00:00,live,,,
+401906798,cbb,"Tuesday, December 15",MVSU,MSST,2026-12-16 00:30:00+00:00,-32.5,-26.1,away,32.5,6.4,True,False,2026-12-14T20:37:52+00:00,live,47.0,85.0,LOSS
 401920206,cbb,"Tuesday, December 15",CCSU,VCU,2026-12-16 00:00:00+00:00,-27.5,-27.5,away,27.5,0.0,True,False,2026-12-14T21:08:03+00:00,live,38.0,67.0,LOSS
-401921137,cbb,"Tuesday, December 15",UIW,TTU,2026-12-16 00:30:00+00:00,-34.5,-34.1,away,34.5,0.4,True,False,2026-12-14T21:08:03+00:00,live,,,
+401921137,cbb,"Tuesday, December 15",UIW,TTU,2026-12-16 00:30:00+00:00,-34.5,-34.1,away,34.5,0.4,True,False,2026-12-14T21:08:03+00:00,live,35.0,79.0,LOSS
 401926872,cbb,"Tuesday, December 15",MILW,LR,2026-12-16 01:00:00+00:00,-3.5,0.4,away,3.5,3.9,True,False,2026-12-14T21:08:03+00:00,live,,,
 401922511,cbb,"Tuesday, December 15",DRKE,EVAN,2026-12-16 01:00:00+00:00,3.5,-1.2,home,3.5,4.7,True,False,2026-12-14T21:08:03+00:00,live,,,
 401921039,cbb,"Tuesday, December 15",JKST,TLSA,2026-12-16 01:00:00+00:00,-24.5,-26.6,home,-24.5,2.1,True,False,2026-12-14T21:08:03+00:00,live,,,
