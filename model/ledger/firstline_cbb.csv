@@ -448,7 +448,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921137,cbb,"Tuesday, December 15",UIW,TTU,2026-12-16 00:30:00+00:00,-34.5,-34.1,away,34.5,0.4,True,False,2026-12-14T21:08:03+00:00,live,35.0,79.0,LOSS
 401926872,cbb,"Tuesday, December 15",MILW,LR,2026-12-16 01:00:00+00:00,-3.5,0.4,away,3.5,3.9,True,False,2026-12-14T21:08:03+00:00,live,69.0,84.0,LOSS
 401922511,cbb,"Tuesday, December 15",DRKE,EVAN,2026-12-16 01:00:00+00:00,3.5,-1.2,home,3.5,4.7,True,False,2026-12-14T21:08:03+00:00,live,79.0,74.0,LOSS
-401921039,cbb,"Tuesday, December 15",JKST,TLSA,2026-12-16 01:00:00+00:00,-24.5,-26.6,home,-24.5,2.1,True,False,2026-12-14T21:08:03+00:00,live,,,
+401921039,cbb,"Tuesday, December 15",JKST,TLSA,2026-12-16 01:00:00+00:00,-24.5,-26.6,home,-24.5,2.1,True,False,2026-12-14T21:08:03+00:00,live,66.0,86.0,LOSS
 401920802,cbb,"Tuesday, December 15",MTSU,AUB,2026-12-16 01:00:00+00:00,-23.5,-20.7,away,23.5,2.8,True,False,2026-12-14T21:08:03+00:00,live,87.0,64.0,WIN
 401916300,cbb,"Tuesday, December 15",MORG,MD,2026-12-16 01:00:00+00:00,-32.5,-33.3,home,-32.5,0.8,True,False,2026-12-14T21:08:03+00:00,live,51.0,95.0,WIN
 401911258,cbb,"Tuesday, December 15",FAMU,SLU,2026-12-16 01:00:00+00:00,-39.5,-44.5,home,-39.5,5.0,True,False,2026-12-14T21:08:03+00:00,live,51.0,93.0,WIN
