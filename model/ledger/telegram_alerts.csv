@@ -379,3 +379,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-15T23:15:09+00:00,cbb,401921111,new,1,Southern Indiana Screaming Eagles,+2.5,3.3,True
 2026-12-15T23:15:09+00:00,cbb,401922236,new,1,UNC Asheville Bulldogs,+9.5,3.0,True
 2026-12-16T00:15:33+00:00,cbb,401911258,upgrade,2,Saint Louis Billikens,-38.5,6.0,True
+2026-12-16T00:45:33+00:00,cbb,401922256,new,2,West Florida Argonauts,-5.5,7.5,True

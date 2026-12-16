@@ -1,2 +1,2 @@
-[alerts] upgrade cbb 401911258: sent
-[alerts] 1 alert(s) recorded; 152 live cards checked
+[alerts] new cbb 401922256: sent
+[alerts] 1 alert(s) recorded; 149 live cards checked
