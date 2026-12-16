@@ -390,3 +390,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-16T15:13:53+00:00,cbb,401921145,upgrade,2,Elon Phoenix,-2.5,6.6,True
 2026-12-16T15:13:55+00:00,cbb,401906766,upgrade,2,South Florida Bulls,+7.5,6.3,True
 2026-12-16T15:13:57+00:00,cbb,401906857,upgrade,2,Morehead State Eagles,+32.5,6.0,True
+2026-12-16T18:13:39+00:00,ncaaf,401874409,new,1,Miami (OH),+3,3.0,True
