@@ -453,11 +453,11 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401916300,cbb,"Tuesday, December 15",MORG,MD,2026-12-16 01:00:00+00:00,-32.5,-33.3,home,-32.5,0.8,True,False,2026-12-14T21:08:03+00:00,live,51.0,95.0,WIN
 401911258,cbb,"Tuesday, December 15",FAMU,SLU,2026-12-16 01:00:00+00:00,-39.5,-44.5,home,-39.5,5.0,True,False,2026-12-14T21:08:03+00:00,live,51.0,93.0,WIN
 401909499,cbb,"Tuesday, December 15",MSM,CREI,2026-12-16 01:00:00+00:00,-34.5,-35.3,home,-34.5,0.8,True,False,2026-12-14T21:08:03+00:00,live,53.0,85.0,LOSS
-401917575,cbb,"Tuesday, December 15",PAC,NMSU,2026-12-16 01:30:00+00:00,1.5,1.6,away,-1.5,0.1,True,False,2026-12-14T21:08:03+00:00,live,,,
+401917575,cbb,"Tuesday, December 15",PAC,NMSU,2026-12-16 01:30:00+00:00,1.5,1.6,away,-1.5,0.1,True,False,2026-12-14T21:08:03+00:00,live,52.0,55.0,LOSS
 401928798,cbb,"Tuesday, December 15",SHSU,OMA,2026-12-16 01:45:00+00:00,3.5,10.8,away,-3.5,7.3,True,False,2026-12-14T21:08:03+00:00,live,71.0,67.0,WIN
 401921744,cbb,"Tuesday, December 15",WEB,BYU,2026-12-16 02:00:00+00:00,-34.5,-35.1,home,-34.5,0.6,True,False,2026-12-14T21:08:03+00:00,live,57.0,106.0,WIN
 401924900,cbb,"Tuesday, December 15",MER,UNM,2026-12-16 02:00:00+00:00,-23.5,-19.0,away,23.5,4.5,True,False,2026-12-14T21:08:03+00:00,live,77.0,92.0,WIN
-401918080,cbb,"Tuesday, December 15",CLEM,SC,2026-12-16 02:00:00+00:00,-4.5,-7.6,home,-4.5,3.1,True,False,2026-12-14T21:08:03+00:00,live,,,
+401918080,cbb,"Tuesday, December 15",CLEM,SC,2026-12-16 02:00:00+00:00,-4.5,-7.6,home,-4.5,3.1,True,False,2026-12-14T21:08:03+00:00,live,66.0,57.0,LOSS
 401909767,cbb,"Tuesday, December 15",CP,COLO,2026-12-16 02:00:00+00:00,-17.5,-16.4,away,17.5,1.1,True,False,2026-12-14T21:08:03+00:00,live,79.0,99.0,LOSS
 401909734,cbb,"Tuesday, December 15",GWEB,WAKE,2026-12-16 02:00:00+00:00,-28.5,-33.6,home,-28.5,5.1,True,False,2026-12-14T21:08:03+00:00,live,61.0,96.0,WIN
 401917574,cbb,"Tuesday, December 15",APSU,SEA,2026-12-16 03:00:00+00:00,-14.5,-15.5,home,-14.5,1.0,True,False,2026-12-14T21:08:03+00:00,live,,,
