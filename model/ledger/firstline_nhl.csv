@@ -104,3 +104,8 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401892954,nhl,"Friday, December 18",MTL,BUF,2026-12-19 00:30:00+00:00,-118.0,-0.1,away,0.0,0.7,True,False,2026-12-17T16:08:05+00:00,live,,,
 401892958,nhl,"Friday, December 18",ANA,MIN,2026-12-19 01:00:00+00:00,-218.0,-0.76,home,0.0,14.9,False,False,2026-12-17T16:08:05+00:00,live,,,
 401892959,nhl,"Friday, December 18",CAR,COL,2026-12-19 02:00:00+00:00,-122.0,0.14,away,0.0,2.6,True,False,2026-12-17T16:08:05+00:00,live,,,
+401891810,nhl,"Friday, December 18",CHI,OTT,2026-12-18 18:00:00+00:00,-355.0,-1.13,home,0.0,23.2,False,False,2026-12-17T16:38:03+00:00,live,,,
+401892955,nhl,"Friday, December 18",NSH,NYR,2026-12-19 00:00:00+00:00,-108.0,-0.08,home,0.0,0.1,True,False,2026-12-17T16:38:03+00:00,live,,,
+401892956,nhl,"Friday, December 18",DET,PHI,2026-12-19 00:00:00+00:00,-175.0,-0.37,home,0.0,9.6,False,False,2026-12-17T16:38:03+00:00,live,,,
+401892957,nhl,"Friday, December 18",SEA,PIT,2026-12-19 00:00:00+00:00,-175.0,-0.87,home,0.0,11.9,False,False,2026-12-17T16:38:03+00:00,live,,,
+401892960,nhl,"Friday, December 18",NYI,VGK,2026-12-19 03:00:00+00:00,-185.0,-0.42,home,0.0,10.8,False,False,2026-12-17T16:38:03+00:00,live,,,
