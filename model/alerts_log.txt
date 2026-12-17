@@ -1,2 +1,1 @@
-[alerts] back cbb 401928809: sent
-[alerts] 1 alert(s) recorded; 97 live cards checked
+[alerts] 0 alert(s) recorded; 97 live cards checked
