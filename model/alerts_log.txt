@@ -1,1 +1,2 @@
-[alerts] 0 alert(s) recorded; 97 live cards checked
+[alerts] withdrawn nba 401910132: sent
+[alerts] 1 alert(s) recorded; 97 live cards checked
