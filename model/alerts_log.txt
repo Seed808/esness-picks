@@ -1,5 +1,1 @@
-[alerts] network error (ConnectionError); retrying
-[alerts] upgrade ncaaf 401874405: sent
-[alerts] new ncaaf 401874407: sent
-[alerts] withdrawn nba 401910130: sent
-[alerts] 3 alert(s) recorded; 109 live cards checked
+[alerts] 0 alert(s) recorded; 109 live cards checked
