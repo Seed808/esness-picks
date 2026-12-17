@@ -486,7 +486,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909723,cbb,"Wednesday, December 16",CAN,SYR,2026-12-17 00:00:00+00:00,-32.5,-34.6,home,-32.5,2.1,False,False,2026-12-15T21:38:00+00:00,live,47.0,104.0,WIN
 401906857,cbb,"Wednesday, December 16",MORE,TENN,2026-12-17 01:00:00+00:00,-31.5,-27.6,away,31.5,3.9,False,False,2026-12-15T21:38:00+00:00,live,41.0,82.0,LOSS
 401919044,cbb,"Wednesday, December 16",ORU,OKST,2026-12-17 01:00:00+00:00,-23.5,-22.6,away,23.5,0.9,False,False,2026-12-15T21:38:00+00:00,live,64.0,79.0,WIN
-401911950,cbb,"Wednesday, December 16",LT,TROY,2026-12-17 01:30:00+00:00,1.5,5.6,away,-1.5,4.1,False,False,2026-12-15T21:38:00+00:00,live,,,
+401911950,cbb,"Wednesday, December 16",LT,TROY,2026-12-17 01:30:00+00:00,1.5,5.6,away,-1.5,4.1,False,False,2026-12-15T21:38:00+00:00,live,73.0,70.0,WIN
 401924708,cbb,"Wednesday, December 16",NORF,COLU,2026-12-16 23:00:00+00:00,-13.5,-20.3,home,-13.5,6.8,False,False,2026-12-15T22:07:51+00:00,live,77.0,89.0,LOSS
 401922243,cbb,"Wednesday, December 16",STET,WRST,2026-12-17 00:00:00+00:00,-16.5,-20.5,home,-16.5,4.0,False,False,2026-12-15T22:07:51+00:00,live,79.0,94.0,LOSS
 401920199,cbb,"Wednesday, December 16",UMES,JOES,2026-12-17 00:00:00+00:00,-28.5,-24.4,away,28.5,4.1,False,False,2026-12-15T22:07:51+00:00,live,41.0,77.0,LOSS
