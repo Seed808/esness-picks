@@ -1,1 +1,5 @@
-[alerts] 0 alert(s) recorded; 110 live cards checked
+[alerts] new nba 401910140: sent
+[alerts] new cbb 401929388: sent
+[alerts] new cbb 401925952: sent
+[alerts] new cbb 401909780: sent
+[alerts] 4 alert(s) recorded; 133 live cards checked
