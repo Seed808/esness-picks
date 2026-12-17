@@ -419,3 +419,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-17T15:13:07+00:00,ncaaf,401874407,new,1,Middle Tennessee,+4.5,3.0,True
 2026-12-17T15:13:20+00:00,nba,401910130,withdrawn,0,Portland Trail Blazers,-2.5,0.1,True
 2026-12-17T17:16:37+00:00,cbb,401924957,new,1,Houston Christian Huskies,-8.5,3.0,True
+2026-12-17T18:46:00+00:00,cbb,401920419,new,1,LSU Tigers,-9.5,4.2,True
