@@ -1,2 +1,2 @@
-[alerts] digest cbb part 1: 7 plays sent
-[alerts] 7 alert(s) recorded; 145 live cards checked
+[alerts] withdrawn cbb 401912714: sent
+[alerts] 1 alert(s) recorded; 144 live cards checked
