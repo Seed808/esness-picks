@@ -98,7 +98,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401892950,nhl,"Thursday, December 17",DET,WSH,2026-12-18 00:00:00+00:00,-218.0,-0.66,home,0.0,14.2,False,False,2026-12-16T16:37:54+00:00,live,4.0,1.0,LOSS
 401892951,nhl,"Thursday, December 17",SEA,CBJ,2026-12-18 00:00:00+00:00,-170.0,-0.53,home,0.0,9.9,False,False,2026-12-16T16:37:54+00:00,live,3.0,4.0,WIN
 401892948,nhl,"Thursday, December 17",TOR,NJ,2026-12-18 00:30:00+00:00,-230.0,-0.86,home,0.0,16.1,False,False,2026-12-16T16:37:54+00:00,live,1.0,2.0,WIN
-401892952,nhl,"Thursday, December 17",DAL,EDM,2026-12-18 01:00:00+00:00,-122.0,0.22,home,0.0,0.6,True,False,2026-12-16T16:37:54+00:00,live,,,
+401892952,nhl,"Thursday, December 17",DAL,EDM,2026-12-18 01:00:00+00:00,-122.0,0.22,home,0.0,0.6,True,False,2026-12-16T16:37:54+00:00,live,1.0,5.0,WIN
 401892953,nhl,"Thursday, December 17",CAR,UTA,2026-12-18 02:00:00+00:00,-218.0,0.7,away,0.0,14.3,False,False,2026-12-16T16:37:54+00:00,live,,,
 401892947,nhl,"Thursday, December 17",CGY,TB,2026-12-18 00:00:00+00:00,-225.0,-1.31,home,0.0,17.9,False,False,2026-12-16T18:08:16+00:00,live,3.0,4.0,WIN
 401892954,nhl,"Friday, December 18",MTL,BUF,2026-12-19 00:30:00+00:00,-118.0,-0.1,away,0.0,0.7,True,False,2026-12-17T16:08:05+00:00,live,,,
