@@ -441,3 +441,10 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-18T18:42:15+00:00,cbb,401912714,new,1,North Carolina Tar Heels,+1.5,3.1,True
 2026-12-18T19:12:02+00:00,nba,401910143,new,1,Sacramento Kings,+8.5,2.5,True
 2026-12-18T20:43:20+00:00,cbb,401919037,upgrade,2,Wichita State Shockers,-24.5,6.1,True
+2026-12-18T21:43:34+00:00,cbb,401918999,new,1,South Florida Bulls,-9.5,5.9,True
+2026-12-18T21:43:34+00:00,cbb,401909540,new,1,Syracuse Orange,+2.5,5.2,True
+2026-12-18T21:43:34+00:00,cbb,401920571,new,1,Seton Hall Pirates,+2.5,4.9,True
+2026-12-18T21:43:34+00:00,cbb,401911056,new,1,Akron Zips,-8.5,4.7,True
+2026-12-18T21:43:34+00:00,cbb,401911828,new,1,Chattanooga Mocs,-3.5,4.0,True
+2026-12-18T21:43:34+00:00,cbb,401918954,new,1,Eastern Michigan Eagles,+23.5,3.7,True
+2026-12-18T21:43:34+00:00,cbb,401925861,new,1,Wright State Raiders,-1.5,3.0,True
