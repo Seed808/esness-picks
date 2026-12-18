@@ -512,10 +512,10 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401925634,cbb,"Thursday, December 17",COPP,LIB,2026-12-18 00:00:00+00:00,-21.5,-17.5,away,21.5,4.0,False,False,2026-12-16T21:08:10+00:00,live,62.0,81.0,WIN
 401924782,cbb,"Thursday, December 17",MAN,WAG,2026-12-18 00:00:00+00:00,-2.5,-10.2,home,-2.5,7.7,False,False,2026-12-16T21:08:10+00:00,live,81.0,71.0,LOSS
 401919026,cbb,"Thursday, December 17",MTSU,UAB,2026-12-18 00:30:00+00:00,-5.5,-3.0,away,5.5,2.5,False,False,2026-12-16T21:08:10+00:00,live,83.0,70.0,WIN
-401909691,cbb,"Thursday, December 17",GRAM,DUKE,2026-12-18 01:00:00+00:00,-34.5,-33.0,away,34.5,1.5,False,False,2026-12-16T21:08:10+00:00,live,,,
-401928809,cbb,"Thursday, December 17",GB,UND,2026-12-18 01:00:00+00:00,-1.5,1.7,away,1.5,3.2,False,False,2026-12-16T21:08:10+00:00,live,,,
-401921163,cbb,"Thursday, December 17",NCAT,HOW,2026-12-18 01:00:00+00:00,-5.5,-4.6,away,5.5,0.9,False,False,2026-12-16T21:08:10+00:00,live,,,
-401924957,cbb,"Thursday, December 17",NICH,HCU,2026-12-18 01:30:00+00:00,-8.5,-10.7,home,-8.5,2.2,False,False,2026-12-16T21:08:10+00:00,live,,,
+401909691,cbb,"Thursday, December 17",GRAM,DUKE,2026-12-18 01:00:00+00:00,-34.5,-33.0,away,34.5,1.5,False,False,2026-12-16T21:08:10+00:00,live,64.0,99.0,LOSS
+401928809,cbb,"Thursday, December 17",GB,UND,2026-12-18 01:00:00+00:00,-1.5,1.7,away,1.5,3.2,False,False,2026-12-16T21:08:10+00:00,live,80.0,87.0,LOSS
+401921163,cbb,"Thursday, December 17",NCAT,HOW,2026-12-18 01:00:00+00:00,-5.5,-4.6,away,5.5,0.9,False,False,2026-12-16T21:08:10+00:00,live,56.0,82.0,LOSS
+401924957,cbb,"Thursday, December 17",NICH,HCU,2026-12-18 01:30:00+00:00,-8.5,-10.7,home,-8.5,2.2,False,False,2026-12-16T21:08:10+00:00,live,61.0,85.0,WIN
 401920730,cbb,"Thursday, December 17",BCU,IOWA,2026-12-18 02:00:00+00:00,-25.5,-19.7,away,25.5,5.8,False,False,2026-12-16T21:08:10+00:00,live,,,
 401911528,cbb,"Thursday, December 17",IDST,UCD,2026-12-18 02:00:00+00:00,-5.5,-3.1,away,5.5,2.4,False,False,2026-12-16T21:08:10+00:00,live,,,
 401906812,cbb,"Thursday, December 17",JKST,OU,2026-12-18 02:00:00+00:00,-28.5,-21.7,away,28.5,6.8,False,False,2026-12-16T21:08:10+00:00,live,,,
@@ -551,3 +551,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401911342,cbb,"Friday, December 18",ALST,AF,2026-12-19 01:30:00+00:00,-8.5,-7.9,away,8.5,0.6,False,False,2026-12-18T02:38:21+00:00,live,,,
 401917578,cbb,"Friday, December 18",SOU,PAC,2026-12-19 04:00:00+00:00,-14.5,-13.6,away,14.5,0.9,False,False,2026-12-18T02:38:21+00:00,live,,,
 401926837,cbb,"Friday, December 18",NHVN,STBK,2026-12-18 23:30:00+00:00,-14.5,-13.4,away,14.5,1.1,False,False,2026-12-18T03:08:16+00:00,live,,,
+401911284,cbb,"Friday, December 18",BING,NIA,2026-12-18 23:30:00+00:00,-2.5,-0.7,away,2.5,1.8,False,False,2026-12-18T03:38:07+00:00,live,,,
