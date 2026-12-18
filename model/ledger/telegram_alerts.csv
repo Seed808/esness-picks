@@ -433,3 +433,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-18T04:43:50+00:00,nba,401910141,upgrade,2,Milwaukee Bucks,+7.5,5.8,True
 2026-12-18T15:14:57+00:00,nba,401910137,new,1,Brooklyn Nets,+4.5,2.5,True
 2026-12-18T15:15:00+00:00,cbb,401911353,new,1,Grand Canyon Lopes,+11.5,3.3,True
+2026-12-18T15:45:38+00:00,cbb,401921675,new,1,Gonzaga Bulldogs,+2.5,3.9,True

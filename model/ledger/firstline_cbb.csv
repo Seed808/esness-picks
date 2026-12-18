@@ -552,3 +552,5 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401917578,cbb,"Friday, December 18",SOU,PAC,2026-12-19 04:00:00+00:00,-14.5,-13.6,away,14.5,0.9,False,False,2026-12-18T02:38:21+00:00,live,,,
 401926837,cbb,"Friday, December 18",NHVN,STBK,2026-12-18 23:30:00+00:00,-14.5,-13.4,away,14.5,1.1,False,False,2026-12-18T03:08:16+00:00,live,,,
 401911284,cbb,"Friday, December 18",BING,NIA,2026-12-18 23:30:00+00:00,-2.5,-0.7,away,2.5,1.8,False,False,2026-12-18T03:38:07+00:00,live,,,
+401921675,cbb,"Saturday, December 19",GONZ,MSU,2026-12-19 22:00:00+00:00,-2.5,1.4,away,2.5,3.9,False,False,2026-12-18T15:38:29+00:00,live,,,
+401909747,cbb,"Saturday, December 19",ARK,ARIZ,2026-12-19 23:30:00+00:00,-8.5,-7.7,away,8.5,0.8,False,False,2026-12-18T15:38:29+00:00,live,,,
