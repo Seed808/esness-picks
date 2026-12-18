@@ -1,2 +1,2 @@
-[alerts] new cbb 401921675: sent
-[alerts] 1 alert(s) recorded; 136 live cards checked
+[alerts] withdrawn nfl 2026_15_JAX_HOU: sent
+[alerts] 1 alert(s) recorded; 135 live cards checked
