@@ -117,3 +117,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401892965,nhl,"Saturday, December 19",STL,WSH,2026-12-20 00:00:00+00:00,-175.0,-0.6,home,0.0,10.6,False,False,2026-12-18T16:38:20+00:00,live,,,
 401892968,nhl,"Saturday, December 19",DAL,WPG,2026-12-20 00:00:00+00:00,-130.0,0.4,away,0.0,4.9,True,False,2026-12-18T16:38:20+00:00,live,,,
 401892969,nhl,"Saturday, December 19",SJ,VAN,2026-12-20 03:00:00+00:00,-155.0,0.17,away,0.0,6.8,False,False,2026-12-18T16:38:20+00:00,live,,,
+401892967,nhl,"Saturday, December 19",MTL,MIN,2026-12-20 00:00:00+00:00,-148.0,-0.39,home,0.0,7.1,False,False,2026-12-18T18:38:07+00:00,live,,,
