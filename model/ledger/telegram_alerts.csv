@@ -439,3 +439,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-18T17:43:11+00:00,nba,401910139,new,1,Toronto Raptors,+2.5,4.9,True
 2026-12-18T18:42:14+00:00,nba,401910140,upgrade,2,Memphis Grizzlies,+5.5,5.4,True
 2026-12-18T18:42:15+00:00,cbb,401912714,new,1,North Carolina Tar Heels,+1.5,3.1,True
+2026-12-18T19:12:02+00:00,nba,401910143,new,1,Sacramento Kings,+8.5,2.5,True
