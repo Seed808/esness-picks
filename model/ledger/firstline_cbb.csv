@@ -510,8 +510,8 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401920927,cbb,"Thursday, December 17",MSM,NEB,2026-12-18 00:00:00+00:00,-33.5,-39.1,home,-33.5,5.6,False,False,2026-12-16T21:08:10+00:00,live,47.0,105.0,WIN
 401920813,cbb,"Thursday, December 17",HC,TA&M,2026-12-18 00:00:00+00:00,-41.5,-45.6,home,-41.5,4.1,False,False,2026-12-16T21:08:10+00:00,live,70.0,86.0,LOSS
 401925634,cbb,"Thursday, December 17",COPP,LIB,2026-12-18 00:00:00+00:00,-21.5,-17.5,away,21.5,4.0,False,False,2026-12-16T21:08:10+00:00,live,62.0,81.0,WIN
-401924782,cbb,"Thursday, December 17",MAN,WAG,2026-12-18 00:00:00+00:00,-2.5,-10.2,home,-2.5,7.7,False,False,2026-12-16T21:08:10+00:00,live,,,
-401919026,cbb,"Thursday, December 17",MTSU,UAB,2026-12-18 00:30:00+00:00,-5.5,-3.0,away,5.5,2.5,False,False,2026-12-16T21:08:10+00:00,live,,,
+401924782,cbb,"Thursday, December 17",MAN,WAG,2026-12-18 00:00:00+00:00,-2.5,-10.2,home,-2.5,7.7,False,False,2026-12-16T21:08:10+00:00,live,81.0,71.0,LOSS
+401919026,cbb,"Thursday, December 17",MTSU,UAB,2026-12-18 00:30:00+00:00,-5.5,-3.0,away,5.5,2.5,False,False,2026-12-16T21:08:10+00:00,live,83.0,70.0,WIN
 401909691,cbb,"Thursday, December 17",GRAM,DUKE,2026-12-18 01:00:00+00:00,-34.5,-33.0,away,34.5,1.5,False,False,2026-12-16T21:08:10+00:00,live,,,
 401928809,cbb,"Thursday, December 17",GB,UND,2026-12-18 01:00:00+00:00,-1.5,1.7,away,1.5,3.2,False,False,2026-12-16T21:08:10+00:00,live,,,
 401921163,cbb,"Thursday, December 17",NCAT,HOW,2026-12-18 01:00:00+00:00,-5.5,-4.6,away,5.5,0.9,False,False,2026-12-16T21:08:10+00:00,live,,,
@@ -544,3 +544,9 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401929626,cbb,"Friday, December 18",UNM,UCI,2026-12-19 03:00:00+00:00,4.5,4.8,away,-4.5,0.3,True,False,2026-12-17T21:08:11+00:00,live,,,
 401917577,cbb,"Friday, December 18",IONA,SMC,2026-12-19 03:00:00+00:00,-22.5,-24.0,home,-22.5,1.5,False,False,2026-12-17T21:08:11+00:00,live,,,
 401911477,cbb,"Friday, December 18",SJSU,STAN,2026-12-19 03:00:00+00:00,-11.5,-12.2,home,-11.5,0.7,False,False,2026-12-17T21:08:11+00:00,live,,,
+401919790,cbb,"Friday, December 18",LEM,SPU,2026-12-19 00:00:00+00:00,-3.5,-3.6,home,-3.5,0.1,True,False,2026-12-18T02:38:21+00:00,live,,,
+401919765,cbb,"Friday, December 18",FDU,L-MD,2026-12-19 00:00:00+00:00,2.5,6.7,away,-2.5,4.2,False,False,2026-12-18T02:38:21+00:00,live,,,
+401919037,cbb,"Friday, December 18",SCST,WICH,2026-12-19 00:30:00+00:00,-25.5,-30.4,home,-25.5,4.9,False,False,2026-12-18T02:38:21+00:00,live,,,
+401919012,cbb,"Friday, December 18",MVSU,TULN,2026-12-19 00:30:00+00:00,-14.5,-14.3,away,14.5,0.2,True,False,2026-12-18T02:38:21+00:00,live,,,
+401911342,cbb,"Friday, December 18",ALST,AF,2026-12-19 01:30:00+00:00,-8.5,-7.9,away,8.5,0.6,False,False,2026-12-18T02:38:21+00:00,live,,,
+401917578,cbb,"Friday, December 18",SOU,PAC,2026-12-19 04:00:00+00:00,-14.5,-13.6,away,14.5,0.9,False,False,2026-12-18T02:38:21+00:00,live,,,

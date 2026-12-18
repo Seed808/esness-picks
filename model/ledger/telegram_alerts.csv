@@ -427,3 +427,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-17T23:43:14+00:00,nba,401910134,new,1,LA Clippers,+10.5,3.4,True
 2026-12-18T00:12:24+00:00,cbb,401920419,upgrade,2,LSU Tigers,-7.5,6.2,True
 2026-12-18T00:46:12+00:00,nba,401910141,new,1,Milwaukee Bucks,+6.5,4.8,True
+2026-12-18T02:44:01+00:00,cbb,401919765,new,1,Fairleigh Dickinson Knights,-2.5,4.2,True
+2026-12-18T02:44:03+00:00,cbb,401919037,new,1,Wichita State Shockers,-25.5,4.9,True
