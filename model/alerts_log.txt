@@ -1,3 +1,5 @@
-[alerts] digest cbb part 1: 12 plays sent
-[alerts] upgrade nba 401910139: sent
-[alerts] 13 alert(s) recorded; 176 live cards checked
+[alerts] new nba 401910135: sent
+[alerts] new cbb 401911956: sent
+[alerts] new cbb 401921761: sent
+[alerts] new cbb 401917945: sent
+[alerts] 4 alert(s) recorded; 181 live cards checked
