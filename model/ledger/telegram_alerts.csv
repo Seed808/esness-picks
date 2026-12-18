@@ -425,3 +425,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-17T21:17:36+00:00,cbb,401925952,new,1,UC Santa Barbara Gauchos,-20.5,3.9,True
 2026-12-17T21:17:38+00:00,cbb,401909780,new,2,Missouri State Bears,+31.5,9.2,True
 2026-12-17T23:43:14+00:00,nba,401910134,new,1,LA Clippers,+10.5,3.4,True
+2026-12-18T00:12:24+00:00,cbb,401920419,upgrade,2,LSU Tigers,-7.5,6.2,True
