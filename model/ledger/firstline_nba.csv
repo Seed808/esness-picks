@@ -83,3 +83,5 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401910136,nba,"Friday, December 18",UTAH,BOS,2026-12-19 00:30:00+00:00,-13.5,-11.5,away,13.5,2.0,False,False,2026-12-18T00:08:09+00:00,live,,,
 401910138,nba,"Friday, December 18",CLE,DET,2026-12-19 00:30:00+00:00,-1.5,-1.9,home,-1.5,0.4,True,False,2026-12-18T00:08:09+00:00,live,,,
 401910143,nba,"Friday, December 18",SAC,NO,2026-12-19 01:00:00+00:00,-8.5,-6.1,away,8.5,2.4,False,False,2026-12-18T00:08:09+00:00,live,,,
+401910141,nba,"Friday, December 18",PHX,MIL,2026-12-19 01:00:00+00:00,6.5,1.7,home,6.5,4.8,False,False,2026-12-18T00:38:13+00:00,live,,,
+401910144,nba,"Friday, December 18",CHI,SA,2026-12-19 01:00:00+00:00,-13.5,-11.1,away,13.5,2.4,False,False,2026-12-18T00:38:13+00:00,live,,,
