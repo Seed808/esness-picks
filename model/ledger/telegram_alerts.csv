@@ -449,3 +449,16 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-18T21:43:34+00:00,cbb,401918954,new,1,Eastern Michigan Eagles,+23.5,3.7,True
 2026-12-18T21:43:34+00:00,cbb,401925861,new,1,Wright State Raiders,-1.5,3.0,True
 2026-12-18T22:11:57+00:00,cbb,401912714,withdrawn,0,North Carolina Tar Heels,-1.5,0.1,True
+2026-12-18T22:43:21+00:00,cbb,401920573,new,2,Marquette Golden Eagles,-7.5,6.3,True
+2026-12-18T22:43:21+00:00,cbb,401920919,new,1,Northern Illinois Huskies,-13.5,5.6,True
+2026-12-18T22:43:21+00:00,cbb,401921015,new,1,Lindenwood Lions,+5.5,5.0,True
+2026-12-18T22:43:21+00:00,cbb,401920803,new,1,Auburn Tigers,-6.5,5.0,True
+2026-12-18T22:43:21+00:00,cbb,401917580,new,1,Wyoming Cowboys,-8.5,4.9,True
+2026-12-18T22:43:21+00:00,cbb,401911268,new,1,St. Bonaventure Bonnies,-15.5,4.1,True
+2026-12-18T22:43:21+00:00,cbb,401902286,new,1,Butler Bulldogs,-9.5,3.8,True
+2026-12-18T22:43:21+00:00,cbb,401916301,new,1,South Carolina Gamecocks,+5.5,3.5,True
+2026-12-18T22:43:21+00:00,cbb,401911951,new,1,App State Mountaineers,+3.5,3.5,True
+2026-12-18T22:43:21+00:00,cbb,401918964,new,1,Ole Miss Rebels,-4.5,3.3,True
+2026-12-18T22:43:21+00:00,cbb,401920572,new,1,Creighton Bluejays,-5.5,3.3,True
+2026-12-18T22:43:21+00:00,cbb,401911826,new,1,UNC Greensboro Spartans,+8.5,3.2,True
+2026-12-18T22:43:23+00:00,nba,401910139,upgrade,2,Toronto Raptors,+2.5,5.2,True

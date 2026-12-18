@@ -1,2 +1,3 @@
-[alerts] withdrawn cbb 401912714: sent
-[alerts] 1 alert(s) recorded; 144 live cards checked
+[alerts] digest cbb part 1: 12 plays sent
+[alerts] upgrade nba 401910139: sent
+[alerts] 13 alert(s) recorded; 176 live cards checked
