@@ -556,9 +556,9 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909747,cbb,"Saturday, December 19",ARK,ARIZ,2026-12-19 23:30:00+00:00,-8.5,-7.7,away,8.5,0.8,False,False,2026-12-18T15:38:29+00:00,live,,,
 401916301,cbb,"Saturday, December 19",SC,MD,2026-12-19 18:00:00+00:00,-3.5,-2.0,away,3.5,1.5,False,False,2026-12-18T16:38:20+00:00,live,,,
 401912714,cbb,"Saturday, December 19",UNC,UK,2026-12-19 19:30:00+00:00,-1.5,1.6,away,1.5,3.1,False,False,2026-12-18T18:38:07+00:00,live,,,
-401909793,cbb,"Saturday, December 19",KU,OSU,2026-12-19 17:00:00+00:00,7.5,10.3,away,-7.5,2.8,False,False,2026-12-18T20:37:56+00:00,live,,,
-401920571,cbb,"Saturday, December 19",HALL,GTWN,2026-12-19 17:00:00+00:00,-2.5,2.4,away,2.5,4.9,False,False,2026-12-18T21:38:07+00:00,live,,,
-401909540,cbb,"Saturday, December 19",SYR,PROV,2026-12-19 17:00:00+00:00,-2.5,2.7,away,2.5,5.2,False,False,2026-12-18T21:38:07+00:00,live,,,
+401909793,cbb,"Saturday, December 19",KU,OSU,2026-12-19 17:00:00+00:00,7.5,10.3,away,-7.5,2.8,False,False,2026-12-18T20:37:56+00:00,live,90.0,82.0,WIN
+401920571,cbb,"Saturday, December 19",HALL,GTWN,2026-12-19 17:00:00+00:00,-2.5,2.4,away,2.5,4.9,False,False,2026-12-18T21:38:07+00:00,live,69.0,66.0,WIN
+401909540,cbb,"Saturday, December 19",SYR,PROV,2026-12-19 17:00:00+00:00,-2.5,2.7,away,2.5,5.2,False,False,2026-12-18T21:38:07+00:00,live,60.0,80.0,LOSS
 401922516,cbb,"Saturday, December 19",MUR,INST,2026-12-19 18:00:00+00:00,15.5,15.5,home,15.5,0.0,True,False,2026-12-18T21:38:07+00:00,live,,,
 401921189,cbb,"Saturday, December 19",MONM,PENN,2026-12-19 18:00:00+00:00,-8.5,-11.4,home,-8.5,2.9,False,False,2026-12-18T21:38:07+00:00,live,,,
 401911825,cbb,"Saturday, December 19",TNTC,CIT,2026-12-19 18:00:00+00:00,11.5,12.1,away,-11.5,0.6,False,False,2026-12-18T21:38:07+00:00,live,,,
