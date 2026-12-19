@@ -1,1 +1,8 @@
-[alerts] 0 alert(s) recorded; 162 live cards checked
+[alerts] new ncaaf 401874420: sent
+[alerts] upgrade nba 401910148: sent
+[alerts] upgrade cbb 401929203: sent
+[alerts] back cbb 401912714: sent
+[alerts] upgrade cbb 401923320: sent
+[alerts] upgrade cbb 401925035: sent
+[alerts] withdrawn cbb 401921675: sent
+[alerts] 7 alert(s) recorded; 181 live cards checked

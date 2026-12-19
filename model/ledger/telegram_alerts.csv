@@ -491,3 +491,10 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-19T04:44:48+00:00,nba,401910145,new,1,Portland Trail Blazers,-4.5,3.8,True
 2026-12-19T04:44:49+00:00,nba,401910148,new,1,Los Angeles Lakers,+2.5,2.5,True
 2026-12-19T06:14:33+00:00,cbb,401909540,upgrade,2,Syracuse Orange,+3.5,6.2,True
+2026-12-19T15:13:28+00:00,ncaaf,401874420,new,1,Central Michigan,+3,3.2,True
+2026-12-19T15:13:29+00:00,nba,401910148,upgrade,2,Los Angeles Lakers,+5.5,6.2,True
+2026-12-19T15:13:31+00:00,cbb,401929203,upgrade,2,Texas State Bobcats,-19.5,6.0,True
+2026-12-19T15:13:32+00:00,cbb,401912714,back,1,North Carolina Tar Heels,+1.5,3.0,True
+2026-12-19T15:13:34+00:00,cbb,401923320,upgrade,2,Drexel Dragons,-8.5,6.0,True
+2026-12-19T15:13:35+00:00,cbb,401925035,upgrade,2,Northwestern State Demons,+8.5,6.3,True
+2026-12-19T15:13:37+00:00,cbb,401921675,withdrawn,0,Gonzaga Bulldogs,-1.5,,True
