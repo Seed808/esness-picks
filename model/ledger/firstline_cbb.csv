@@ -549,7 +549,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401919037,cbb,"Friday, December 18",SCST,WICH,2026-12-19 00:30:00+00:00,-25.5,-30.4,home,-25.5,4.9,False,False,2026-12-18T02:38:21+00:00,live,65.0,91.0,WIN
 401919012,cbb,"Friday, December 18",MVSU,TULN,2026-12-19 00:30:00+00:00,-14.5,-14.3,away,14.5,0.2,True,False,2026-12-18T02:38:21+00:00,live,60.0,69.0,WIN
 401911342,cbb,"Friday, December 18",ALST,AF,2026-12-19 01:30:00+00:00,-8.5,-7.9,away,8.5,0.6,False,False,2026-12-18T02:38:21+00:00,live,81.0,114.0,LOSS
-401917578,cbb,"Friday, December 18",SOU,PAC,2026-12-19 04:00:00+00:00,-14.5,-13.6,away,14.5,0.9,False,False,2026-12-18T02:38:21+00:00,live,,,
+401917578,cbb,"Friday, December 18",SOU,PAC,2026-12-19 04:00:00+00:00,-14.5,-13.6,away,14.5,0.9,False,False,2026-12-18T02:38:21+00:00,live,83.0,88.0,WIN
 401926837,cbb,"Friday, December 18",NHVN,STBK,2026-12-18 23:30:00+00:00,-14.5,-13.4,away,14.5,1.1,False,False,2026-12-18T03:08:16+00:00,live,53.0,86.0,LOSS
 401911284,cbb,"Friday, December 18",BING,NIA,2026-12-18 23:30:00+00:00,-2.5,-0.7,away,2.5,1.8,False,False,2026-12-18T03:38:07+00:00,live,91.0,82.0,WIN
 401921675,cbb,"Saturday, December 19",GONZ,MSU,2026-12-19 22:00:00+00:00,-2.5,1.4,away,2.5,3.9,False,False,2026-12-18T15:38:29+00:00,live,,,
