@@ -510,3 +510,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-19T22:15:17+00:00,cbb,401913533,new,2,Illinois Fighting Illini,-19.5,6.1,True
 2026-12-19T22:43:15+00:00,cbb,401919045,new,1,Oklahoma State Cowboys,-13.5,4.6,True
 2026-12-19T22:43:17+00:00,cbb,401911236,new,1,Loyola Chicago Ramblers,+8.5,4.2,True
+2026-12-19T23:12:55+00:00,cbb,401925920,new,1,Portland State Vikings,+14.5,3.3,True
+2026-12-19T23:12:57+00:00,cbb,401917582,new,1,San Diego Toreros,+12.5,3.9,True
