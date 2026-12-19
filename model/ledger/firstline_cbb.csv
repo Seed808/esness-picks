@@ -540,9 +540,9 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909804,cbb,"Friday, December 18",LR,KSU,2026-12-19 01:00:00+00:00,-14.5,-12.4,away,14.5,2.1,False,False,2026-12-17T21:08:11+00:00,live,76.0,88.0,WIN
 401925952,cbb,"Friday, December 18",WEB,UCSB,2026-12-19 02:00:00+00:00,-20.5,-24.4,home,-20.5,3.9,False,False,2026-12-17T21:08:11+00:00,live,79.0,103.0,WIN
 401922035,cbb,"Friday, December 18",PEPP,MONT,2026-12-19 02:00:00+00:00,3.5,1.9,home,3.5,1.6,False,False,2026-12-17T21:08:11+00:00,live,71.0,64.0,LOSS
-401909780,cbb,"Friday, December 18",ISU,MOST,2026-12-19 02:30:00+00:00,31.5,22.3,home,31.5,9.2,False,False,2026-12-17T21:08:11+00:00,live,,,
+401909780,cbb,"Friday, December 18",ISU,MOST,2026-12-19 02:30:00+00:00,31.5,22.3,home,31.5,9.2,False,False,2026-12-17T21:08:11+00:00,live,55.0,69.0,WIN
 401929626,cbb,"Friday, December 18",UNM,UCI,2026-12-19 03:00:00+00:00,4.5,4.8,away,-4.5,0.3,True,False,2026-12-17T21:08:11+00:00,live,,,
-401917577,cbb,"Friday, December 18",IONA,SMC,2026-12-19 03:00:00+00:00,-22.5,-24.0,home,-22.5,1.5,False,False,2026-12-17T21:08:11+00:00,live,,,
+401917577,cbb,"Friday, December 18",IONA,SMC,2026-12-19 03:00:00+00:00,-22.5,-24.0,home,-22.5,1.5,False,False,2026-12-17T21:08:11+00:00,live,75.0,83.0,LOSS
 401911477,cbb,"Friday, December 18",SJSU,STAN,2026-12-19 03:00:00+00:00,-11.5,-12.2,home,-11.5,0.7,False,False,2026-12-17T21:08:11+00:00,live,,,
 401919790,cbb,"Friday, December 18",LEM,SPU,2026-12-19 00:00:00+00:00,-3.5,-3.6,home,-3.5,0.1,True,False,2026-12-18T02:38:21+00:00,live,77.0,67.0,LOSS
 401919765,cbb,"Friday, December 18",FDU,L-MD,2026-12-19 00:00:00+00:00,2.5,6.7,away,-2.5,4.2,False,False,2026-12-18T02:38:21+00:00,live,68.0,60.0,WIN
