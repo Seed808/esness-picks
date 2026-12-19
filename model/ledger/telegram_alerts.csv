@@ -488,3 +488,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-19T02:42:03+00:00,cbb,401924958,new,1,Houston Christian Huskies,-6.5,4.9,True
 2026-12-19T02:42:04+00:00,cbb,401920353,new,1,Fresno State Bulldogs,-6.5,3.0,True
 2026-12-19T03:13:36+00:00,cbb,401920200,new,1,Coppin State Eagles,+23.5,3.4,True
+2026-12-19T04:44:48+00:00,nba,401910145,new,1,Portland Trail Blazers,-4.5,3.8,True
+2026-12-19T04:44:49+00:00,nba,401910148,new,1,Los Angeles Lakers,+2.5,2.5,True
