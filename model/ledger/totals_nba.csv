@@ -86,3 +86,4 @@ game_id,sport,date,away,home,kickoff_utc,book_total,model_total,gap,lean,level,u
 401910141,nba,"Friday, December 18",PHX,MIL,2026-12-19 01:00:00+00:00,223.5,232.5,9.0,OVER,2,2026-12-19T00:38:10+00:00,,
 401910144,nba,"Friday, December 18",CHI,SA,2026-12-19 01:00:00+00:00,225.5,231.6,6.1,OVER,1,2026-12-19T00:38:10+00:00,,
 401910139,nba,"Friday, December 18",GS,TOR,2026-12-19 00:00:00+00:00,225.5,225.5,0.0,EVEN,0,2026-12-18T23:38:12+00:00,,
+401910147,nba,"Saturday, December 19",CHI,DAL,2026-12-20 01:00:00+00:00,227.5,234.7,7.2,OVER,1,2026-12-19T01:38:07+00:00,,
