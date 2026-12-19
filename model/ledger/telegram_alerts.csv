@@ -484,3 +484,6 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-19T02:14:59+00:00,cbb,401920883,new,1,USC Trojans,-27.5,4.3,True
 2026-12-19T02:14:59+00:00,cbb,401919053,new,1,TCU Horned Frogs,-35.5,4.1,True
 2026-12-19T02:14:59+00:00,cbb,401920822,new,1,East Texas A&M Lions,-1.5,3.4,True
+2026-12-19T02:42:01+00:00,cbb,401925861,upgrade,2,Wright State Raiders,+1.5,6.0,True
+2026-12-19T02:42:03+00:00,cbb,401924958,new,1,Houston Christian Huskies,-6.5,4.9,True
+2026-12-19T02:42:04+00:00,cbb,401920353,new,1,Fresno State Bulldogs,-6.5,3.0,True
