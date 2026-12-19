@@ -503,3 +503,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-19T16:45:18+00:00,cbb,401911954,new,1,James Madison Dukes,-2.5,3.1,True
 2026-12-19T17:13:17+00:00,cbb,401917909,new,1,West Florida Argonauts,+5.5,3.4,True
 2026-12-19T17:45:23+00:00,cbb,401918999,upgrade,2,South Florida Bulls,-8.5,6.7,True
+2026-12-19T20:13:15+00:00,nba,401910147,new,1,Dallas Mavericks,-6.5,3.0,True
