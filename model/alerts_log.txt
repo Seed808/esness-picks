@@ -1,1 +1,1 @@
-[alerts] 0 alert(s) recorded; 166 live cards checked
+[alerts] 0 alert(s) recorded; 165 live cards checked
