@@ -569,7 +569,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401911828,cbb,"Saturday, December 19",MER,UTC,2026-12-19 19:00:00+00:00,-3.5,-7.5,home,-3.5,4.0,False,False,2026-12-18T21:38:07+00:00,live,,,
 401911057,cbb,"Saturday, December 19",BUF,OHIO,2026-12-19 19:00:00+00:00,-5.5,-3.6,away,5.5,1.9,False,False,2026-12-18T21:38:07+00:00,live,,,
 401911056,cbb,"Saturday, December 19",BGSU,AKR,2026-12-19 19:00:00+00:00,-8.5,-13.2,home,-8.5,4.7,False,False,2026-12-18T21:38:07+00:00,live,,,
-401911268,cbb,"Saturday, December 19",MERC,SBU,2026-12-19 17:00:00+00:00,-15.5,-19.6,home,-15.5,4.1,False,False,2026-12-18T22:38:10+00:00,live,,,
+401911268,cbb,"Saturday, December 19",MERC,SBU,2026-12-19 17:00:00+00:00,-15.5,-19.6,home,-15.5,4.1,False,False,2026-12-18T22:38:10+00:00,live,67.0,64.0,LOSS
 401920068,cbb,"Saturday, December 19",URI,NE,2026-12-19 18:00:00+00:00,4.5,3.5,home,4.5,1.0,False,False,2026-12-18T22:38:10+00:00,live,,,
 401921102,cbb,"Saturday, December 19",RICE,DEN,2026-12-19 20:00:00+00:00,1.5,0.1,home,1.5,1.4,False,False,2026-12-18T22:38:10+00:00,live,,,
 401921015,cbb,"Saturday, December 19",LIN,KC,2026-12-19 20:00:00+00:00,-5.5,-0.5,away,5.5,5.0,False,False,2026-12-18T22:38:10+00:00,live,,,
@@ -608,7 +608,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401911193,cbb,"Saturday, December 19",DAY,LIB,2026-12-19 23:00:00+00:00,1.5,-0.9,home,1.5,2.4,False,False,2026-12-18T23:08:14+00:00,live,,,
 401921761,cbb,"Saturday, December 19",SHSU,UTAH,2026-12-20 00:00:00+00:00,-4.5,4.0,away,4.5,8.5,False,False,2026-12-18T23:08:14+00:00,live,,,
 401917945,cbb,"Saturday, December 19",CARK,ORU,2026-12-20 01:00:00+00:00,2.5,-1.1,home,2.5,3.6,False,False,2026-12-18T23:08:14+00:00,live,,,
-401919741,cbb,"Saturday, December 19",CHST,SDAK,2026-12-19 17:00:00+00:00,-8.5,-9.6,home,-8.5,1.1,False,False,2026-12-19T01:38:07+00:00,live,,,
+401919741,cbb,"Saturday, December 19",CHST,SDAK,2026-12-19 17:00:00+00:00,-8.5,-9.6,home,-8.5,1.1,False,False,2026-12-19T01:38:07+00:00,live,53.0,71.0,WIN
 401911059,cbb,"Saturday, December 19",STO,MASS,2026-12-19 18:00:00+00:00,-13.5,-13.9,home,-13.5,0.4,True,False,2026-12-19T01:38:07+00:00,live,,,
 401925843,cbb,"Saturday, December 19",UMES,HAMP,2026-12-19 19:00:00+00:00,-14.5,-9.2,away,14.5,5.3,False,False,2026-12-19T01:38:07+00:00,live,,,
 401922215,cbb,"Saturday, December 19",TAR,FGCU,2026-12-19 19:00:00+00:00,-1.5,-3.5,home,-1.5,2.0,False,False,2026-12-19T01:38:07+00:00,live,,,
