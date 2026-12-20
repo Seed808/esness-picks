@@ -530,3 +530,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-20T05:12:06+00:00,cbb,401912237,new,1,Rutgers Scarlet Knights,-22.5,3.6,True
 2026-12-20T15:14:09+00:00,cbb,401920779,upgrade,2,Colgate Raiders,+4.5,6.1,True
 2026-12-20T15:14:10+00:00,cbb,401929008,new,1,UC Irvine Anteaters,+1.5,5.4,True
+2026-12-20T16:13:15+00:00,cbb,401916311,new,1,Minnesota Golden Gophers,-35.5,3.7,True

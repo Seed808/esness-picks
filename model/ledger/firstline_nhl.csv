@@ -118,7 +118,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401892968,nhl,"Saturday, December 19",DAL,WPG,2026-12-20 00:00:00+00:00,-130.0,0.4,away,0.0,4.9,True,False,2026-12-18T16:38:20+00:00,live,2.0,4.0,LOSS
 401892969,nhl,"Saturday, December 19",SJ,VAN,2026-12-20 03:00:00+00:00,-155.0,0.17,away,0.0,6.8,False,False,2026-12-18T16:38:20+00:00,live,2.0,1.0,WIN
 401892967,nhl,"Saturday, December 19",MTL,MIN,2026-12-20 00:00:00+00:00,-148.0,-0.39,home,0.0,7.1,False,False,2026-12-18T18:38:07+00:00,live,4.0,3.0,LOSS
-401891811,nhl,"Sunday, December 20",CHI,OTT,2026-12-20 13:00:00+00:00,-250.0,-0.97,home,0.0,17.9,False,False,2026-12-19T16:37:59+00:00,live,,,
+401891811,nhl,"Sunday, December 20",CHI,OTT,2026-12-20 13:00:00+00:00,-250.0,-0.97,home,0.0,17.9,False,False,2026-12-19T16:37:59+00:00,live,5.0,2.0,LOSS
 401892970,nhl,"Sunday, December 20",PHI,BOS,2026-12-20 18:00:00+00:00,-112.0,0.04,home,0.0,0.0,True,False,2026-12-19T16:37:59+00:00,live,,,
 401892971,nhl,"Sunday, December 20",TB,DET,2026-12-20 22:00:00+00:00,-135.0,0.17,away,0.0,4.5,True,False,2026-12-19T16:37:59+00:00,live,,,
 401892973,nhl,"Sunday, December 20",DAL,WPG,2026-12-20 22:00:00+00:00,-135.0,0.31,away,0.0,5.2,False,False,2026-12-19T16:37:59+00:00,live,,,
