@@ -552,7 +552,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401917578,cbb,"Friday, December 18",SOU,PAC,2026-12-19 04:00:00+00:00,-14.5,-13.6,away,14.5,0.9,False,False,2026-12-18T02:38:21+00:00,live,83.0,88.0,WIN
 401926837,cbb,"Friday, December 18",NHVN,STBK,2026-12-18 23:30:00+00:00,-14.5,-13.4,away,14.5,1.1,False,False,2026-12-18T03:08:16+00:00,live,53.0,86.0,LOSS
 401911284,cbb,"Friday, December 18",BING,NIA,2026-12-18 23:30:00+00:00,-2.5,-0.7,away,2.5,1.8,False,False,2026-12-18T03:38:07+00:00,live,91.0,82.0,WIN
-401921675,cbb,"Saturday, December 19",GONZ,MSU,2026-12-19 22:00:00+00:00,-2.5,1.4,away,2.5,3.9,False,False,2026-12-18T15:38:29+00:00,live,,,
+401921675,cbb,"Saturday, December 19",GONZ,MSU,2026-12-19 22:00:00+00:00,-2.5,1.4,away,2.5,3.9,False,False,2026-12-18T15:38:29+00:00,live,74.0,76.0,WIN
 401909747,cbb,"Saturday, December 19",ARK,ARIZ,2026-12-19 23:30:00+00:00,-8.5,-7.7,away,8.5,0.8,False,False,2026-12-18T15:38:29+00:00,live,,,
 401916301,cbb,"Saturday, December 19",SC,MD,2026-12-19 18:00:00+00:00,-3.5,-2.0,away,3.5,1.5,False,False,2026-12-18T16:38:20+00:00,live,75.0,66.0,WIN
 401912714,cbb,"Saturday, December 19",UNC,UK,2026-12-19 19:30:00+00:00,-1.5,1.6,away,1.5,3.1,False,False,2026-12-18T18:38:07+00:00,live,105.0,74.0,WIN
@@ -604,7 +604,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909756,cbb,"Saturday, December 19",BAY,WASH,2026-12-20 03:00:00+00:00,8.5,7.1,home,8.5,1.4,False,False,2026-12-18T22:38:10+00:00,live,,,
 401924862,cbb,"Saturday, December 19",QUIN,UCLA,2026-12-19 21:30:00+00:00,-33.5,-35.9,home,-33.5,2.4,False,False,2026-12-18T23:08:14+00:00,live,46.0,114.0,WIN
 401909768,cbb,"Saturday, December 19",COLO,PUR,2026-12-19 22:30:00+00:00,-5.5,-3.5,away,5.5,2.0,False,False,2026-12-18T23:08:14+00:00,live,,,
-401911956,cbb,"Saturday, December 19",ODU,USA,2026-12-19 23:00:00+00:00,1.5,5.2,away,-1.5,3.7,False,False,2026-12-18T23:08:14+00:00,live,,,
+401911956,cbb,"Saturday, December 19",ODU,USA,2026-12-19 23:00:00+00:00,1.5,5.2,away,-1.5,3.7,False,False,2026-12-18T23:08:14+00:00,live,84.0,56.0,WIN
 401911193,cbb,"Saturday, December 19",DAY,LIB,2026-12-19 23:00:00+00:00,1.5,-0.9,home,1.5,2.4,False,False,2026-12-18T23:08:14+00:00,live,,,
 401921761,cbb,"Saturday, December 19",SHSU,UTAH,2026-12-20 00:00:00+00:00,-4.5,4.0,away,4.5,8.5,False,False,2026-12-18T23:08:14+00:00,live,,,
 401917945,cbb,"Saturday, December 19",CARK,ORU,2026-12-20 01:00:00+00:00,2.5,-1.1,home,2.5,3.6,False,False,2026-12-18T23:08:14+00:00,live,,,
@@ -629,8 +629,8 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401925017,cbb,"Saturday, December 19",LAM,AMCC,2026-12-19 21:30:00+00:00,-1.5,-1.7,home,-1.5,0.2,True,False,2026-12-19T02:07:55+00:00,live,74.0,82.0,WIN
 401924958,cbb,"Saturday, December 19",NOLA,HCU,2026-12-19 21:30:00+00:00,-8.5,-11.4,home,-8.5,2.9,False,False,2026-12-19T02:07:55+00:00,live,67.0,91.0,WIN
 401920969,cbb,"Saturday, December 19",MORE,UNCA,2026-12-19 21:30:00+00:00,-5.5,-8.0,home,-5.5,2.5,False,False,2026-12-19T02:07:55+00:00,live,93.0,63.0,LOSS
-401924995,cbb,"Saturday, December 19",NICH,UIW,2026-12-19 22:00:00+00:00,-4.5,-5.1,home,-4.5,0.6,False,False,2026-12-19T02:07:55+00:00,live,,,
-401920714,cbb,"Saturday, December 19",SEMO,LIP,2026-12-19 22:00:00+00:00,-4.5,-6.0,home,-4.5,1.5,False,False,2026-12-19T02:07:55+00:00,live,,,
+401924995,cbb,"Saturday, December 19",NICH,UIW,2026-12-19 22:00:00+00:00,-4.5,-5.1,home,-4.5,0.6,False,False,2026-12-19T02:07:55+00:00,live,64.0,62.0,LOSS
+401920714,cbb,"Saturday, December 19",SEMO,LIP,2026-12-19 22:00:00+00:00,-4.5,-6.0,home,-4.5,1.5,False,False,2026-12-19T02:07:55+00:00,live,84.0,81.0,LOSS
 401919053,cbb,"Saturday, December 19",HC,TCU,2026-12-19 22:00:00+00:00,-35.5,-39.6,home,-35.5,4.1,False,False,2026-12-19T02:07:55+00:00,live,67.0,90.0,LOSS
 401925092,cbb,"Saturday, December 19",SFA,RGV,2026-12-19 22:30:00+00:00,3.5,-2.1,home,3.5,5.6,False,False,2026-12-19T02:07:55+00:00,live,,,
 401922228,cbb,"Saturday, December 19",UNF,UTA,2026-12-19 23:00:00+00:00,-8.5,-6.7,away,8.5,1.8,False,False,2026-12-19T02:07:55+00:00,live,,,
