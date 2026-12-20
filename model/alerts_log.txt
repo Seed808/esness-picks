@@ -1,6 +1,7 @@
-[alerts] new cbb 401917677: sent
-[alerts] new cbb 401921829: sent
-[alerts] new cbb 401909781: sent
-[alerts] new cbb 401909692: sent
-[alerts] new cbb 401924725: sent
-[alerts] 5 alert(s) recorded; 102 live cards checked
+[alerts] new cbb 401928628: sent
+[alerts] upgrade cbb 401909781: sent
+[alerts] new cbb 401919038: sent
+[alerts] new cbb 401913103: sent
+[alerts] new cbb 401909805: sent
+[alerts] new cbb 401909748: sent
+[alerts] 6 alert(s) recorded; 109 live cards checked
