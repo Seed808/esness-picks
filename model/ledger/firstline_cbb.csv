@@ -636,7 +636,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401922228,cbb,"Saturday, December 19",UNF,UTA,2026-12-19 23:00:00+00:00,-8.5,-6.7,away,8.5,1.8,False,False,2026-12-19T02:07:55+00:00,live,100.0,79.0,WIN
 401920822,cbb,"Saturday, December 19",SELA,ETAM,2026-12-19 23:00:00+00:00,-1.5,-4.9,home,-1.5,3.4,False,False,2026-12-19T02:07:55+00:00,live,96.0,79.0,LOSS
 401909703,cbb,"Sunday, December 20",HOU,FSU,2026-12-20 18:00:00+00:00,11.5,15.3,away,-11.5,3.8,False,False,2026-12-19T22:08:00+00:00,live,81.0,70.0,LOSS
-401920433,cbb,"Sunday, December 20",CONN,UVA,2026-12-20 20:00:00+00:00,2.5,0.9,home,2.5,1.6,False,False,2026-12-19T22:08:00+00:00,live,,,
+401920433,cbb,"Sunday, December 20",CONN,UVA,2026-12-20 20:00:00+00:00,2.5,0.9,home,2.5,1.6,False,False,2026-12-19T22:08:00+00:00,live,59.0,70.0,WIN
 401913533,cbb,"Sunday, December 20",ILL,MIZ,2026-12-21 00:30:00+00:00,19.5,25.6,away,-19.5,6.1,False,False,2026-12-19T22:08:00+00:00,live,,,
 401919045,cbb,"Sunday, December 20",NU,OKST,2026-12-20 18:00:00+00:00,-13.5,-18.1,home,-13.5,4.6,False,False,2026-12-19T22:38:08+00:00,live,71.0,96.0,WIN
 401923266,cbb,"Sunday, December 20",CSU,FAU,2026-12-20 23:00:00+00:00,4.5,4.8,away,-4.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,,,
@@ -662,7 +662,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401922026,cbb,"Sunday, December 20",IDST,NDSU,2026-12-20 19:00:00+00:00,-7.5,-4.6,away,7.5,2.9,False,False,2026-12-20T00:08:18+00:00,live,68.0,89.0,LOSS
 401920243,cbb,"Sunday, December 20",SHU,DART,2026-12-20 19:00:00+00:00,-3.5,-9.0,home,-3.5,5.5,False,False,2026-12-20T00:08:18+00:00,live,63.0,89.0,WIN
 401911207,cbb,"Sunday, December 20",CCSU,FOR,2026-12-20 19:00:00+00:00,-16.5,-18.2,home,-16.5,1.7,False,False,2026-12-20T00:08:18+00:00,live,57.0,75.0,WIN
-401918062,cbb,"Sunday, December 20",SOU,CAL,2026-12-20 20:00:00+00:00,-24.5,-25.1,home,-24.5,0.6,False,False,2026-12-20T00:08:18+00:00,live,,,
+401918062,cbb,"Sunday, December 20",SOU,CAL,2026-12-20 20:00:00+00:00,-24.5,-25.1,home,-24.5,0.6,False,False,2026-12-20T00:08:18+00:00,live,57.0,101.0,WIN
 401911259,cbb,"Sunday, December 20",JKST,SLU,2026-12-20 20:00:00+00:00,-30.5,-29.5,away,30.5,1.0,False,False,2026-12-20T00:08:18+00:00,live,63.0,79.0,WIN
 401906858,cbb,"Sunday, December 20",MRST,TENN,2026-12-20 21:00:00+00:00,-29.5,-26.6,away,29.5,2.9,False,False,2026-12-20T00:08:18+00:00,live,,,
 401925835,cbb,"Sunday, December 20",BCU,UNT,2026-12-20 21:00:00+00:00,-11.5,-4.8,away,11.5,6.7,False,False,2026-12-20T00:08:18+00:00,live,,,
