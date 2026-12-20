@@ -524,3 +524,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-20T01:45:09+00:00,nba,401910151,new,1,Memphis Grizzlies,-4.5,3.5,True
 2026-12-20T01:45:11+00:00,nba,401910152,new,1,Utah Jazz,+8.5,4.2,True
 2026-12-20T03:43:09+00:00,nba,401910156,new,1,Boston Celtics,-6.5,4.6,True
+2026-12-20T04:13:20+00:00,nba,401910154,new,1,Atlanta Hawks,+1.5,4.9,True
+2026-12-20T04:13:21+00:00,nba,401910157,new,1,Milwaukee Bucks,+5.5,4.1,True
