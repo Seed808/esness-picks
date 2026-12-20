@@ -528,3 +528,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-20T04:13:21+00:00,nba,401910157,new,1,Milwaukee Bucks,+5.5,4.1,True
 2026-12-20T04:43:06+00:00,nba,401910158,new,1,LA Clippers,+4.5,3.3,True
 2026-12-20T05:12:06+00:00,cbb,401912237,new,1,Rutgers Scarlet Knights,-22.5,3.6,True
+2026-12-20T15:14:09+00:00,cbb,401920779,upgrade,2,Colgate Raiders,+4.5,6.1,True
+2026-12-20T15:14:10+00:00,cbb,401929008,new,1,UC Irvine Anteaters,+1.5,5.4,True
