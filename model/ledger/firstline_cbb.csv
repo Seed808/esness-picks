@@ -645,9 +645,9 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401929008,cbb,"Sunday, December 20",UCI,HAW,2026-12-21 03:00:00+00:00,1.5,3.5,away,-1.5,2.0,False,False,2026-12-19T22:38:08+00:00,live,,,
 401925920,cbb,"Sunday, December 20",PRST,ORE,2026-12-20 21:30:00+00:00,-14.5,-11.2,away,14.5,3.3,False,False,2026-12-19T23:08:12+00:00,live,,,
 401917582,cbb,"Sunday, December 20",USD,ASU,2026-12-21 00:00:00+00:00,-12.5,-8.6,away,12.5,3.9,False,False,2026-12-19T23:08:12+00:00,live,,,
-401920779,cbb,"Sunday, December 20",SIE,COLG,2026-12-20 17:00:00+00:00,4.5,-1.4,home,4.5,5.9,False,False,2026-12-19T23:38:04+00:00,live,,,
-401912237,cbb,"Sunday, December 20",ARMY,RUTG,2026-12-20 17:00:00+00:00,-25.5,-26.1,home,-25.5,0.6,False,False,2026-12-19T23:38:04+00:00,live,,,
-401909560,cbb,"Sunday, December 20",NHVN,BC,2026-12-20 17:00:00+00:00,-25.5,-19.5,away,25.5,6.0,False,False,2026-12-19T23:38:04+00:00,live,,,
+401920779,cbb,"Sunday, December 20",SIE,COLG,2026-12-20 17:00:00+00:00,4.5,-1.4,home,4.5,5.9,False,False,2026-12-19T23:38:04+00:00,live,82.0,102.0,WIN
+401912237,cbb,"Sunday, December 20",ARMY,RUTG,2026-12-20 17:00:00+00:00,-25.5,-26.1,home,-25.5,0.6,False,False,2026-12-19T23:38:04+00:00,live,54.0,85.0,WIN
+401909560,cbb,"Sunday, December 20",NHVN,BC,2026-12-20 17:00:00+00:00,-25.5,-19.5,away,25.5,6.0,False,False,2026-12-19T23:38:04+00:00,live,46.0,82.0,LOSS
 401923404,cbb,"Sunday, December 20",BU,UML,2026-12-20 18:00:00+00:00,1.5,-3.9,home,1.5,5.4,False,False,2026-12-19T23:38:04+00:00,live,,,
 401920910,cbb,"Sunday, December 20",DEL,BRY,2026-12-20 18:00:00+00:00,1.5,9.2,away,-1.5,7.7,False,False,2026-12-19T23:38:04+00:00,live,,,
 401920699,cbb,"Sunday, December 20",UVM,RMU,2026-12-20 19:00:00+00:00,1.5,-2.1,home,1.5,3.6,False,False,2026-12-19T23:38:04+00:00,live,,,
