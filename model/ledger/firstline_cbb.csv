@@ -638,7 +638,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909703,cbb,"Sunday, December 20",HOU,FSU,2026-12-20 18:00:00+00:00,11.5,15.3,away,-11.5,3.8,False,False,2026-12-19T22:08:00+00:00,live,,,
 401920433,cbb,"Sunday, December 20",CONN,UVA,2026-12-20 20:00:00+00:00,2.5,0.9,home,2.5,1.6,False,False,2026-12-19T22:08:00+00:00,live,,,
 401913533,cbb,"Sunday, December 20",ILL,MIZ,2026-12-21 00:30:00+00:00,19.5,25.6,away,-19.5,6.1,False,False,2026-12-19T22:08:00+00:00,live,,,
-401919045,cbb,"Sunday, December 20",NU,OKST,2026-12-20 18:00:00+00:00,-13.5,-18.1,home,-13.5,4.6,False,False,2026-12-19T22:38:08+00:00,live,,,
+401919045,cbb,"Sunday, December 20",NU,OKST,2026-12-20 18:00:00+00:00,-13.5,-18.1,home,-13.5,4.6,False,False,2026-12-19T22:38:08+00:00,live,71.0,96.0,WIN
 401923266,cbb,"Sunday, December 20",CSU,FAU,2026-12-20 23:00:00+00:00,4.5,4.8,away,-4.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,,,
 401929397,cbb,"Sunday, December 20",OMA,KENT,2026-12-21 00:00:00+00:00,-9.5,-9.8,home,-9.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,,,
 401911236,cbb,"Sunday, December 20",NEV,LUC,2026-12-21 01:30:00+00:00,8.5,4.3,home,8.5,4.2,False,False,2026-12-19T22:38:08+00:00,live,,,
@@ -648,7 +648,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401920779,cbb,"Sunday, December 20",SIE,COLG,2026-12-20 17:00:00+00:00,4.5,-1.4,home,4.5,5.9,False,False,2026-12-19T23:38:04+00:00,live,82.0,102.0,WIN
 401912237,cbb,"Sunday, December 20",ARMY,RUTG,2026-12-20 17:00:00+00:00,-25.5,-26.1,home,-25.5,0.6,False,False,2026-12-19T23:38:04+00:00,live,54.0,85.0,WIN
 401909560,cbb,"Sunday, December 20",NHVN,BC,2026-12-20 17:00:00+00:00,-25.5,-19.5,away,25.5,6.0,False,False,2026-12-19T23:38:04+00:00,live,46.0,82.0,LOSS
-401923404,cbb,"Sunday, December 20",BU,UML,2026-12-20 18:00:00+00:00,1.5,-3.9,home,1.5,5.4,False,False,2026-12-19T23:38:04+00:00,live,,,
+401923404,cbb,"Sunday, December 20",BU,UML,2026-12-20 18:00:00+00:00,1.5,-3.9,home,1.5,5.4,False,False,2026-12-19T23:38:04+00:00,live,84.0,61.0,LOSS
 401920910,cbb,"Sunday, December 20",DEL,BRY,2026-12-20 18:00:00+00:00,1.5,9.2,away,-1.5,7.7,False,False,2026-12-19T23:38:04+00:00,live,,,
 401920699,cbb,"Sunday, December 20",UVM,RMU,2026-12-20 19:00:00+00:00,1.5,-2.1,home,1.5,3.6,False,False,2026-12-19T23:38:04+00:00,live,,,
 401916311,cbb,"Sunday, December 20",ALCN,MINN,2026-12-20 19:00:00+00:00,-37.5,-39.4,home,-37.5,1.9,False,False,2026-12-19T23:38:04+00:00,live,,,
@@ -656,7 +656,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401919766,cbb,"Sunday, December 20",FDU,NEB,2026-12-20 21:00:00+00:00,-33.5,-30.7,away,33.5,2.8,False,False,2026-12-19T23:38:04+00:00,live,,,
 401925884,cbb,"Sunday, December 20",UND,MTST,2026-12-20 23:00:00+00:00,-10.5,-13.1,home,-10.5,2.6,False,False,2026-12-19T23:38:04+00:00,live,,,
 401930158,cbb,"Sunday, December 20",HOW,UTEP,2026-12-21 02:00:00+00:00,-7.5,-7.3,away,7.5,0.2,True,False,2026-12-19T23:38:04+00:00,live,,,
-401923313,cbb,"Sunday, December 20",MAN,UNH,2026-12-20 18:00:00+00:00,-1.5,-6.5,home,-1.5,5.0,False,False,2026-12-20T00:08:18+00:00,live,,,
+401923313,cbb,"Sunday, December 20",MAN,UNH,2026-12-20 18:00:00+00:00,-1.5,-6.5,home,-1.5,5.0,False,False,2026-12-20T00:08:18+00:00,live,64.0,55.0,LOSS
 401926760,cbb,"Sunday, December 20",LEH,FIU,2026-12-20 19:00:00+00:00,-11.5,-5.8,away,11.5,5.7,False,False,2026-12-20T00:08:18+00:00,live,,,
 401924848,cbb,"Sunday, December 20",NIA,DUQ,2026-12-20 19:00:00+00:00,-17.5,-15.7,away,17.5,1.8,False,False,2026-12-20T00:08:18+00:00,live,,,
 401922026,cbb,"Sunday, December 20",IDST,NDSU,2026-12-20 19:00:00+00:00,-7.5,-4.6,away,7.5,2.9,False,False,2026-12-20T00:08:18+00:00,live,,,
@@ -668,3 +668,14 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401925835,cbb,"Sunday, December 20",BCU,UNT,2026-12-20 21:00:00+00:00,-11.5,-4.8,away,11.5,6.7,False,False,2026-12-20T00:08:18+00:00,live,,,
 401920360,cbb,"Sunday, December 20",NKU,HARV,2026-12-20 21:00:00+00:00,-6.5,-7.7,home,-6.5,1.2,False,False,2026-12-20T00:08:18+00:00,live,,,
 401920163,cbb,"Sunday, December 20",UTU,CSUF,2026-12-20 22:00:00+00:00,-7.5,-8.6,home,-7.5,1.1,False,False,2026-12-20T00:08:18+00:00,live,,,
+401911343,cbb,"Monday, December 21",EKU,AF,2026-12-21 20:00:00+00:00,-5.5,-4.9,away,5.5,0.6,False,False,2026-12-20T20:07:53+00:00,live,,,
+401925735,cbb,"Monday, December 21",DETM,MICH,2026-12-21 21:00:00+00:00,-37.5,-38.3,home,-37.5,0.8,False,False,2026-12-20T20:07:53+00:00,live,,,
+401917677,cbb,"Monday, December 21",TLSA,SF,2026-12-21 21:00:00+00:00,3.5,6.5,away,-3.5,3.0,False,False,2026-12-20T20:07:53+00:00,live,,,
+401921829,cbb,"Monday, December 21",MILW,VAN,2026-12-21 22:00:00+00:00,-32.5,-35.5,home,-32.5,3.0,False,False,2026-12-20T20:07:53+00:00,live,,,
+401917583,cbb,"Monday, December 21",SCU,BOIS,2026-12-21 22:30:00+00:00,-4.5,-2.4,away,4.5,2.1,False,False,2026-12-20T20:07:53+00:00,live,,,
+401920347,cbb,"Monday, December 21",CBU,PUR,2026-12-21 23:00:00+00:00,-23.5,-24.2,home,-23.5,0.7,False,False,2026-12-20T20:07:53+00:00,live,,,
+401909781,cbb,"Monday, December 21",NAU,ISU,2026-12-21 23:00:00+00:00,-28.5,-22.7,away,28.5,5.8,False,False,2026-12-20T20:07:53+00:00,live,,,
+401909692,cbb,"Monday, December 21",TTU,DUKE,2026-12-22 00:00:00+00:00,-3.5,0.7,away,3.5,4.2,False,False,2026-12-20T20:07:53+00:00,live,,,
+401924863,cbb,"Monday, December 21",QUIN,PEPP,2026-12-22 00:00:00+00:00,-15.5,-17.3,home,-15.5,1.8,False,False,2026-12-20T20:07:53+00:00,live,,,
+401924725,cbb,"Monday, December 21",COR,MONM,2026-12-22 00:00:00+00:00,1.5,5.2,away,-1.5,3.7,False,False,2026-12-20T20:07:53+00:00,live,,,
+401906767,cbb,"Monday, December 21",ALA,IOWA,2026-12-22 00:00:00+00:00,2.5,-0.4,home,2.5,2.9,False,False,2026-12-20T20:07:53+00:00,live,,,
