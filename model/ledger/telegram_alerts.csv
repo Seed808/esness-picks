@@ -523,3 +523,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-20T00:13:31+00:00,cbb,401925835,new,2,Bethune-Cookman Wildcats,+11.5,6.7,True
 2026-12-20T01:45:09+00:00,nba,401910151,new,1,Memphis Grizzlies,-4.5,3.5,True
 2026-12-20T01:45:11+00:00,nba,401910152,new,1,Utah Jazz,+8.5,4.2,True
+2026-12-20T03:43:09+00:00,nba,401910156,new,1,Boston Celtics,-6.5,4.6,True
