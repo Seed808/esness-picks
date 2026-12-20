@@ -606,7 +606,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909768,cbb,"Saturday, December 19",COLO,PUR,2026-12-19 22:30:00+00:00,-5.5,-3.5,away,5.5,2.0,False,False,2026-12-18T23:08:14+00:00,live,70.0,77.0,LOSS
 401911956,cbb,"Saturday, December 19",ODU,USA,2026-12-19 23:00:00+00:00,1.5,5.2,away,-1.5,3.7,False,False,2026-12-18T23:08:14+00:00,live,84.0,56.0,WIN
 401911193,cbb,"Saturday, December 19",DAY,LIB,2026-12-19 23:00:00+00:00,1.5,-0.9,home,1.5,2.4,False,False,2026-12-18T23:08:14+00:00,live,81.0,85.0,WIN
-401921761,cbb,"Saturday, December 19",SHSU,UTAH,2026-12-20 00:00:00+00:00,-4.5,4.0,away,4.5,8.5,False,False,2026-12-18T23:08:14+00:00,live,,,
+401921761,cbb,"Saturday, December 19",SHSU,UTAH,2026-12-20 00:00:00+00:00,-4.5,4.0,away,4.5,8.5,False,False,2026-12-18T23:08:14+00:00,live,79.0,68.0,WIN
 401917945,cbb,"Saturday, December 19",CARK,ORU,2026-12-20 01:00:00+00:00,2.5,-1.1,home,2.5,3.6,False,False,2026-12-18T23:08:14+00:00,live,,,
 401919741,cbb,"Saturday, December 19",CHST,SDAK,2026-12-19 17:00:00+00:00,-8.5,-9.6,home,-8.5,1.1,False,False,2026-12-19T01:38:07+00:00,live,53.0,71.0,WIN
 401911059,cbb,"Saturday, December 19",STO,MASS,2026-12-19 18:00:00+00:00,-13.5,-13.9,home,-13.5,0.4,True,False,2026-12-19T01:38:07+00:00,live,57.0,69.0,LOSS
