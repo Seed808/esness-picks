@@ -517,3 +517,7 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-19T23:45:20+00:00,cbb,401923404,new,1,UMass Lowell River Hawks,+1.5,5.4,True
 2026-12-19T23:45:22+00:00,cbb,401920910,new,2,Delaware Blue Hens,-1.5,7.7,True
 2026-12-19T23:45:23+00:00,cbb,401920699,new,1,Robert Morris Colonials,+1.5,3.6,True
+2026-12-20T00:13:26+00:00,cbb,401923313,new,1,New Hampshire Wildcats,-1.5,5.0,True
+2026-12-20T00:13:28+00:00,cbb,401926760,new,1,Lehigh Mountain Hawks,+11.5,5.7,True
+2026-12-20T00:13:29+00:00,cbb,401920243,new,1,Dartmouth Big Green,-3.5,5.5,True
+2026-12-20T00:13:31+00:00,cbb,401925835,new,2,Bethune-Cookman Wildcats,+11.5,6.7,True
