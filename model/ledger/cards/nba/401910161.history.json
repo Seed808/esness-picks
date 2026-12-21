@@ -1,1 +1,1 @@
-[{"at": "2026-12-21T04:41:50+00:00", "event": "locked", "pick": "ORL", "pick_line": -10.5, "market_line": -10.5, "model_line": -11.7, "proj": [103.6, 115.3], "edge": 1.2, "starters": ""}]
+[{"at": "2026-12-21T04:41:50+00:00", "event": "locked", "pick": "ORL", "pick_line": -10.5, "market_line": -10.5, "model_line": -11.7, "proj": [103.6, 115.3], "edge": 1.2, "starters": ""}, {"at": "2026-12-21T06:08:14+00:00", "event": "no edge", "why": "model line -11.7 vs market -11.5 (home team), 0.2 points apart, under 0.5", "model_line": -11.7, "market_line": -11.5}]
