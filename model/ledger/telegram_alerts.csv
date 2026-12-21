@@ -556,3 +556,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-21T00:43:26+00:00,cbb,401920823,new,1,Northwestern State Demons,-2.5,3.8,True
 2026-12-21T00:43:28+00:00,cbb,401906874,new,2,Prairie View A&M Panthers,+39.5,6.1,True
 2026-12-21T00:43:30+00:00,cbb,401925093,new,1,Texas A&M-Corpus Christi Islanders,+1.5,3.8,True
+2026-12-21T02:13:52+00:00,nba,401910160,new,1,New York Knicks,+2.5,4.0,True

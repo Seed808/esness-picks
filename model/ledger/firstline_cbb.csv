@@ -640,11 +640,11 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401913533,cbb,"Sunday, December 20",ILL,MIZ,2026-12-21 00:30:00+00:00,19.5,25.6,away,-19.5,6.1,False,False,2026-12-19T22:08:00+00:00,live,,,
 401919045,cbb,"Sunday, December 20",NU,OKST,2026-12-20 18:00:00+00:00,-13.5,-18.1,home,-13.5,4.6,False,False,2026-12-19T22:38:08+00:00,live,71.0,96.0,WIN
 401923266,cbb,"Sunday, December 20",CSU,FAU,2026-12-20 23:00:00+00:00,4.5,4.8,away,-4.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,74.0,96.0,LOSS
-401929397,cbb,"Sunday, December 20",OMA,KENT,2026-12-21 00:00:00+00:00,-9.5,-9.8,home,-9.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,,,
+401929397,cbb,"Sunday, December 20",OMA,KENT,2026-12-21 00:00:00+00:00,-9.5,-9.8,home,-9.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,63.0,56.0,LOSS
 401911236,cbb,"Sunday, December 20",NEV,LUC,2026-12-21 01:30:00+00:00,8.5,4.3,home,8.5,4.2,False,False,2026-12-19T22:38:08+00:00,live,,,
 401929008,cbb,"Sunday, December 20",UCI,HAW,2026-12-21 03:00:00+00:00,1.5,3.5,away,-1.5,2.0,False,False,2026-12-19T22:38:08+00:00,live,,,
 401925920,cbb,"Sunday, December 20",PRST,ORE,2026-12-20 21:30:00+00:00,-14.5,-11.2,away,14.5,3.3,False,False,2026-12-19T23:08:12+00:00,live,76.0,86.0,WIN
-401917582,cbb,"Sunday, December 20",USD,ASU,2026-12-21 00:00:00+00:00,-12.5,-8.6,away,12.5,3.9,False,False,2026-12-19T23:08:12+00:00,live,,,
+401917582,cbb,"Sunday, December 20",USD,ASU,2026-12-21 00:00:00+00:00,-12.5,-8.6,away,12.5,3.9,False,False,2026-12-19T23:08:12+00:00,live,59.0,78.0,LOSS
 401920779,cbb,"Sunday, December 20",SIE,COLG,2026-12-20 17:00:00+00:00,4.5,-1.4,home,4.5,5.9,False,False,2026-12-19T23:38:04+00:00,live,82.0,102.0,WIN
 401912237,cbb,"Sunday, December 20",ARMY,RUTG,2026-12-20 17:00:00+00:00,-25.5,-26.1,home,-25.5,0.6,False,False,2026-12-19T23:38:04+00:00,live,54.0,85.0,WIN
 401909560,cbb,"Sunday, December 20",NHVN,BC,2026-12-20 17:00:00+00:00,-25.5,-19.5,away,25.5,6.0,False,False,2026-12-19T23:38:04+00:00,live,46.0,82.0,LOSS
@@ -713,3 +713,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401920823,cbb,"Monday, December 21",SELA,NWST,2026-12-22 00:30:00+00:00,-2.5,-6.3,home,-2.5,3.8,False,False,2026-12-21T00:38:11+00:00,live,,,
 401906874,cbb,"Monday, December 21",PV,TEX,2026-12-22 01:00:00+00:00,-39.5,-33.4,away,39.5,6.1,False,False,2026-12-21T00:38:11+00:00,live,,,
 401925093,cbb,"Monday, December 21",SFA,AMCC,2026-12-22 01:00:00+00:00,1.5,-2.3,home,1.5,3.8,False,False,2026-12-21T00:38:11+00:00,live,,,
+401917958,cbb,"Monday, December 21",LIP,APSU,2026-12-22 01:00:00+00:00,-5.5,-5.6,home,-5.5,0.1,True,False,2026-12-21T02:08:07+00:00,live,,,
