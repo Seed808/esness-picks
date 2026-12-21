@@ -1,1 +1,6 @@
-[alerts] 0 alert(s) recorded; 105 live cards checked
+[alerts] upgrade nba 401910157: sent
+[alerts] new cbb 401928392: sent
+[alerts] new cbb 401920823: sent
+[alerts] new cbb 401906874: sent
+[alerts] new cbb 401925093: sent
+[alerts] 5 alert(s) recorded; 110 live cards checked
