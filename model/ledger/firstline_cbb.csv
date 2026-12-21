@@ -693,7 +693,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401929194,cbb,"Monday, December 21",UNM,ORST,2026-12-22 01:00:00+00:00,1.5,-0.4,home,1.5,1.9,False,False,2026-12-20T21:38:04+00:00,live,,,
 401920408,cbb,"Monday, December 21",VMI,VT,2026-12-21 23:00:00+00:00,-24.5,-27.3,home,-24.5,2.8,False,False,2026-12-20T22:08:08+00:00,live,,,
 401924996,cbb,"Monday, December 21",NOLA,UIW,2026-12-21 17:00:00+00:00,-2.5,-2.7,home,-2.5,0.2,True,False,2026-12-21T00:08:10+00:00,live,62.0,68.0,WIN
-401921726,cbb,"Monday, December 21",UPST,MIA,2026-12-21 18:00:00+00:00,-41.5,-43.9,home,-41.5,2.4,False,False,2026-12-21T00:08:10+00:00,live,,,
+401921726,cbb,"Monday, December 21",UPST,MIA,2026-12-21 18:00:00+00:00,-41.5,-43.9,home,-41.5,2.4,False,False,2026-12-21T00:08:10+00:00,live,69.0,97.0,LOSS
 401920814,cbb,"Monday, December 21",UNF,TA&M,2026-12-21 19:00:00+00:00,-32.5,-28.7,away,32.5,3.8,False,False,2026-12-21T00:08:10+00:00,live,,,
 401928392,cbb,"Monday, December 21",APP,GRAM,2026-12-21 19:00:00+00:00,4.5,7.4,away,-4.5,2.9,False,False,2026-12-21T00:08:10+00:00,live,,,
 401919791,cbb,"Monday, December 21",LEM,ND,2026-12-21 19:00:00+00:00,-28.5,-28.9,home,-28.5,0.4,True,False,2026-12-21T00:08:10+00:00,live,,,
