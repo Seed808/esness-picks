@@ -1,3 +1,2 @@
-[alerts] digest cbb part 1: 15 plays sent
-[alerts] digest cbb part 2: 3 plays sent
-[alerts] 18 alert(s) recorded; 157 live cards checked
+[alerts] new cbb 401906767: sent
+[alerts] 1 alert(s) recorded; 157 live cards checked
