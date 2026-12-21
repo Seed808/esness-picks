@@ -567,3 +567,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-21T15:13:46+00:00,cbb,401924725,upgrade,2,Cornell Big Red,+1.5,7.1,True
 2026-12-21T16:14:01+00:00,cbb,401928810,new,1,South Dakota State Jackrabbits,-4.5,3.2,True
 2026-12-21T17:44:47+00:00,cbb,401906777,new,1,Florida Gators,-46.5,3.1,True
+2026-12-21T19:42:58+00:00,nba,401910166,new,1,Milwaukee Bucks,+10.5,3.3,True
