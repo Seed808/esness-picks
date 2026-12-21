@@ -655,7 +655,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401906789,cbb,"Sunday, December 20",GWEB,UGA,2026-12-20 19:00:00+00:00,-31.5,-31.5,home,-31.5,0.0,True,False,2026-12-19T23:38:04+00:00,live,50.0,71.0,LOSS
 401919766,cbb,"Sunday, December 20",FDU,NEB,2026-12-20 21:00:00+00:00,-33.5,-30.7,away,33.5,2.8,False,False,2026-12-19T23:38:04+00:00,live,57.0,99.0,LOSS
 401925884,cbb,"Sunday, December 20",UND,MTST,2026-12-20 23:00:00+00:00,-10.5,-13.1,home,-10.5,2.6,False,False,2026-12-19T23:38:04+00:00,live,55.0,82.0,WIN
-401930158,cbb,"Sunday, December 20",HOW,UTEP,2026-12-21 02:00:00+00:00,-7.5,-7.3,away,7.5,0.2,True,False,2026-12-19T23:38:04+00:00,live,,,
+401930158,cbb,"Sunday, December 20",HOW,UTEP,2026-12-21 02:00:00+00:00,-7.5,-7.3,away,7.5,0.2,True,False,2026-12-19T23:38:04+00:00,live,67.0,80.0,LOSS
 401923313,cbb,"Sunday, December 20",MAN,UNH,2026-12-20 18:00:00+00:00,-1.5,-6.5,home,-1.5,5.0,False,False,2026-12-20T00:08:18+00:00,live,64.0,55.0,LOSS
 401926760,cbb,"Sunday, December 20",LEH,FIU,2026-12-20 19:00:00+00:00,-11.5,-5.8,away,11.5,5.7,False,False,2026-12-20T00:08:18+00:00,live,71.0,93.0,LOSS
 401924848,cbb,"Sunday, December 20",NIA,DUQ,2026-12-20 19:00:00+00:00,-17.5,-15.7,away,17.5,1.8,False,False,2026-12-20T00:08:18+00:00,live,79.0,76.0,WIN
