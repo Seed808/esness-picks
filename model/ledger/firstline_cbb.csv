@@ -637,7 +637,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401920822,cbb,"Saturday, December 19",SELA,ETAM,2026-12-19 23:00:00+00:00,-1.5,-4.9,home,-1.5,3.4,False,False,2026-12-19T02:07:55+00:00,live,96.0,79.0,LOSS
 401909703,cbb,"Sunday, December 20",HOU,FSU,2026-12-20 18:00:00+00:00,11.5,15.3,away,-11.5,3.8,False,False,2026-12-19T22:08:00+00:00,live,81.0,70.0,LOSS
 401920433,cbb,"Sunday, December 20",CONN,UVA,2026-12-20 20:00:00+00:00,2.5,0.9,home,2.5,1.6,False,False,2026-12-19T22:08:00+00:00,live,59.0,70.0,WIN
-401913533,cbb,"Sunday, December 20",ILL,MIZ,2026-12-21 00:30:00+00:00,19.5,25.6,away,-19.5,6.1,False,False,2026-12-19T22:08:00+00:00,live,,,
+401913533,cbb,"Sunday, December 20",ILL,MIZ,2026-12-21 00:30:00+00:00,19.5,25.6,away,-19.5,6.1,False,False,2026-12-19T22:08:00+00:00,live,103.0,91.0,LOSS
 401919045,cbb,"Sunday, December 20",NU,OKST,2026-12-20 18:00:00+00:00,-13.5,-18.1,home,-13.5,4.6,False,False,2026-12-19T22:38:08+00:00,live,71.0,96.0,WIN
 401923266,cbb,"Sunday, December 20",CSU,FAU,2026-12-20 23:00:00+00:00,4.5,4.8,away,-4.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,74.0,96.0,LOSS
 401929397,cbb,"Sunday, December 20",OMA,KENT,2026-12-21 00:00:00+00:00,-9.5,-9.8,home,-9.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,63.0,56.0,LOSS
