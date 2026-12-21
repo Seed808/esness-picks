@@ -562,3 +562,6 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-21T03:41:47+00:00,cbb,401917583,new,1,Santa Clara Broncos,+5.5,3.1,True
 2026-12-21T04:14:12+00:00,nba,401910165,new,1,Memphis Grizzlies,-3.5,4.4,True
 2026-12-21T04:46:44+00:00,nba,401910168,new,1,LA Clippers,+8.5,4.5,True
+2026-12-21T15:13:42+00:00,nba,401910168,upgrade,2,LA Clippers,+9.5,5.2,True
+2026-12-21T15:13:44+00:00,cbb,401921726,new,1,Miami Hurricanes,-40.5,3.5,True
+2026-12-21T15:13:46+00:00,cbb,401924725,upgrade,2,Cornell Big Red,+1.5,7.1,True

@@ -1,1 +1,1 @@
-[{"at": "2026-12-21T00:08:10+00:00", "event": "locked", "pick": "STET", "pick_line": 1.5, "market_line": 1.5, "model_line": -2.3, "proj": [75.8, 78.0], "edge": 3.8, "starters": ""}]
+[{"at": "2026-12-21T00:08:10+00:00", "event": "locked", "pick": "STET", "pick_line": 1.5, "market_line": 1.5, "model_line": -2.3, "proj": [75.8, 78.0], "edge": 3.8, "starters": ""}, {"at": "2026-12-21T15:09:08+00:00", "event": "update", "pick": "STET", "pick_line": 1.5, "market_line": 1.5, "model_line": -2.4, "proj": [75.6, 78.1], "edge": 3.9, "starters": ""}]
