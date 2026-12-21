@@ -1,2 +1,3 @@
-[alerts] new nba 401910160: sent
-[alerts] 1 alert(s) recorded; 106 live cards checked
+[alerts] new nba 401910163: sent
+[alerts] new cbb 401917974: sent
+[alerts] 2 alert(s) recorded; 105 live cards checked
