@@ -100,3 +100,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401910156,nba,"Sunday, December 20",DET,BOS,2026-12-21 01:00:00+00:00,-6.5,-11.1,home,-6.5,4.6,False,False,2026-12-20T03:37:56+00:00,live,,,
 401910154,nba,"Sunday, December 20",OKC,ATL,2026-12-21 00:00:00+00:00,1.5,-3.4,home,1.5,4.9,False,False,2026-12-20T04:08:04+00:00,live,,,
 401910157,nba,"Sunday, December 20",GS,MIL,2026-12-21 01:00:00+00:00,5.5,1.4,home,5.5,4.1,False,False,2026-12-20T04:08:04+00:00,live,,,
+401910159,nba,"Monday, December 21",PHI,CHA,2026-12-22 00:00:00+00:00,1.5,2.7,away,-1.5,1.2,False,False,2026-12-21T01:07:51+00:00,live,,,

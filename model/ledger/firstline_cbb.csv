@@ -639,7 +639,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401920433,cbb,"Sunday, December 20",CONN,UVA,2026-12-20 20:00:00+00:00,2.5,0.9,home,2.5,1.6,False,False,2026-12-19T22:08:00+00:00,live,59.0,70.0,WIN
 401913533,cbb,"Sunday, December 20",ILL,MIZ,2026-12-21 00:30:00+00:00,19.5,25.6,away,-19.5,6.1,False,False,2026-12-19T22:08:00+00:00,live,,,
 401919045,cbb,"Sunday, December 20",NU,OKST,2026-12-20 18:00:00+00:00,-13.5,-18.1,home,-13.5,4.6,False,False,2026-12-19T22:38:08+00:00,live,71.0,96.0,WIN
-401923266,cbb,"Sunday, December 20",CSU,FAU,2026-12-20 23:00:00+00:00,4.5,4.8,away,-4.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,,,
+401923266,cbb,"Sunday, December 20",CSU,FAU,2026-12-20 23:00:00+00:00,4.5,4.8,away,-4.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,74.0,96.0,LOSS
 401929397,cbb,"Sunday, December 20",OMA,KENT,2026-12-21 00:00:00+00:00,-9.5,-9.8,home,-9.5,0.3,True,False,2026-12-19T22:38:08+00:00,live,,,
 401911236,cbb,"Sunday, December 20",NEV,LUC,2026-12-21 01:30:00+00:00,8.5,4.3,home,8.5,4.2,False,False,2026-12-19T22:38:08+00:00,live,,,
 401929008,cbb,"Sunday, December 20",UCI,HAW,2026-12-21 03:00:00+00:00,1.5,3.5,away,-1.5,2.0,False,False,2026-12-19T22:38:08+00:00,live,,,
@@ -654,7 +654,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401916311,cbb,"Sunday, December 20",ALCN,MINN,2026-12-20 19:00:00+00:00,-37.5,-39.4,home,-37.5,1.9,False,False,2026-12-19T23:38:04+00:00,live,59.0,113.0,WIN
 401906789,cbb,"Sunday, December 20",GWEB,UGA,2026-12-20 19:00:00+00:00,-31.5,-31.5,home,-31.5,0.0,True,False,2026-12-19T23:38:04+00:00,live,50.0,71.0,LOSS
 401919766,cbb,"Sunday, December 20",FDU,NEB,2026-12-20 21:00:00+00:00,-33.5,-30.7,away,33.5,2.8,False,False,2026-12-19T23:38:04+00:00,live,57.0,99.0,LOSS
-401925884,cbb,"Sunday, December 20",UND,MTST,2026-12-20 23:00:00+00:00,-10.5,-13.1,home,-10.5,2.6,False,False,2026-12-19T23:38:04+00:00,live,,,
+401925884,cbb,"Sunday, December 20",UND,MTST,2026-12-20 23:00:00+00:00,-10.5,-13.1,home,-10.5,2.6,False,False,2026-12-19T23:38:04+00:00,live,55.0,82.0,WIN
 401930158,cbb,"Sunday, December 20",HOW,UTEP,2026-12-21 02:00:00+00:00,-7.5,-7.3,away,7.5,0.2,True,False,2026-12-19T23:38:04+00:00,live,,,
 401923313,cbb,"Sunday, December 20",MAN,UNH,2026-12-20 18:00:00+00:00,-1.5,-6.5,home,-1.5,5.0,False,False,2026-12-20T00:08:18+00:00,live,64.0,55.0,LOSS
 401926760,cbb,"Sunday, December 20",LEH,FIU,2026-12-20 19:00:00+00:00,-11.5,-5.8,away,11.5,5.7,False,False,2026-12-20T00:08:18+00:00,live,71.0,93.0,LOSS
