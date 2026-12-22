@@ -1,3 +1,3 @@
-[alerts] new cbb 401911317: sent
-[alerts] new cbb 401925666: sent
-[alerts] 2 alert(s) recorded; 140 live cards checked
+[alerts] new nfl 2026_16_LAC_MIA: sent
+[alerts] new nfl 2026_16_JAX_DAL: sent
+[alerts] 2 alert(s) recorded; 156 live cards checked
