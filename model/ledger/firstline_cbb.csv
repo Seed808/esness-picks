@@ -671,7 +671,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401911343,cbb,"Monday, December 21",EKU,AF,2026-12-21 20:00:00+00:00,-5.5,-4.9,away,5.5,0.6,False,False,2026-12-20T20:07:53+00:00,live,95.0,111.0,LOSS
 401925735,cbb,"Monday, December 21",DETM,MICH,2026-12-21 21:00:00+00:00,-37.5,-38.3,home,-37.5,0.8,False,False,2026-12-20T20:07:53+00:00,live,74.0,106.0,LOSS
 401917677,cbb,"Monday, December 21",TLSA,SF,2026-12-21 21:00:00+00:00,3.5,6.5,away,-3.5,3.0,False,False,2026-12-20T20:07:53+00:00,live,48.0,77.0,LOSS
-401921829,cbb,"Monday, December 21",MILW,VAN,2026-12-21 22:00:00+00:00,-32.5,-35.5,home,-32.5,3.0,False,False,2026-12-20T20:07:53+00:00,live,,,
+401921829,cbb,"Monday, December 21",MILW,VAN,2026-12-21 22:00:00+00:00,-32.5,-35.5,home,-32.5,3.0,False,False,2026-12-20T20:07:53+00:00,live,62.0,93.0,LOSS
 401917583,cbb,"Monday, December 21",SCU,BOIS,2026-12-21 22:30:00+00:00,-4.5,-2.4,away,4.5,2.1,False,False,2026-12-20T20:07:53+00:00,live,,,
 401920347,cbb,"Monday, December 21",CBU,PUR,2026-12-21 23:00:00+00:00,-23.5,-24.2,home,-23.5,0.7,False,False,2026-12-20T20:07:53+00:00,live,,,
 401909781,cbb,"Monday, December 21",NAU,ISU,2026-12-21 23:00:00+00:00,-28.5,-22.7,away,28.5,5.8,False,False,2026-12-20T20:07:53+00:00,live,,,
@@ -763,3 +763,5 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401917586,cbb,"Tuesday, December 22",PAC,SAC,2026-12-23 03:00:00+00:00,1.5,5.1,away,-1.5,3.6,False,False,2026-12-21T23:08:28+00:00,live,,,
 401911529,cbb,"Tuesday, December 22",UCD,SEA,2026-12-23 03:00:00+00:00,-15.5,-16.0,home,-15.5,0.5,False,False,2026-12-21T23:08:28+00:00,live,,,
 401926775,cbb,"Tuesday, December 22",WMU,USC,2026-12-23 03:00:00+00:00,-22.5,-22.1,away,22.5,0.4,True,False,2026-12-21T23:37:58+00:00,live,,,
+401918082,cbb,"Tuesday, December 22",COLG,CLEM,2026-12-22 19:00:00+00:00,-13.5,-7.6,away,13.5,5.9,False,False,2026-12-22T00:08:29+00:00,live,,,
+401921745,cbb,"Tuesday, December 22",LAS,BYU,2026-12-23 02:00:00+00:00,-27.5,-28.9,home,-27.5,1.4,False,False,2026-12-22T00:08:29+00:00,live,,,
