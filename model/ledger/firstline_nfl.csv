@@ -43,4 +43,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 2026_15_DAL_LA,nfl,"Sunday, December 20",DAL,LA,2026-12-20 21:25:00+00:00,-3.5,-6.1,home,-3.5,2.6,False,False,2026-12-15T06:08:03+00:00,live,23.0,30.0,WIN
 2026_15_DEN_LV,nfl,"Sunday, December 20",DEN,LV,2026-12-20 21:25:00+00:00,6.5,6.0,home,6.5,0.5,False,False,2026-12-15T06:08:03+00:00,live,31.0,30.0,WIN
 2026_15_DET_MIN,nfl,"Sunday, December 20",DET,MIN,2026-12-21 01:20:00+00:00,-3.5,-1.7,away,3.5,1.8,False,False,2026-12-15T06:08:03+00:00,live,27.0,24.0,WIN
-2026_15_NE_KC,nfl,"Monday, December 21",NE,KC,2026-12-22 01:15:00+00:00,-10.5,-9.8,away,10.5,0.7,False,False,2026-12-15T06:08:03+00:00,live,,,
+2026_15_NE_KC,nfl,"Monday, December 21",NE,KC,2026-12-22 01:15:00+00:00,-10.5,-9.8,away,10.5,0.7,False,False,2026-12-15T06:08:03+00:00,live,23.0,20.0,WIN
