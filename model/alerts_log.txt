@@ -1,8 +1,1 @@
-[alerts] withdrawn nfl 2026_16_JAX_DAL: sent
-[alerts] upgrade cbb 401918082: sent
-[alerts] upgrade cbb 401925903: sent
-[alerts] new cbb 401921164: sent
-[alerts] new cbb 401911478: sent
-[alerts] upgrade cbb 401920804: sent
-[alerts] new cbb 401920574: sent
-[alerts] 7 alert(s) recorded; 156 live cards checked
+[alerts] 0 alert(s) recorded; 156 live cards checked
