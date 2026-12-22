@@ -721,7 +721,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921807,cbb,"Tuesday, December 22",SHU,UK,2026-12-22 18:00:00+00:00,-29.5,-30.3,home,-29.5,0.8,False,False,2026-12-21T23:08:28+00:00,live,66.0,91.0,LOSS
 401921759,cbb,"Tuesday, December 22",TOW,UCF,2026-12-22 18:00:00+00:00,-9.5,-10.3,home,-9.5,0.8,False,False,2026-12-21T23:08:28+00:00,live,48.0,83.0,WIN
 401925778,cbb,"Tuesday, December 22",UTM,DAV,2026-12-22 19:00:00+00:00,-8.5,-9.5,home,-8.5,1.0,False,False,2026-12-21T23:08:28+00:00,live,79.0,98.0,WIN
-401909769,cbb,"Tuesday, December 22",UND,COLO,2026-12-22 20:00:00+00:00,-19.5,-19.3,away,19.5,0.2,True,False,2026-12-21T23:08:28+00:00,live,,,
+401909769,cbb,"Tuesday, December 22",UND,COLO,2026-12-22 20:00:00+00:00,-19.5,-19.3,away,19.5,0.2,True,False,2026-12-21T23:08:28+00:00,live,58.0,106.0,LOSS
 401926139,cbb,"Tuesday, December 22",UCR,UCLA,2026-12-22 21:00:00+00:00,-29.5,-33.9,home,-29.5,4.4,False,False,2026-12-21T23:08:28+00:00,live,,,
 401929376,cbb,"Tuesday, December 22",USM,MISS,2026-12-22 21:00:00+00:00,-28.5,-29.5,home,-28.5,1.0,False,False,2026-12-21T23:08:28+00:00,live,,,
 401917584,cbb,"Tuesday, December 22",CSUB,USD,2026-12-22 21:00:00+00:00,-9.5,-9.9,home,-9.5,0.4,True,False,2026-12-21T23:08:28+00:00,live,,,
@@ -768,9 +768,9 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401911387,cbb,"Tuesday, December 22",CHSO,IUIN,2026-12-22 17:00:00+00:00,-3.5,-4.5,home,-3.5,1.0,False,False,2026-12-22T03:38:17+00:00,live,78.0,98.0,WIN
 401923314,cbb,"Tuesday, December 22",FAIR,UNH,2026-12-22 18:00:00+00:00,3.5,-3.1,home,3.5,6.6,False,False,2026-12-22T03:38:17+00:00,live,70.0,66.0,LOSS
 401918965,cbb,"Tuesday, December 22",AAMU,NCSU,2026-12-22 18:00:00+00:00,-28.5,-23.1,away,28.5,5.4,False,False,2026-12-22T03:38:17+00:00,live,42.0,88.0,LOSS
-401921103,cbb,"Tuesday, December 22",TXSO,RICE,2026-12-22 19:00:00+00:00,-14.5,-18.1,home,-14.5,3.6,False,False,2026-12-22T03:38:17+00:00,live,,,
-401925635,cbb,"Tuesday, December 22",COPP,JMU,2026-12-22 20:00:00+00:00,-18.5,-22.4,home,-18.5,3.9,False,False,2026-12-22T03:38:17+00:00,live,,,
-401921040,cbb,"Tuesday, December 22",JKST,LT,2026-12-22 20:00:00+00:00,-13.5,-14.6,home,-13.5,1.1,False,False,2026-12-22T03:38:17+00:00,live,,,
+401921103,cbb,"Tuesday, December 22",TXSO,RICE,2026-12-22 19:00:00+00:00,-14.5,-18.1,home,-14.5,3.6,False,False,2026-12-22T03:38:17+00:00,live,83.0,79.0,LOSS
+401925635,cbb,"Tuesday, December 22",COPP,JMU,2026-12-22 20:00:00+00:00,-18.5,-22.4,home,-18.5,3.9,False,False,2026-12-22T03:38:17+00:00,live,57.0,70.0,LOSS
+401921040,cbb,"Tuesday, December 22",JKST,LT,2026-12-22 20:00:00+00:00,-13.5,-14.6,home,-13.5,1.1,False,False,2026-12-22T03:38:17+00:00,live,52.0,65.0,LOSS
 401925844,cbb,"Tuesday, December 22",UMES,LIB,2026-12-22 21:00:00+00:00,-25.5,-23.5,away,25.5,2.0,False,False,2026-12-22T03:38:17+00:00,live,,,
 401921823,cbb,"Tuesday, December 22",NCCU,SC,2026-12-22 21:00:00+00:00,-26.5,-25.7,away,26.5,0.8,False,False,2026-12-22T03:38:17+00:00,live,,,
 401916323,cbb,"Tuesday, December 22",MVSU,OSU,2026-12-22 21:00:00+00:00,-35.5,-30.2,away,35.5,5.3,False,False,2026-12-22T03:38:17+00:00,live,,,
