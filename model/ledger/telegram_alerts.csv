@@ -615,3 +615,10 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-22T06:13:54+00:00,nfl,2026_16_JAX_DAL,new,2,Dallas Cowboys,+3.5,7.1,True
 2026-12-22T06:45:09+00:00,nba,401910169,new,1,Toronto Raptors,+1.5,2.6,True
 2026-12-22T06:45:11+00:00,cbb,401925759,new,1,Michigan State Spartans,-26.5,3.3,True
+2026-12-22T15:15:52+00:00,nfl,2026_16_JAX_DAL,withdrawn,0,Dallas Cowboys,+3.5,0.8,True
+2026-12-22T15:15:54+00:00,cbb,401918082,upgrade,2,Colgate Raiders,+14.5,6.9,True
+2026-12-22T15:15:55+00:00,cbb,401925903,upgrade,2,Drexel Dragons,-6.5,7.0,True
+2026-12-22T15:15:57+00:00,cbb,401921164,new,1,Charlotte 49ers,-14.5,3.6,True
+2026-12-22T15:15:59+00:00,cbb,401911478,new,1,San José State Spartans,-7.5,3.1,True
+2026-12-22T15:16:01+00:00,cbb,401920804,upgrade,2,Lehigh Mountain Hawks,+31.5,6.1,True
+2026-12-22T15:16:02+00:00,cbb,401920574,new,1,Creighton Bluejays,+4.5,3.9,True
