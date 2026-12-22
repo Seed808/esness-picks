@@ -591,3 +591,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-22T00:13:01+00:00,cbb,401929194,new,1,Oregon State Beavers,+2.5,3.1,True
 2026-12-22T00:13:03+00:00,cbb,401918082,new,1,Colgate Raiders,+13.5,5.9,True
 2026-12-22T02:13:00+00:00,cbb,401911832,new,1,Chattanooga Mocs,-3.5,3.7,True
+2026-12-22T02:45:12+00:00,cbb,401917585,new,1,Saint Mary's Gaels,-18.5,3.4,True
