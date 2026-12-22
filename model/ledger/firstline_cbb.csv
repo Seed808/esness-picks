@@ -716,8 +716,8 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401917958,cbb,"Monday, December 21",LIP,APSU,2026-12-22 01:00:00+00:00,-5.5,-5.6,home,-5.5,0.1,True,False,2026-12-21T02:08:07+00:00,live,78.0,86.0,WIN
 401932058,cbb,"Monday, December 21",OMA,HOW,2026-12-22 00:00:00+00:00,-3.5,-1.2,away,3.5,2.3,False,False,2026-12-21T22:08:09+00:00,live,63.0,68.0,LOSS
 401932059,cbb,"Monday, December 21",KENT,UTEP,2026-12-22 02:00:00+00:00,-3.5,-0.0,away,3.5,3.5,False,False,2026-12-21T22:37:59+00:00,live,65.0,61.0,WIN
-401919013,cbb,"Tuesday, December 22",WKU,TULN,2026-12-22 17:00:00+00:00,9.5,10.4,away,-9.5,0.9,False,False,2026-12-21T23:08:28+00:00,live,,,
-401918460,cbb,"Tuesday, December 22",CCU,W&M,2026-12-22 17:00:00+00:00,-7.5,-13.3,home,-7.5,5.8,False,False,2026-12-21T23:08:28+00:00,live,,,
+401919013,cbb,"Tuesday, December 22",WKU,TULN,2026-12-22 17:00:00+00:00,9.5,10.4,away,-9.5,0.9,False,False,2026-12-21T23:08:28+00:00,live,93.0,88.0,LOSS
+401918460,cbb,"Tuesday, December 22",CCU,W&M,2026-12-22 17:00:00+00:00,-7.5,-13.3,home,-7.5,5.8,False,False,2026-12-21T23:08:28+00:00,live,80.0,88.0,WIN
 401921807,cbb,"Tuesday, December 22",SHU,UK,2026-12-22 18:00:00+00:00,-29.5,-30.3,home,-29.5,0.8,False,False,2026-12-21T23:08:28+00:00,live,,,
 401921759,cbb,"Tuesday, December 22",TOW,UCF,2026-12-22 18:00:00+00:00,-9.5,-10.3,home,-9.5,0.8,False,False,2026-12-21T23:08:28+00:00,live,,,
 401925778,cbb,"Tuesday, December 22",UTM,DAV,2026-12-22 19:00:00+00:00,-8.5,-9.5,home,-8.5,1.0,False,False,2026-12-21T23:08:28+00:00,live,,,
