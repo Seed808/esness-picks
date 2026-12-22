@@ -1,3 +1,1 @@
-[alerts] new cbb 401920576: sent
-[alerts] new cbb 401920577: sent
-[alerts] 2 alert(s) recorded; 147 live cards checked
+[alerts] 0 alert(s) recorded; 138 live cards checked
