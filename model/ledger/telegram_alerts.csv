@@ -609,3 +609,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-22T04:41:43+00:00,cbb,401916295,new,1,Fairleigh Dickinson Knights,+35.5,3.5,True
 2026-12-22T05:15:11+00:00,nba,401910171,new,2,Dallas Mavericks,+3.5,6.7,True
 2026-12-22T05:15:13+00:00,cbb,401921147,new,1,Radford Highlanders,+1.5,4.8,True
+2026-12-22T05:42:40+00:00,cbb,401911317,new,1,Stony Brook Seawolves,-4.5,3.4,True
+2026-12-22T05:42:41+00:00,cbb,401925666,new,1,Alabama State Hornets,+22.5,4.6,True
