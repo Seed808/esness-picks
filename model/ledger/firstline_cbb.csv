@@ -726,7 +726,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401929376,cbb,"Tuesday, December 22",USM,MISS,2026-12-22 21:00:00+00:00,-28.5,-29.5,home,-28.5,1.0,False,False,2026-12-21T23:08:28+00:00,live,56.0,85.0,WIN
 401917584,cbb,"Tuesday, December 22",CSUB,USD,2026-12-22 21:00:00+00:00,-9.5,-9.9,home,-9.5,0.4,True,False,2026-12-21T23:08:28+00:00,live,72.0,76.0,LOSS
 401911317,cbb,"Tuesday, December 22",STBK,BRWN,2026-12-22 21:00:00+00:00,5.5,7.9,away,-5.5,2.4,False,False,2026-12-21T23:08:28+00:00,live,71.0,78.0,LOSS
-401917587,cbb,"Tuesday, December 22",PORT,LBSU,2026-12-22 22:00:00+00:00,-1.5,-3.5,home,-1.5,2.0,False,False,2026-12-21T23:08:28+00:00,live,,,
+401917587,cbb,"Tuesday, December 22",PORT,LBSU,2026-12-22 22:00:00+00:00,-1.5,-3.5,home,-1.5,2.0,False,False,2026-12-21T23:08:28+00:00,live,83.0,75.0,LOSS
 401921813,cbb,"Tuesday, December 22",UL,LSU,2026-12-22 23:00:00+00:00,-28.5,-30.4,home,-28.5,1.9,False,False,2026-12-21T23:08:28+00:00,live,,,
 401925759,cbb,"Tuesday, December 22",OAK,MSU,2026-12-22 23:00:00+00:00,-27.5,-29.8,home,-27.5,2.3,False,False,2026-12-21T23:08:28+00:00,live,,,
 401909794,cbb,"Tuesday, December 22",INST,KU,2026-12-22 23:00:00+00:00,-30.5,-37.4,home,-30.5,6.9,False,False,2026-12-21T23:08:28+00:00,live,,,
