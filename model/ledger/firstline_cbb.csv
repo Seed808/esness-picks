@@ -791,7 +791,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401916295,cbb,"Tuesday, December 22",FDU,IU,2026-12-23 00:00:00+00:00,-35.5,-32.0,away,35.5,3.5,False,False,2026-12-22T04:38:04+00:00,live,61.0,92.0,WIN
 401925666,cbb,"Tuesday, December 22",ALST,HAW,2026-12-23 04:59:00+00:00,-20.5,-17.9,away,20.5,2.6,False,False,2026-12-22T04:38:04+00:00,live,67.0,79.0,WIN
 401921147,cbb,"Tuesday, December 22",ELON,RAD,2026-12-23 00:00:00+00:00,1.5,-3.3,home,1.5,4.8,False,False,2026-12-22T05:08:06+00:00,live,73.0,77.0,WIN
-401920578,cbb,"Wednesday, December 23",GTWN,CONN,2026-12-23 20:00:00+00:00,-14.5,-18.1,home,-14.5,3.6,False,False,2026-12-22T20:08:08+00:00,live,,,
+401920578,cbb,"Wednesday, December 23",GTWN,CONN,2026-12-23 20:00:00+00:00,-14.5,-18.1,home,-14.5,3.6,False,False,2026-12-22T20:08:08+00:00,live,63.0,87.0,WIN
 401929173,cbb,"Wednesday, December 23",UNM,BOIS,2026-12-23 20:30:00+00:00,2.5,2.3,home,2.5,0.2,True,False,2026-12-22T20:38:06+00:00,live,,,
 401920576,cbb,"Wednesday, December 23",MARQ,BTLR,2026-12-23 23:00:00+00:00,7.5,10.6,away,-7.5,3.1,False,False,2026-12-22T20:38:06+00:00,live,,,
 401917589,cbb,"Wednesday, December 23",SCU,ORST,2026-12-23 23:00:00+00:00,-2.5,-3.1,home,-2.5,0.6,False,False,2026-12-22T20:38:06+00:00,live,,,
