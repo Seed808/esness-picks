@@ -1,4 +1,1 @@
-[alerts] withdrawn cbb 401920576: sent
-[alerts] withdrawn cbb 401920577: sent
-[alerts] withdrawn cbb 401921738: sent
-[alerts] 3 alert(s) recorded; 73 live cards checked
+[alerts] 0 alert(s) recorded; 73 live cards checked
