@@ -7,6 +7,11 @@ import pandas as pd
 from . import basketball as bb
 
 
+# Dec 23, 2026: our projected totals vs final scores, Nov 25 - Dec 22: NBA +1.7 points high (112 games), college
+# basketball +1.1 high (785 games). Subtracted from every projected total.
+TOTAL_CALIBRATION = {"nba": -1.7, "cbb": -1.1}
+
+
 class BasketballModel:
     def __init__(self, league: str, tg_by_season: dict[int, pd.DataFrame], cfg: bb.BasketballConfig | None = None):
         self.league = league
@@ -41,6 +46,10 @@ class BasketballModel:
             ml = None if ml is None or pd.isna(ml) else float(ml)
             tot = g.get("total")
             tot = None if tot is None or pd.isna(tot) else float(tot)
+            cal = TOTAL_CALIBRATION.get(gp.sport)
+            if cal:                                  # our totals ran high; split evenly so the margin is unchanged
+                gp.away_parts["Scoring calibration"] = cal / 2
+                gp.home_parts["Scoring calibration"] = cal / 2
             c = gp.card(ml, tot, margin_sd or self.cfg.margin_sd, total_sd or self.cfg.total_sd)
             c["ratings"] = rating_rows(br, g["away"], g["home"])
             cards.append(c)

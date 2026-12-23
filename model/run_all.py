@@ -195,6 +195,7 @@ NBA_PICKS_PAUSED = False
 # and bowl opt-outs are invisible to it.
 NCAAF_PICKS_PAUSED = False
 CBB_RECORD_FROM = pd.Timestamp("2026-11-16").date()   # college basketball: preview tracker until this Hawaii date
+CBB_MAX_EDGE = 2.0   # college basketball: no official pick when our line is more than this far from the book
 NO_EDGE = 0.5   # points: a model within half a point of the line takes no side (shown as NO EDGE, not graded)
 
 
@@ -1396,6 +1397,12 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         kled_name = "cbb_locks.csv" if k_live else "cbb_preview_locks.csv"
         kled = Ledger(ledger_dir / kled_name)
         k_ne = no_edge_map(kcards)
+        # Dec 23, 2026: college basketball picks only on gaps of 0.5-2 points. Since Nov 25 gaps of 0.5-2 went 105-89 and
+        # gaps over 2 went 189-226: when our line is far from the book, the book has been right more often.
+        for c in kcards:
+            if c.get("market_line") is not None and c.get("edge") is not None and c["edge"] > CBB_MAX_EDGE:
+                k_ne.setdefault(c["game_id"], f'our line is {c["edge"]:.1f} points from the book; picks only on gaps of '
+                                              f'{NO_EDGE}-{CBB_MAX_EDGE:g} (bigger gaps went 189-226)')
         if CBB_PICKS_PAUSED:            # nothing new is locked; picks already locked stay and are graded
             k_ne = {str(c["game_id"]): "College basketball picks paused while the ratings are rebuilt"
                     for c in kcards if c.get("edge") is not None}
@@ -1432,8 +1439,8 @@ def run(data: Path, nfldata: Path, out: Path, ledger_dir: Path):
         klede = ("Each team scores its points per 100 possessions against the opponent's defence at the matchup's pace, plus "
                  "home court. Ratings start from last season, regressed halfway to average, and update as this season's games come in. "
                  "Only games with a DraftKings line between two rated teams are shown. Picks update with the newest line until "
-                 "tip-off; the last version before tip is graded. NO EDGE under 0.5 points. Highlighted cards have a gap of 3+ "
-                 "points, darker 6+. ")
+                 "tip-off; the last version before tip is graded. Official picks only when our line is 0.5 to 2 points from "
+                 "the book (from Dec 23, 2026); outside that the card says NO EDGE and shows a lean that is not recorded. ")
         klede += ("" if k_live else f"PREVIEW: until {CBB_RECORD_FROM:%B %-d} picks are graded on a separate preview tracker, not "
                   "the record, and send no alerts, because early-season ratings lean heavily on last season.")
         from edgemodels.core.espn_feed import espn_records
