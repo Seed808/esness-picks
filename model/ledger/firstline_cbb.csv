@@ -796,7 +796,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401920576,cbb,"Wednesday, December 23",MARQ,BTLR,2026-12-23 23:00:00+00:00,7.5,10.6,away,-7.5,3.1,False,False,2026-12-22T20:38:06+00:00,live,,,
 401917589,cbb,"Wednesday, December 23",SCU,ORST,2026-12-23 23:00:00+00:00,-2.5,-3.1,home,-2.5,0.6,False,False,2026-12-22T20:38:06+00:00,live,,,
 401920577,cbb,"Wednesday, December 23",SJU,HALL,2026-12-24 01:00:00+00:00,7.5,4.2,home,7.5,3.3,False,False,2026-12-22T20:38:06+00:00,live,,,
-401920874,cbb,"Wednesday, December 23",NJIT,WAG,2026-12-23 18:00:00+00:00,-1.5,-10.8,home,-1.5,9.3,False,False,2026-12-22T21:38:06+00:00,live,,,
+401920874,cbb,"Wednesday, December 23",NJIT,WAG,2026-12-23 18:00:00+00:00,-1.5,-10.8,home,-1.5,9.3,False,False,2026-12-22T21:38:06+00:00,live,69.0,71.0,WIN
 401928827,cbb,"Wednesday, December 23",OHIO,RMU,2026-12-23 19:00:00+00:00,6.5,8.3,away,-6.5,1.8,False,False,2026-12-22T21:38:06+00:00,live,,,
 401911194,cbb,"Wednesday, December 23",SELA,DAY,2026-12-24 00:00:00+00:00,-17.5,-14.7,away,17.5,2.8,False,False,2026-12-22T21:38:06+00:00,live,,,
 401921738,cbb,"Wednesday, December 23",IDHO,ASU,2026-12-24 01:00:00+00:00,-22.5,-17.6,away,22.5,4.9,False,False,2026-12-22T21:38:06+00:00,live,,,
