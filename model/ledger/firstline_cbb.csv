@@ -753,7 +753,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401918990,cbb,"Tuesday, December 22",LR,MEM,2026-12-23 01:00:00+00:00,-16.5,-24.6,home,-16.5,8.1,False,False,2026-12-21T23:08:28+00:00,live,67.0,102.0,WIN
 401909511,cbb,"Tuesday, December 22",CAN,DEP,2026-12-23 01:00:00+00:00,-34.5,-35.9,home,-34.5,1.4,False,False,2026-12-21T23:08:28+00:00,live,44.0,81.0,WIN
 401920574,cbb,"Tuesday, December 22",CREI,XAV,2026-12-23 01:30:00+00:00,-3.5,-0.6,away,3.5,2.9,False,False,2026-12-21T23:08:28+00:00,live,,,
-401906813,cbb,"Tuesday, December 22",OU,SMU,2026-12-23 01:30:00+00:00,-2.5,-6.2,home,-2.5,3.7,False,False,2026-12-21T23:08:28+00:00,live,,,
+401906813,cbb,"Tuesday, December 22",OU,SMU,2026-12-23 01:30:00+00:00,-2.5,-6.2,home,-2.5,3.7,False,False,2026-12-21T23:08:28+00:00,live,51.0,73.0,WIN
 401922520,cbb,"Tuesday, December 22",EVAN,VAL,2026-12-23 02:00:00+00:00,-10.5,-7.2,away,10.5,3.3,False,False,2026-12-21T23:08:28+00:00,live,,,
 401921762,cbb,"Tuesday, December 22",SUU,UTAH,2026-12-23 02:00:00+00:00,-16.5,-8.4,away,16.5,8.1,False,False,2026-12-21T23:08:28+00:00,live,,,
 401917585,cbb,"Tuesday, December 22",HARV,SMC,2026-12-23 02:00:00+00:00,-19.5,-21.9,home,-19.5,2.4,False,False,2026-12-21T23:08:28+00:00,live,,,
@@ -787,7 +787,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401919742,cbb,"Tuesday, December 22",CHST,MIZ,2026-12-23 01:00:00+00:00,-28.5,-27.7,away,28.5,0.8,False,False,2026-12-22T03:38:17+00:00,live,48.0,71.0,WIN
 401919054,cbb,"Tuesday, December 22",HCU,TCU,2026-12-23 01:00:00+00:00,-24.5,-20.8,away,24.5,3.7,False,False,2026-12-22T03:38:17+00:00,live,79.0,99.0,WIN
 401911354,cbb,"Tuesday, December 22",UMBC,GCU,2026-12-23 01:00:00+00:00,-27.5,-29.6,home,-27.5,2.1,False,False,2026-12-22T03:38:17+00:00,live,54.0,94.0,WIN
-401920804,cbb,"Tuesday, December 22",LEH,AUB,2026-12-23 01:30:00+00:00,-31.5,-25.9,away,31.5,5.6,False,False,2026-12-22T03:38:17+00:00,live,,,
+401920804,cbb,"Tuesday, December 22",LEH,AUB,2026-12-23 01:30:00+00:00,-31.5,-25.9,away,31.5,5.6,False,False,2026-12-22T03:38:17+00:00,live,59.0,90.0,WIN
 401916295,cbb,"Tuesday, December 22",FDU,IU,2026-12-23 00:00:00+00:00,-35.5,-32.0,away,35.5,3.5,False,False,2026-12-22T04:38:04+00:00,live,61.0,92.0,WIN
 401925666,cbb,"Tuesday, December 22",ALST,HAW,2026-12-23 04:59:00+00:00,-20.5,-17.9,away,20.5,2.6,False,False,2026-12-22T04:38:04+00:00,live,,,
 401921147,cbb,"Tuesday, December 22",ELON,RAD,2026-12-23 00:00:00+00:00,1.5,-3.3,home,1.5,4.8,False,False,2026-12-22T05:08:06+00:00,live,73.0,77.0,WIN
