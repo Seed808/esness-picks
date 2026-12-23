@@ -638,3 +638,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-23T04:15:04+00:00,nba,401910174,new,1,Washington Wizards,+7.5,3.3,True
 2026-12-23T04:15:06+00:00,nba,401910180,new,1,Memphis Grizzlies,-6.5,3.4,True
 2026-12-23T04:15:07+00:00,nba,401910186,new,2,LA Clippers,+4.5,8.4,True
+2026-12-23T15:15:12+00:00,nba,401909100,new,2,Minnesota Timberwolves,-3.5,5.2,True
+2026-12-23T15:15:13+00:00,nba,401909101,new,1,Denver Nuggets,-1.5,2.6,True
