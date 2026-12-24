@@ -28,7 +28,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401874413,ncaaf,"Wednesday, December 23",UTSA,Air Force,2026-12-23 22:30:00+00:00,-8.5,1.4,away,8.5,9.9,True,False,2026-12-13T15:08:15+00:00,live,7.0,31.0,LOSS
 401915245,ncaaf,"Wednesday, December 23",Stanford,Oregon State,2026-12-24 00:30:00+00:00,-2.5,-14.6,home,-2.5,12.1,True,False,2026-12-13T15:08:15+00:00,live,50.0,35.0,LOSS
 401874414,ncaaf,"Wednesday, December 23",Liberty,New Mexico,2026-12-24 02:00:00+00:00,3.0,2.6,home,3.0,0.4,True,False,2026-12-13T15:08:15+00:00,live,20.0,34.0,WIN
-401874415,ncaaf,"Thursday, December 24",Wyoming,Tulane,2026-12-24 19:30:00+00:00,2.5,1.8,home,2.5,0.7,True,False,2026-12-13T15:08:15+00:00,live,,,
+401874415,ncaaf,"Thursday, December 24",Wyoming,Tulane,2026-12-24 19:30:00+00:00,2.5,1.8,home,2.5,0.7,True,False,2026-12-13T15:08:15+00:00,live,34.0,26.0,LOSS
 401874416,ncaaf,"Thursday, December 24",San Diego State,UNLV,2026-12-25 00:00:00+00:00,-2.5,-5.8,home,-2.5,3.3,True,False,2026-12-13T15:08:15+00:00,live,,,
 401874417,ncaaf,"Saturday, December 26",Virginia,Northwestern,2026-12-26 17:00:00+00:00,-1.5,-5.5,home,-1.5,4.0,True,False,2026-12-13T15:08:15+00:00,live,,,
 401874418,ncaaf,"Saturday, December 26",James Madison,Pittsburgh,2026-12-26 19:00:00+00:00,3.5,12.6,away,-3.5,9.1,True,False,2026-12-13T15:08:15+00:00,live,,,
