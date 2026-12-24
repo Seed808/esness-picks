@@ -116,12 +116,12 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401910173,nba,"Wednesday, December 23",CHA,ORL,2026-12-24 00:00:00+00:00,-2.5,-6.7,home,-2.5,4.2,False,False,2026-12-22T22:08:03+00:00,live,129.0,114.0,LOSS
 401910179,nba,"Wednesday, December 23",HOU,PHI,2026-12-24 00:30:00+00:00,4.5,4.9,away,-4.5,0.4,True,False,2026-12-22T22:08:03+00:00,live,,,
 401910175,nba,"Wednesday, December 23",POR,BOS,2026-12-24 00:30:00+00:00,-9.5,-7.9,away,9.5,1.6,False,False,2026-12-22T22:38:00+00:00,live,,,
-401910176,nba,"Wednesday, December 23",SA,BKN,2026-12-24 00:30:00+00:00,11.5,7.6,home,11.5,3.9,False,False,2026-12-22T22:38:00+00:00,live,,,
+401910176,nba,"Wednesday, December 23",SA,BKN,2026-12-24 00:30:00+00:00,11.5,7.6,home,11.5,3.9,False,False,2026-12-22T22:38:00+00:00,live,94.0,90.0,WIN
 401910183,nba,"Wednesday, December 23",IND,PHX,2026-12-24 02:00:00+00:00,-2.5,-0.5,away,2.5,2.0,False,False,2026-12-22T23:38:03+00:00,live,,,
 401910184,nba,"Wednesday, December 23",DEN,LAL,2026-12-24 03:00:00+00:00,-4.5,-5.4,home,-4.5,0.9,False,False,2026-12-22T23:38:03+00:00,live,,,
 401910181,nba,"Wednesday, December 23",MIN,MIL,2026-12-24 01:00:00+00:00,10.5,7.2,home,10.5,3.3,False,False,2026-12-23T01:08:05+00:00,live,,,
-401910177,nba,"Wednesday, December 23",CHI,MIA,2026-12-24 00:30:00+00:00,-8.5,-8.7,home,-8.5,0.2,True,False,2026-12-23T01:38:14+00:00,live,,,
-401910178,nba,"Wednesday, December 23",UTAH,NY,2026-12-24 00:30:00+00:00,-8.5,-6.1,away,8.5,2.4,False,False,2026-12-23T01:38:14+00:00,live,,,
+401910177,nba,"Wednesday, December 23",CHI,MIA,2026-12-24 00:30:00+00:00,-8.5,-8.7,home,-8.5,0.2,True,False,2026-12-23T01:38:14+00:00,live,143.0,110.0,LOSS
+401910178,nba,"Wednesday, December 23",UTAH,NY,2026-12-24 00:30:00+00:00,-8.5,-6.1,away,8.5,2.4,False,False,2026-12-23T01:38:14+00:00,live,127.0,114.0,WIN
 401910174,nba,"Wednesday, December 23",CLE,WSH,2026-12-24 00:00:00+00:00,7.5,4.2,home,7.5,3.3,False,False,2026-12-23T04:08:07+00:00,live,125.0,112.0,LOSS
 401910180,nba,"Wednesday, December 23",TOR,MEM,2026-12-24 01:00:00+00:00,-6.5,-9.9,home,-6.5,3.4,False,False,2026-12-23T04:08:07+00:00,live,,,
 401910182,nba,"Wednesday, December 23",OKC,NO,2026-12-24 01:00:00+00:00,-1.5,-3.4,home,-1.5,1.9,False,False,2026-12-23T04:08:07+00:00,live,,,
