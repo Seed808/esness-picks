@@ -645,3 +645,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-23T22:11:27+00:00,cbb,401920576,withdrawn,0,Marquette Golden Eagles,-7.5,3.0,True
 2026-12-23T22:11:28+00:00,cbb,401920577,withdrawn,0,Seton Hall Pirates,+7.5,3.5,True
 2026-12-23T22:11:30+00:00,cbb,401921738,withdrawn,0,Idaho Vandals,+21.5,4.0,True
+2026-12-24T05:41:34+00:00,nba,401909099,new,1,Los Angeles Lakers,-3.5,4.1,True
