@@ -125,8 +125,8 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401910174,nba,"Wednesday, December 23",CLE,WSH,2026-12-24 00:00:00+00:00,7.5,4.2,home,7.5,3.3,False,False,2026-12-23T04:08:07+00:00,live,125.0,112.0,LOSS
 401910180,nba,"Wednesday, December 23",TOR,MEM,2026-12-24 01:00:00+00:00,-6.5,-9.9,home,-6.5,3.4,False,False,2026-12-23T04:08:07+00:00,live,104.0,141.0,WIN
 401910182,nba,"Wednesday, December 23",OKC,NO,2026-12-24 01:00:00+00:00,-1.5,-3.4,home,-1.5,1.9,False,False,2026-12-23T04:08:07+00:00,live,108.0,98.0,LOSS
-401910185,nba,"Wednesday, December 23",DAL,SAC,2026-12-24 03:00:00+00:00,5.5,7.1,away,-5.5,1.6,False,False,2026-12-23T04:08:07+00:00,live,,,
-401910186,nba,"Wednesday, December 23",GS,LAC,2026-12-24 03:30:00+00:00,4.5,-3.9,home,4.5,8.4,False,False,2026-12-23T04:08:07+00:00,live,,,
+401910185,nba,"Wednesday, December 23",DAL,SAC,2026-12-24 03:00:00+00:00,5.5,7.1,away,-5.5,1.6,False,False,2026-12-23T04:08:07+00:00,live,117.0,111.0,WIN
+401910186,nba,"Wednesday, December 23",GS,LAC,2026-12-24 03:30:00+00:00,4.5,-3.9,home,4.5,8.4,False,False,2026-12-23T04:08:07+00:00,live,109.0,114.0,WIN
 401910172,nba,"Wednesday, December 23",DET,ATL,2026-12-24 00:00:00+00:00,-1.5,-3.7,home,-1.5,2.2,False,False,2026-12-23T04:38:06+00:00,live,102.0,129.0,WIN
 401909097,nba,"Friday, December 25",SA,NY,2026-12-25 17:00:00+00:00,3.5,3.1,home,3.5,0.4,True,False,2026-12-23T15:08:21+00:00,live,,,
 401909098,nba,"Friday, December 25",MIA,BOS,2026-12-25 19:30:00+00:00,-6.5,-8.2,home,-6.5,1.7,False,False,2026-12-23T15:08:21+00:00,live,,,

@@ -1,2 +1,2 @@
-[alerts] new nba 401909099: sent
+[alerts] withdrawn nba 401909101: sent
 [alerts] 1 alert(s) recorded; 50 live cards checked
