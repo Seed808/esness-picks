@@ -648,3 +648,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-24T05:41:34+00:00,nba,401909099,new,1,Los Angeles Lakers,-3.5,4.1,True
 2026-12-24T06:15:03+00:00,nba,401909101,withdrawn,0,Golden State Warriors,+2.5,,True
 2026-12-24T15:14:39+00:00,nba,401909098,new,1,Boston Celtics,-6.5,2.6,True
+2026-12-25T01:42:24+00:00,nba,401909099,upgrade,2,Los Angeles Lakers,+1.5,5.1,True
