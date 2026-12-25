@@ -10,6 +10,8 @@ opponent-adjusted, projected into scores with a four-factors margin breakdown.
 """
 from __future__ import annotations
 
+INJ_OFF_SHARE = 0.7   # share of an injured player's value taken from his own team's scoring (set by us, not fitted)
+
 from dataclasses import dataclass, field
 
 import numpy as np
@@ -233,9 +235,13 @@ def project_game_sam(br: BasketballRatings, cfg: BasketballConfig, game: dict) -
     if hb or ab:
         situ["Back-to-back"] = (hb - ab) * (r.covariates.get("b2b", 0) - r.covariates.get("opp_b2b", 0)) * pace / 100
     ih, ia = float(game.get("inj_home") or 0), float(game.get("inj_away") or 0)     # points per 100, from nba_injuries
+    ap, hp = {"Efficiency": eff(a, h)}, {"Efficiency": eff(h, a)}
     if ih or ia:
-        situ["Injuries"] = (ih - ia) * pace / 100
+        # Dec 24, 2026: a missing player costs his team's scoring (INJ_OFF_SHARE of his value) and helps the opponent's
+        # (the rest), so the total drops as well as the margin moving. Before, it only moved the margin.
+        hp["Injuries"] = (INJ_OFF_SHARE * ih - (1 - INJ_OFF_SHARE) * ia) * pace / 100
+        ap["Injuries"] = (INJ_OFF_SHARE * ia - (1 - INJ_OFF_SHARE) * ih) * pace / 100
     return GameProjection(cfg.league, str(game["game_id"]), str(game.get("date", "")), a, h, base,
-                          {"Efficiency": eff(a, h)}, {"Efficiency": eff(h, a)}, situ,
+                          ap, hp, situ,
                           extra={"pace": pace, "inputs": {"home": {"ortg": r.mu + r.off.get(h, 0) + r.deff.get(a, 0)},
                                                           "away": {"ortg": r.mu + r.off.get(a, 0) + r.deff.get(h, 0)}}})
