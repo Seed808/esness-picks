@@ -655,3 +655,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-26T04:44:50+00:00,nba,401910192,new,1,Chicago Bulls,+3.5,4.1,True
 2026-12-26T15:42:38+00:00,nba,401910192,upgrade,2,Chicago Bulls,+4.5,5.0,True
 2026-12-26T15:42:40+00:00,nba,401910193,new,1,Dallas Mavericks,-2.5,3.4,True
+2026-12-26T22:14:34+00:00,nba,401910195,new,1,Houston Rockets,-8.5,4.9,True
