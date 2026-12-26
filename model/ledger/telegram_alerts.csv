@@ -653,3 +653,5 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-25T21:12:24+00:00,nfl,2026_16_LA_SEA,new,1,Los Angeles Rams,+4.5,3.5,True
 2026-12-26T02:42:56+00:00,nba,401910188,new,1,Atlanta Hawks,-4.5,4.5,True
 2026-12-26T04:44:50+00:00,nba,401910192,new,1,Chicago Bulls,+3.5,4.1,True
+2026-12-26T15:42:38+00:00,nba,401910192,upgrade,2,Chicago Bulls,+4.5,5.0,True
+2026-12-26T15:42:40+00:00,nba,401910193,new,1,Dallas Mavericks,-2.5,3.4,True
