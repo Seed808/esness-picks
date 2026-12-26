@@ -1,9 +1,9 @@
-Sat Dec 26 07:38:04 UTC 2026
+Sat Dec 26 15:08:38 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15983        1491       11504          48        3370       14491
+Mem:           15983        1446       11535          49        3386       14536
 Swap:           3071           0        3071
-/dev/root       145G   60G   85G  42% /
+/dev/root       145G   61G   85G  42% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
   "neutral_site": p["neutral_site"].fillna(False).astype(bool),
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:955: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
@@ -40,7 +40,7 @@ Swap:           3071           0        3071
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 [ncaaf] moved to the next week (played 6+ days after the week began): {'401856634': 2, '401856635': 2, '401856636': 2, '401856637': 2, '401856658': 2, '401856659': 2, '401856660': 2, '401856661': 2, '401856662': 2, '401856663': 2, '401856664': 2, '401856665': 2, '401856666': 2, '401856667': 2, '401856668': 2, '401856669': 2, '401856768': 2, '401856769': 2, '401856770': 2, '401856771': 2, '401856772': 2, '401856773': 2, '401856774': 2, '401856775': 2, '401856776': 2, '401856777': 2, '401856778': 2, '401856779': 2, '401856780': 2, '401858206': 2, '401858207': 2, '401858208': 2, '401858209': 2, '401858210': 2, '401858211': 2, '401858212': 2, '401858422': 2, '401858424': 2, '401858425': 2, '401858426': 2, '401858427': 2, '401858428': 2, '401858429': 2, '401858430': 2, '401858431': 2, '401858432': 2, '401858433': 2, '401858434': 2, '401858435': 2, '401858436': 2, '401858437': 2, '401858438': 2, '401860878': 2, '401860879': 2, '401860880': 2, '401861962': 2, '401862694': 2, '401862695': 2, '401862696': 2, '401862697': 2, '401862698': 2, '401862699': 2, '401862700': 2, '401862701': 2, '401864432': 2, '401864495': 2, '401864496': 2, '401864497': 2, '401864498': 2, '401864499': 2, '401866410': 2, '401866411': 2, '401866623': 2, '401866627': 2, '401867866': 2, '401867973': 2, '401868140': 2, '401868170': 2, '401868316': 2, '401868356': 2, '401869129': 2, '401869142': 2, '401869960': 2, '401870763': 2, '401870790': 2, '401874407': 18, '401874408': 18, '401874409': 18, '401874410': 18, '401874411': 18, '401874412': 18, '401874413': 18, '401874414': 18, '401874415': 18, '401874416': 18, '401915245': 18}
 {
- "built_at": "2026-12-26T07:38:05+00:00",
+ "built_at": "2026-12-26T15:08:39+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -144,9 +144,9 @@ Swap:           3071           0        3071
   ],
   "LA@SEA": [
    0.39,
-   0.1,
+   0.09,
    0.4,
-   0.45
+   0.43
   ],
   "CIN@IND": [
    0.21,
@@ -161,58 +161,58 @@ Swap:           3071           0        3071
    0.37
   ],
   "TB@ATL": [
-   0.64,
-   0.24,
-   0.0,
-   0.21
+   0.93,
+   0.34,
+   0.89,
+   0.33
   ],
   "CLE@BAL": [
-   0.0,
-   0.13,
+   0.17,
+   0.74,
    0.58,
-   0.16
+   0.91
   ],
   "LAC@MIA": [
-   0.09,
-   0.07,
-   0.28,
-   0.42
+   0.4,
+   0.11,
+   0.69,
+   0.67
   ],
   "ARI@NO": [
    0.88,
-   0.16,
-   0.02,
-   0.0
+   0.24,
+   0.03,
+   0.28
   ],
   "NE@NYJ": [
-   0.05,
+   0.2,
    0.06,
-   0.06,
-   0.02
+   0.22,
+   0.13
   ],
   "CAR@PIT": [
-   0.02,
-   0.01,
-   0.0,
-   0.3
+   0.34,
+   0.04,
+   0.12,
+   0.35
   ],
   "TEN@LV": [
-   0.21,
-   0.05,
-   0.1,
-   0.06
+   0.69,
+   0.22,
+   0.47,
+   0.51
   ],
   "SF@KC": [
-   0.0,
-   0.15,
-   0.02,
-   0.0
+   0.97,
+   0.46,
+   0.14,
+   0.24
   ],
   "JAX@DAL": [
-   0.42,
+   0.63,
    0.08,
-   0.29,
-   0.15
+   0.36,
+   0.2
   ],
   "NYG@DET": [
    0.33,
@@ -221,13 +221,13 @@ Swap:           3071           0        3071
    0.16
   ]
  },
- "nfl_questionable_active_rate": 0.679368029739777,
+ "nfl_questionable_active_rate": 0.6831238779174147,
  "nfl_pickbook": {
   "locked": 0,
-  "updated": 0,
+  "updated": 6,
   "held": 0
  },
- "nfl_locked_now": 0,
+ "nfl_locked_now": 6,
  "nfl_chain_ok": true,
  "nfl_2026_replay": [
   {
@@ -309,41 +309,41 @@ Swap:           3071           0        3071
   "summary": [
    {
     "label": "All picks",
-    "W": 828,
-    "L": 777,
+    "W": 826,
+    "L": 779,
     "P": 23,
-    "pct": 0.5158878504672897,
-    "units": -24.3
+    "pct": 0.5146417445482866,
+    "units": -28.1
    },
    {
     "label": "Edge 3.0+",
-    "W": 584,
-    "L": 519,
+    "W": 583,
+    "L": 517,
     "P": 12,
-    "pct": 0.5294650951949229,
-    "units": 11.9
+    "pct": 0.53,
+    "units": 13.0
    },
    {
     "label": "Edge 6.0+",
     "W": 375,
-    "L": 316,
+    "L": 314,
     "P": 7,
-    "pct": 0.5426917510853835,
-    "units": 24.9
+    "pct": 0.5442670537010159,
+    "units": 26.9
    },
    {
     "label": "Edge 10.0+",
-    "W": 191,
-    "L": 171,
+    "W": 192,
+    "L": 172,
     "P": 5,
-    "pct": 0.5276243093922652,
-    "units": 2.6
+    "pct": 0.5274725274725275,
+    "units": 2.5
    }
   ],
   "accuracy": {
    "games": 1679,
-   "model_mae": 13.838058368076235,
-   "model_sd": 17.800939837379474,
+   "model_mae": 13.842048838594401,
+   "model_sd": 17.80405912287224,
    "market_mae": 11.801597051597051,
    "market_sd": 15.030748581180159,
    "lined": 1628
@@ -367,38 +367,38 @@ Swap:           3071           0        3071
  "ncaaf_2026_replay": [
   {
    "label": "All picks",
-   "W": 809,
-   "L": 742,
+   "W": 811,
+   "L": 740,
    "P": 15,
-   "pct": 0.521598968407479,
-   "units": -6.5
+   "pct": 0.5228884590586719,
+   "units": -2.7
   },
   {
    "label": "Edge 3.0+",
-   "W": 563,
+   "W": 569,
    "L": 489,
    "P": 7,
-   "pct": 0.535171102661597,
-   "units": 22.8
+   "pct": 0.5378071833648393,
+   "units": 28.3
   },
   {
    "label": "Edge 6.0+",
-   "W": 357,
-   "L": 299,
+   "W": 361,
+   "L": 295,
    "P": 4,
-   "pct": 0.5442073170731707,
-   "units": 25.5
+   "pct": 0.5503048780487805,
+   "units": 33.2
   },
   {
    "label": "Edge 10.0+",
    "W": 181,
-   "L": 137,
+   "L": 138,
    "P": 4,
-   "pct": 0.5691823899371069,
-   "units": 27.5
+   "pct": 0.567398119122257,
+   "units": 26.5
   }
  ],
- "ncaaf_locked_now": 0,
+ "ncaaf_locked_now": 13,
  "ncaaf_chain_ok": true,
  "nba_backtest": {
   "summary": [
@@ -444,7 +444,7 @@ Swap:           3071           0        3071
    "lined": 1043
   }
  },
- "nba_locked_now": 0,
+ "nba_locked_now": 6,
  "nba_chain_ok": true,
  "cbb_backtest": {
   "accuracy": {
@@ -456,7 +456,7 @@ Swap:           3071           0        3071
  "cbb_locked_now": 0,
  "cbb_chain_ok": true,
  "cbb_live": true,
- "nhl_locked_now": 1,
+ "nhl_locked_now": 2,
  "nhl_chain_ok": true,
  "nhl_live": true
 }
