@@ -154,3 +154,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401893002,nhl,"Saturday, December 26",VAN,CGY,2026-12-27 03:00:00+00:00,-180.0,-0.53,home,0.0,10.9,False,False,2026-12-25T15:08:27+00:00,live,,,
 401893003,nhl,"Saturday, December 26",UTA,LA,2026-12-27 03:00:00+00:00,-118.0,0.06,away,0.0,1.5,True,False,2026-12-25T15:08:27+00:00,live,,,
 401893004,nhl,"Saturday, December 26",VGK,SJ,2026-12-27 03:00:00+00:00,-166.0,0.67,away,0.0,10.3,False,False,2026-12-25T15:08:27+00:00,live,,,
+401893006,nhl,"Sunday, December 27",EDM,CBJ,2026-12-27 23:00:00+00:00,-162.0,0.34,away,0.0,8.4,False,False,2026-12-26T16:08:05+00:00,live,,,
