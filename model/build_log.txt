@@ -1,9 +1,9 @@
-Fri Dec 25 23:38:15 UTC 2026
+Sat Dec 26 00:08:15 UTC 2026
 Python 3.12.16
                total        used        free      shared  buff/cache   available
-Mem:           15700        1388       11318          47        3367       14312
+Mem:           15983        1847       11083          48        3436       14135
 Swap:           3071           0        3071
-/dev/mapper/cow-root  145G   57G   88G  40% /
+/dev/root       145G   61G   85G  42% /
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/edgemodels/sports/football.py:102: FutureWarning: Downcasting object dtype arrays on .fillna, .ffill, .bfill is deprecated and will change in a future version. Call result.infer_objects(copy=False) instead. To opt-in to the future behavior, set `pd.set_option('future.no_silent_downcasting', True)`
   "neutral_site": p["neutral_site"].fillna(False).astype(bool),
 /home/runner/work/esness-picks/esness-picks/theesness-data/model/run_all.py:955: FutureWarning: The behavior of DataFrame concatenation with empty or all-NA entries is deprecated. In a future version, this will no longer exclude empty or all-NA columns when determining the result dtypes. To retain the old behavior, exclude the relevant entries before the concat operation.
@@ -40,7 +40,7 @@ Swap:           3071           0        3071
   sl["date"] = pd.to_datetime(sl["date"], errors="coerce").dt.strftime("%A, %B %-d").fillna("Date not in feed")
 [ncaaf] moved to the next week (played 6+ days after the week began): {'401856634': 2, '401856635': 2, '401856636': 2, '401856637': 2, '401856658': 2, '401856659': 2, '401856660': 2, '401856661': 2, '401856662': 2, '401856663': 2, '401856664': 2, '401856665': 2, '401856666': 2, '401856667': 2, '401856668': 2, '401856669': 2, '401856768': 2, '401856769': 2, '401856770': 2, '401856771': 2, '401856772': 2, '401856773': 2, '401856774': 2, '401856775': 2, '401856776': 2, '401856777': 2, '401856778': 2, '401856779': 2, '401856780': 2, '401858206': 2, '401858207': 2, '401858208': 2, '401858209': 2, '401858210': 2, '401858211': 2, '401858212': 2, '401858422': 2, '401858424': 2, '401858425': 2, '401858426': 2, '401858427': 2, '401858428': 2, '401858429': 2, '401858430': 2, '401858431': 2, '401858432': 2, '401858433': 2, '401858434': 2, '401858435': 2, '401858436': 2, '401858437': 2, '401858438': 2, '401860878': 2, '401860879': 2, '401860880': 2, '401861962': 2, '401862694': 2, '401862695': 2, '401862696': 2, '401862697': 2, '401862698': 2, '401862699': 2, '401862700': 2, '401862701': 2, '401864432': 2, '401864495': 2, '401864496': 2, '401864497': 2, '401864498': 2, '401864499': 2, '401866410': 2, '401866411': 2, '401866623': 2, '401866627': 2, '401867866': 2, '401867973': 2, '401868140': 2, '401868170': 2, '401868316': 2, '401868356': 2, '401869129': 2, '401869142': 2, '401869960': 2, '401870763': 2, '401870790': 2, '401874407': 18, '401874408': 18, '401874409': 18, '401874410': 18, '401874411': 18, '401874412': 18, '401874413': 18, '401874414': 18, '401874415': 18, '401874416': 18, '401915245': 18}
 {
- "built_at": "2026-12-25T23:38:16+00:00",
+ "built_at": "2026-12-26T00:08:15+00:00",
  "nfl_key_numbers": {
   "source": "nflverse games 2010-2025, 4363 games, closing spread as expectation",
   "top": [
@@ -224,10 +224,10 @@ Swap:           3071           0        3071
  "nfl_questionable_active_rate": 0.679368029739777,
  "nfl_pickbook": {
   "locked": 0,
-  "updated": 0,
+  "updated": 1,
   "held": 0
  },
- "nfl_locked_now": 0,
+ "nfl_locked_now": 1,
  "nfl_chain_ok": true,
  "nfl_2026_replay": [
   {
@@ -444,7 +444,7 @@ Swap:           3071           0        3071
    "lined": 1043
   }
  },
- "nba_locked_now": 1,
+ "nba_locked_now": 0,
  "nba_chain_ok": true,
  "cbb_backtest": {
   "accuracy": {
