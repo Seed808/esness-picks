@@ -666,3 +666,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-27T02:14:17+00:00,nba,401910206,new,1,Memphis Grizzlies,+2.5,2.6,True
 2026-12-27T02:41:38+00:00,nba,401910205,new,1,LA Clippers,+8.5,3.7,True
 2026-12-27T07:13:12+00:00,nfl,2026_16_SF_KC,new,1,Kansas City Chiefs,+3,3.1,True
+2026-12-27T15:12:14+00:00,nba,401910199,upgrade,2,Milwaukee Bucks,+8.5,5.0,True

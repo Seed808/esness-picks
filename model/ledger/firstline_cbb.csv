@@ -800,3 +800,14 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401928827,cbb,"Wednesday, December 23",OHIO,RMU,2026-12-23 19:00:00+00:00,6.5,8.3,away,-6.5,1.8,False,False,2026-12-22T21:38:06+00:00,live,92.0,74.0,WIN
 401911194,cbb,"Wednesday, December 23",SELA,DAY,2026-12-24 00:00:00+00:00,-17.5,-14.7,away,17.5,2.8,False,False,2026-12-22T21:38:06+00:00,live,54.0,71.0,WIN
 401921738,cbb,"Wednesday, December 23",IDHO,ASU,2026-12-24 01:00:00+00:00,-22.5,-17.6,away,22.5,4.9,False,False,2026-12-22T21:38:06+00:00,live,60.0,72.0,WIN
+401911388,cbb,"Monday, December 28",CHSO,ODU,2026-12-28 22:00:00+00:00,-13.5,-12.0,away,13.5,1.5,False,False,2026-12-27T15:08:32+00:00,live,,,
+401921041,cbb,"Monday, December 28",JKST,MISS,2026-12-29 00:00:00+00:00,-34.5,-37.0,home,-34.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,,,
+401911400,cbb,"Monday, December 28",GWEB,UK,2026-12-29 00:00:00+00:00,-30.5,-33.0,home,-30.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,,,
+401921138,cbb,"Monday, December 28",MVSU,TTU,2026-12-29 00:30:00+00:00,-36.5,-34.2,away,36.5,2.3,True,False,2026-12-27T15:08:32+00:00,live,,,
+401917946,cbb,"Monday, December 28",STET,CARK,2026-12-29 00:30:00+00:00,-13.5,-14.8,home,-13.5,1.3,False,False,2026-12-27T15:08:32+00:00,live,,,
+401906799,cbb,"Monday, December 28",CAM,MSST,2026-12-29 00:30:00+00:00,-16.5,-16.9,home,-16.5,0.4,True,False,2026-12-27T15:08:32+00:00,live,,,
+401921814,cbb,"Monday, December 28",WSU,LSU,2026-12-29 01:00:00+00:00,-20.5,-26.1,home,-20.5,5.6,True,False,2026-12-27T15:08:32+00:00,live,,,
+401922258,cbb,"Monday, December 28",UWF,TAR,2026-12-29 01:00:00+00:00,-7.5,-7.3,away,7.5,0.2,True,False,2026-12-27T15:08:32+00:00,live,,,
+401906814,cbb,"Monday, December 28",ULM,OU,2026-12-29 01:00:00+00:00,-25.5,-20.9,away,25.5,4.6,True,False,2026-12-27T15:08:32+00:00,live,,,
+401909749,cbb,"Monday, December 28",UIW,ARIZ,2026-12-29 02:00:00+00:00,-36.5,-38.7,home,-36.5,2.2,True,False,2026-12-27T15:08:32+00:00,live,,,
+401924726,cbb,"Monday, December 28",COR,WASH,2026-12-29 03:00:00+00:00,-13.5,-10.3,away,13.5,3.2,True,False,2026-12-27T15:08:32+00:00,live,,,
