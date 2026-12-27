@@ -657,3 +657,6 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-26T15:42:40+00:00,nba,401910193,new,1,Dallas Mavericks,-2.5,3.4,True
 2026-12-26T22:14:34+00:00,nba,401910195,new,1,Houston Rockets,-8.5,4.9,True
 2026-12-26T22:44:46+00:00,nba,401910195,upgrade,2,Houston Rockets,-7.5,5.9,True
+2026-12-27T01:14:16+00:00,nba,401910196,new,1,Washington Wizards,+11.5,3.5,True
+2026-12-27T01:14:18+00:00,nba,401910197,new,1,Miami Heat,-9.5,3.0,True
+2026-12-27T01:14:19+00:00,nba,401910198,new,1,Brooklyn Nets,+10.5,3.0,True
