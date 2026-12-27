@@ -664,3 +664,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-27T02:14:14+00:00,nba,401910201,new,2,Portland Trail Blazers,+3.5,5.7,True
 2026-12-27T02:14:15+00:00,nba,401910203,new,1,Indiana Pacers,+8.5,2.7,True
 2026-12-27T02:14:17+00:00,nba,401910206,new,1,Memphis Grizzlies,+2.5,2.6,True
+2026-12-27T02:41:38+00:00,nba,401910205,new,1,LA Clippers,+8.5,3.7,True
