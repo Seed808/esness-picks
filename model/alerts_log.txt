@@ -1,2 +1,1 @@
-[alerts] upgrade nba 401910199: sent
-[alerts] 1 alert(s) recorded; 82 live cards checked
+[alerts] 0 alert(s) recorded; 82 live cards checked
