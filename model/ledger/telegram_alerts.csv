@@ -668,3 +668,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-27T07:13:12+00:00,nfl,2026_16_SF_KC,new,1,Kansas City Chiefs,+3,3.1,True
 2026-12-27T15:12:14+00:00,nba,401910199,upgrade,2,Milwaukee Bucks,+8.5,5.0,True
 2026-12-27T21:42:44+00:00,nba,401910200,new,1,Sacramento Kings,+3.5,2.5,True
+2026-12-28T00:12:37+00:00,nba,401910204,new,1,Minnesota Timberwolves,+1.5,4.4,True
