@@ -846,3 +846,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401919046,cbb,"Tuesday, December 29",HCU,OKST,2026-12-29 19:00:00+00:00,-23.5,-23.7,home,-23.5,0.2,True,False,2026-12-28T22:38:02+00:00,live,,,
 401921752,cbb,"Tuesday, December 29",BCU,CIN,2026-12-29 22:00:00+00:00,-24.5,-16.5,away,24.5,8.0,True,False,2026-12-28T22:38:02+00:00,live,,,
 401906778,cbb,"Tuesday, December 29",LIU,FLA,2026-12-29 23:00:00+00:00,-38.5,-33.4,away,38.5,5.1,True,False,2026-12-28T22:38:02+00:00,live,,,
+401921824,cbb,"Tuesday, December 29",SCST,SC,2026-12-29 23:00:00+00:00,-24.5,-25.2,home,-24.5,0.7,False,False,2026-12-28T23:08:05+00:00,live,,,
