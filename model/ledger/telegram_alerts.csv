@@ -673,3 +673,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-28T03:44:34+00:00,nba,401910208,new,1,Boston Celtics,-10.5,4.7,True
 2026-12-28T05:14:28+00:00,nba,401910210,new,1,Minnesota Timberwolves,+5.5,2.7,True
 2026-12-28T20:41:20+00:00,nba,401910210,upgrade,2,Minnesota Timberwolves,+5.5,5.1,True
+2026-12-28T22:12:36+00:00,nba,401910208,upgrade,2,Boston Celtics,-9.5,5.8,True
