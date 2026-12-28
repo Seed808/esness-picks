@@ -841,3 +841,8 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401911464,cbb,"Tuesday, December 29",SDST,NEV,2026-12-30 03:00:00+00:00,-17.5,-11.5,away,17.5,6.0,True,False,2026-12-28T21:08:02+00:00,live,,,
 401911344,cbb,"Tuesday, December 29",AF,UTAH,2026-12-30 03:00:00+00:00,-10.5,-8.8,away,10.5,1.7,False,False,2026-12-28T21:08:02+00:00,live,,,
 401906768,cbb,"Tuesday, December 29",SAM,ALA,2026-12-30 03:00:00+00:00,-27.5,-24.4,away,27.5,3.1,True,False,2026-12-28T21:08:02+00:00,live,,,
+401925102,cbb,"Tuesday, December 29",AMCC,HOU,2026-12-29 19:00:00+00:00,-36.5,-30.3,away,36.5,6.2,True,False,2026-12-28T22:38:02+00:00,live,,,
+401919855,cbb,"Tuesday, December 29",STO,DART,2026-12-29 19:00:00+00:00,-7.5,-11.2,home,-7.5,3.7,True,False,2026-12-28T22:38:02+00:00,live,,,
+401919046,cbb,"Tuesday, December 29",HCU,OKST,2026-12-29 19:00:00+00:00,-23.5,-23.7,home,-23.5,0.2,True,False,2026-12-28T22:38:02+00:00,live,,,
+401921752,cbb,"Tuesday, December 29",BCU,CIN,2026-12-29 22:00:00+00:00,-24.5,-16.5,away,24.5,8.0,True,False,2026-12-28T22:38:02+00:00,live,,,
+401906778,cbb,"Tuesday, December 29",LIU,FLA,2026-12-29 23:00:00+00:00,-38.5,-33.4,away,38.5,5.1,True,False,2026-12-28T22:38:02+00:00,live,,,
