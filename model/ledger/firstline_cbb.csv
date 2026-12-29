@@ -801,7 +801,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401911194,cbb,"Wednesday, December 23",SELA,DAY,2026-12-24 00:00:00+00:00,-17.5,-14.7,away,17.5,2.8,False,False,2026-12-22T21:38:06+00:00,live,54.0,71.0,WIN
 401921738,cbb,"Wednesday, December 23",IDHO,ASU,2026-12-24 01:00:00+00:00,-22.5,-17.6,away,22.5,4.9,False,False,2026-12-22T21:38:06+00:00,live,60.0,72.0,WIN
 401911388,cbb,"Monday, December 28",CHSO,ODU,2026-12-28 22:00:00+00:00,-13.5,-12.0,away,13.5,1.5,False,False,2026-12-27T15:08:32+00:00,live,83.0,84.0,WIN
-401921041,cbb,"Monday, December 28",JKST,MISS,2026-12-29 00:00:00+00:00,-34.5,-37.0,home,-34.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,,,
+401921041,cbb,"Monday, December 28",JKST,MISS,2026-12-29 00:00:00+00:00,-34.5,-37.0,home,-34.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,49.0,94.0,WIN
 401911400,cbb,"Monday, December 28",GWEB,UK,2026-12-29 00:00:00+00:00,-30.5,-33.0,home,-30.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,60.0,73.0,LOSS
 401921138,cbb,"Monday, December 28",MVSU,TTU,2026-12-29 00:30:00+00:00,-36.5,-34.2,away,36.5,2.3,True,False,2026-12-27T15:08:32+00:00,live,,,
 401917946,cbb,"Monday, December 28",STET,CARK,2026-12-29 00:30:00+00:00,-13.5,-14.8,home,-13.5,1.3,False,False,2026-12-27T15:08:32+00:00,live,,,
@@ -851,3 +851,12 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401911318,cbb,"Tuesday, December 29",ME,BRWN,2026-12-29 23:00:00+00:00,-10.5,-9.4,away,10.5,1.1,False,False,2026-12-29T01:56:26+00:00,live,,,
 401909758,cbb,"Tuesday, December 29",MVSU,BAY,2026-12-30 00:00:00+00:00,-37.5,-32.6,away,37.5,4.9,True,False,2026-12-29T01:56:26+00:00,live,,,
 401920815,cbb,"Tuesday, December 29",PV,TA&M,2026-12-30 01:00:00+00:00,-36.5,-33.4,away,36.5,3.1,True,False,2026-12-29T01:56:26+00:00,live,,,
+401921092,cbb,"Tuesday, December 29",COPP,UMBC,2026-12-29 23:00:00+00:00,-5.5,-3.5,away,5.5,2.0,False,False,2026-12-29T02:08:10+00:00,live,,,
+401916302,cbb,"Tuesday, December 29",RAD,MD,2026-12-29 23:30:00+00:00,-20.5,-15.2,away,20.5,5.3,True,False,2026-12-29T02:08:10+00:00,live,,,
+401906859,cbb,"Tuesday, December 29",NORF,TENN,2026-12-30 00:00:00+00:00,-30.5,-32.5,home,-30.5,2.0,False,False,2026-12-29T02:08:10+00:00,live,,,
+401906875,cbb,"Tuesday, December 29",ETAM,TEX,2026-12-30 01:00:00+00:00,-37.5,-37.7,home,-37.5,0.2,True,False,2026-12-29T02:08:10+00:00,live,,,
+401909795,cbb,"Tuesday, December 29",NOLA,KU,2026-12-30 01:00:00+00:00,-37.5,-41.6,home,-37.5,4.1,True,False,2026-12-29T02:08:10+00:00,live,,,
+401925111,cbb,"Tuesday, December 29",RGV,ARK,2026-12-30 01:00:00+00:00,-24.5,-19.5,away,24.5,5.0,True,False,2026-12-29T02:08:10+00:00,live,,,
+401919743,cbb,"Tuesday, December 29",CHST,NU,2026-12-30 01:00:00+00:00,-13.5,-14.4,home,-13.5,0.9,False,False,2026-12-29T02:08:10+00:00,live,,,
+401920805,cbb,"Tuesday, December 29",MORG,AUB,2026-12-30 01:30:00+00:00,-39.5,-41.5,home,-39.5,2.0,False,False,2026-12-29T02:08:10+00:00,live,,,
+401925019,cbb,"Tuesday, December 29",LAM,BOIS,2026-12-30 02:00:00+00:00,-18.5,-12.4,away,18.5,6.1,True,False,2026-12-29T02:08:10+00:00,live,,,
