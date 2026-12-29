@@ -679,3 +679,8 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-29T00:15:03+00:00,nba,401910216,new,2,Milwaukee Bucks,+12.5,7.4,True
 2026-12-29T01:25:10+00:00,nba,401910215,new,2,Memphis Grizzlies,+5.5,8.4,True
 2026-12-29T03:12:25+00:00,nba,401910219,new,1,Houston Rockets,-1.5,3.1,True
+2026-12-29T06:12:54+00:00,nfl,2026_17_BAL_CIN,new,1,Baltimore Ravens,+8.5,3.6,True
+2026-12-29T06:12:55+00:00,nfl,2026_17_NO_ATL,new,1,Atlanta Falcons,+3,3.1,True
+2026-12-29T06:12:57+00:00,nfl,2026_17_BUF_MIA,new,1,Miami Dolphins,+16.5,4.4,True
+2026-12-29T06:12:58+00:00,nfl,2026_17_LV_ARI,new,1,Arizona Cardinals,+5.5,3.1,True
+2026-12-29T06:13:00+00:00,nfl,2026_17_PHI_SF,new,1,Philadelphia Eagles,+17.5,3.9,True
