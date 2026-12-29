@@ -802,7 +802,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921738,cbb,"Wednesday, December 23",IDHO,ASU,2026-12-24 01:00:00+00:00,-22.5,-17.6,away,22.5,4.9,False,False,2026-12-22T21:38:06+00:00,live,60.0,72.0,WIN
 401911388,cbb,"Monday, December 28",CHSO,ODU,2026-12-28 22:00:00+00:00,-13.5,-12.0,away,13.5,1.5,False,False,2026-12-27T15:08:32+00:00,live,83.0,84.0,WIN
 401921041,cbb,"Monday, December 28",JKST,MISS,2026-12-29 00:00:00+00:00,-34.5,-37.0,home,-34.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,,,
-401911400,cbb,"Monday, December 28",GWEB,UK,2026-12-29 00:00:00+00:00,-30.5,-33.0,home,-30.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,,,
+401911400,cbb,"Monday, December 28",GWEB,UK,2026-12-29 00:00:00+00:00,-30.5,-33.0,home,-30.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,60.0,73.0,LOSS
 401921138,cbb,"Monday, December 28",MVSU,TTU,2026-12-29 00:30:00+00:00,-36.5,-34.2,away,36.5,2.3,True,False,2026-12-27T15:08:32+00:00,live,,,
 401917946,cbb,"Monday, December 28",STET,CARK,2026-12-29 00:30:00+00:00,-13.5,-14.8,home,-13.5,1.3,False,False,2026-12-27T15:08:32+00:00,live,,,
 401906799,cbb,"Monday, December 28",CAM,MSST,2026-12-29 00:30:00+00:00,-16.5,-16.9,home,-16.5,0.4,True,False,2026-12-27T15:08:32+00:00,live,,,
@@ -847,3 +847,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921752,cbb,"Tuesday, December 29",BCU,CIN,2026-12-29 22:00:00+00:00,-24.5,-16.5,away,24.5,8.0,True,False,2026-12-28T22:38:02+00:00,live,,,
 401906778,cbb,"Tuesday, December 29",LIU,FLA,2026-12-29 23:00:00+00:00,-38.5,-33.4,away,38.5,5.1,True,False,2026-12-28T22:38:02+00:00,live,,,
 401921824,cbb,"Tuesday, December 29",SCST,SC,2026-12-29 23:00:00+00:00,-24.5,-25.2,home,-24.5,0.7,False,False,2026-12-28T23:08:05+00:00,live,,,
+401926137,cbb,"Tuesday, December 29",DSU,RUTG,2026-12-29 23:00:00+00:00,-27.5,-30.4,home,-27.5,2.9,True,False,2026-12-29T01:56:26+00:00,live,,,
+401911318,cbb,"Tuesday, December 29",ME,BRWN,2026-12-29 23:00:00+00:00,-10.5,-9.4,away,10.5,1.1,False,False,2026-12-29T01:56:26+00:00,live,,,
+401909758,cbb,"Tuesday, December 29",MVSU,BAY,2026-12-30 00:00:00+00:00,-37.5,-32.6,away,37.5,4.9,True,False,2026-12-29T01:56:26+00:00,live,,,
+401920815,cbb,"Tuesday, December 29",PV,TA&M,2026-12-30 01:00:00+00:00,-36.5,-33.4,away,36.5,3.1,True,False,2026-12-29T01:56:26+00:00,live,,,
