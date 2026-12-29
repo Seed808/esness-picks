@@ -179,3 +179,8 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401893029,nhl,"Tuesday, December 29",TOR,ANA,2026-12-30 03:00:00+00:00,-125.0,-0.2,home,0.0,3.1,True,False,2026-12-28T17:08:04+00:00,live,,,
 401893022,nhl,"Tuesday, December 29",DET,NYR,2026-12-30 00:00:00+00:00,-155.0,-0.37,home,0.0,7.7,False,False,2026-12-28T17:38:01+00:00,live,,,
 401893028,nhl,"Tuesday, December 29",PHI,SEA,2026-12-30 02:40:00+00:00,-125.0,0.25,away,0.0,3.4,True,False,2026-12-28T17:38:01+00:00,live,,,
+401893030,nhl,"Wednesday, December 30",WSH,NYI,2026-12-30 21:00:00+00:00,-135.0,0.17,away,0.0,4.5,True,False,2026-12-29T16:37:56+00:00,live,,,
+401893031,nhl,"Wednesday, December 30",BUF,FLA,2026-12-31 00:00:00+00:00,-162.0,-0.35,home,0.0,8.2,False,False,2026-12-29T16:37:56+00:00,live,,,
+401893032,nhl,"Wednesday, December 30",EDM,BOS,2026-12-31 00:30:00+00:00,-130.0,-0.13,away,0.0,2.4,True,False,2026-12-29T16:37:56+00:00,live,,,
+401893033,nhl,"Wednesday, December 30",SEA,VAN,2026-12-31 02:30:00+00:00,-108.0,-0.2,home,0.0,0.8,True,False,2026-12-29T16:37:56+00:00,live,,,
+401893034,nhl,"Wednesday, December 30",TOR,LA,2026-12-31 03:00:00+00:00,-192.0,-0.89,home,0.0,13.5,False,False,2026-12-29T16:37:56+00:00,live,,,
