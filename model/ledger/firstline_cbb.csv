@@ -800,7 +800,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401928827,cbb,"Wednesday, December 23",OHIO,RMU,2026-12-23 19:00:00+00:00,6.5,8.3,away,-6.5,1.8,False,False,2026-12-22T21:38:06+00:00,live,92.0,74.0,WIN
 401911194,cbb,"Wednesday, December 23",SELA,DAY,2026-12-24 00:00:00+00:00,-17.5,-14.7,away,17.5,2.8,False,False,2026-12-22T21:38:06+00:00,live,54.0,71.0,WIN
 401921738,cbb,"Wednesday, December 23",IDHO,ASU,2026-12-24 01:00:00+00:00,-22.5,-17.6,away,22.5,4.9,False,False,2026-12-22T21:38:06+00:00,live,60.0,72.0,WIN
-401911388,cbb,"Monday, December 28",CHSO,ODU,2026-12-28 22:00:00+00:00,-13.5,-12.0,away,13.5,1.5,False,False,2026-12-27T15:08:32+00:00,live,,,
+401911388,cbb,"Monday, December 28",CHSO,ODU,2026-12-28 22:00:00+00:00,-13.5,-12.0,away,13.5,1.5,False,False,2026-12-27T15:08:32+00:00,live,83.0,84.0,WIN
 401921041,cbb,"Monday, December 28",JKST,MISS,2026-12-29 00:00:00+00:00,-34.5,-37.0,home,-34.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,,,
 401911400,cbb,"Monday, December 28",GWEB,UK,2026-12-29 00:00:00+00:00,-30.5,-33.0,home,-30.5,2.5,True,False,2026-12-27T15:08:32+00:00,live,,,
 401921138,cbb,"Monday, December 28",MVSU,TTU,2026-12-29 00:30:00+00:00,-36.5,-34.2,away,36.5,2.3,True,False,2026-12-27T15:08:32+00:00,live,,,
