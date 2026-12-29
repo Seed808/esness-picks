@@ -903,3 +903,6 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401927340,cbb,"Wednesday, December 30",VCU,SBU,2026-12-31 01:00:00+00:00,6.5,4.1,home,6.5,2.4,True,False,2026-12-29T21:38:00+00:00,live,,,
 401927335,cbb,"Wednesday, December 30",GW,LUC,2026-12-31 01:00:00+00:00,3.5,4.4,away,-3.5,0.9,False,False,2026-12-29T21:38:00+00:00,live,,,
 401927749,cbb,"Wednesday, December 30",ECU,MEM,2026-12-31 02:30:00+00:00,-19.5,-26.7,home,-19.5,7.2,True,False,2026-12-29T21:38:00+00:00,live,,,
+401920899,cbb,"Wednesday, December 30",CSU,WIS,2026-12-31 01:00:00+00:00,-9.5,-9.2,away,9.5,0.3,True,False,2026-12-29T22:07:59+00:00,live,,,
+401911577,cbb,"Wednesday, December 30",MORE,UTM,2026-12-31 02:00:00+00:00,-10.5,-11.4,home,-10.5,0.9,False,False,2026-12-29T22:07:59+00:00,live,,,
+401911563,cbb,"Wednesday, December 30",LIN,SIUE,2026-12-31 02:00:00+00:00,-6.5,-4.0,away,6.5,2.5,True,False,2026-12-29T22:07:59+00:00,live,,,
