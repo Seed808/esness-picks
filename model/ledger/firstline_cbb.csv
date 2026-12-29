@@ -811,7 +811,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401906814,cbb,"Monday, December 28",ULM,OU,2026-12-29 01:00:00+00:00,-25.5,-20.9,away,25.5,4.6,True,False,2026-12-27T15:08:32+00:00,live,60.0,69.0,WIN
 401909749,cbb,"Monday, December 28",UIW,ARIZ,2026-12-29 02:00:00+00:00,-36.5,-38.7,home,-36.5,2.2,True,False,2026-12-27T15:08:32+00:00,live,61.0,91.0,LOSS
 401924726,cbb,"Monday, December 28",COR,WASH,2026-12-29 03:00:00+00:00,-13.5,-10.3,away,13.5,3.2,True,False,2026-12-27T15:08:32+00:00,live,64.0,85.0,LOSS
-401918095,cbb,"Tuesday, December 29",UVA,CLEM,2026-12-29 17:00:00+00:00,10.5,12.9,away,-10.5,2.4,True,False,2026-12-28T15:08:46+00:00,live,,,
+401918095,cbb,"Tuesday, December 29",UVA,CLEM,2026-12-29 17:00:00+00:00,10.5,12.9,away,-10.5,2.4,True,False,2026-12-28T15:08:46+00:00,live,74.0,65.0,LOSS
 401918093,cbb,"Tuesday, December 29",SYR,FSU,2026-12-29 23:00:00+00:00,1.5,3.0,away,-1.5,1.5,False,False,2026-12-28T15:08:46+00:00,live,,,
 401918094,cbb,"Tuesday, December 29",NCSU,MIA,2026-12-30 01:00:00+00:00,-10.5,-13.1,home,-10.5,2.6,True,False,2026-12-28T15:08:46+00:00,live,,,
 401926140,cbb,"Tuesday, December 29",SDSU,UCLA,2026-12-30 03:00:00+00:00,-9.5,-9.7,home,-9.5,0.2,True,False,2026-12-28T15:08:46+00:00,live,,,
