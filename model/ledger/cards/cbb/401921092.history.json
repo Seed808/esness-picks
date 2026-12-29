@@ -1,1 +1,1 @@
-[{"at": "2026-12-29T02:08:10+00:00", "event": "locked", "pick": "COPP", "pick_line": 5.5, "market_line": -5.5, "model_line": -3.5, "proj": [62.8, 66.4], "edge": 2.0, "starters": ""}]
+[{"at": "2026-12-29T02:08:10+00:00", "event": "locked", "pick": "COPP", "pick_line": 5.5, "market_line": -5.5, "model_line": -3.5, "proj": [62.8, 66.4], "edge": 2.0, "starters": ""}, {"at": "2026-12-29T15:08:41+00:00", "event": "no edge", "why": "our line is 2.1 points from the book; picks only on gaps of 0.5-2 (bigger gaps went 189-226)", "model_line": -3.4, "market_line": -5.5}]
