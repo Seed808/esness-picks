@@ -169,7 +169,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401893017,nhl,"Monday, December 28",SJ,WPG,2026-12-29 01:00:00+00:00,-142.0,-0.58,home,0.0,7.3,False,False,2026-12-27T17:38:21+00:00,live,5.0,0.0,LOSS
 401893018,nhl,"Monday, December 28",LA,VAN,2026-12-29 02:30:00+00:00,-230.0,0.88,away,0.0,16.4,False,False,2026-12-27T17:38:21+00:00,live,3.0,2.0,WIN
 401893019,nhl,"Tuesday, December 29",CBJ,MTL,2026-12-30 00:00:00+00:00,-148.0,-0.45,home,0.0,7.4,False,False,2026-12-28T17:08:04+00:00,live,,,
-401893020,nhl,"Tuesday, December 29",DAL,OTT,2026-12-30 00:00:00+00:00,-142.0,-0.05,home,0.0,4.7,True,False,2026-12-28T17:08:04+00:00,live,,,
+401893020,nhl,"Tuesday, December 29",DAL,OTT,2026-12-30 00:00:00+00:00,-142.0,-0.05,home,0.0,4.7,True,False,2026-12-28T17:08:04+00:00,live,2.0,5.0,WIN
 401893021,nhl,"Tuesday, December 29",NSH,TB,2026-12-30 00:00:00+00:00,-162.0,-0.57,home,0.0,9.5,False,False,2026-12-28T17:08:04+00:00,live,,,
 401893023,nhl,"Tuesday, December 29",CAR,PIT,2026-12-30 00:00:00+00:00,-198.0,0.76,away,0.0,13.3,False,False,2026-12-28T17:08:04+00:00,live,,,
 401893024,nhl,"Tuesday, December 29",VGK,CHI,2026-12-30 01:00:00+00:00,-185.0,0.35,away,0.0,10.5,False,False,2026-12-28T17:08:04+00:00,live,,,

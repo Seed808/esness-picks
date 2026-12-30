@@ -38,7 +38,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401874423,ncaaf,"Monday, December 28",Army,Virginia Tech,2026-12-28 19:00:00+00:00,-3.5,3.7,away,3.5,7.2,True,False,2026-12-13T15:08:15+00:00,live,34.0,18.0,WIN
 401915453,ncaaf,"Monday, December 28",Duke,Arizona,2026-12-28 22:00:00+00:00,-4.5,-5.2,home,-4.5,0.7,True,False,2026-12-13T15:08:15+00:00,live,14.0,24.0,WIN
 401874424,ncaaf,"Tuesday, December 29",East Carolina,South Carolina,2026-12-29 19:00:00+00:00,-12.5,-11.1,away,12.5,1.4,True,False,2026-12-13T15:08:15+00:00,live,27.0,35.0,WIN
-401874425,ncaaf,"Tuesday, December 29",Oklahoma State,Clemson,2026-12-29 22:30:00+00:00,-2.5,2.2,away,2.5,4.7,True,False,2026-12-13T15:08:15+00:00,live,,,
+401874425,ncaaf,"Tuesday, December 29",Oklahoma State,Clemson,2026-12-29 22:30:00+00:00,-2.5,2.2,away,2.5,4.7,True,False,2026-12-13T15:08:15+00:00,live,44.0,21.0,WIN
 401874426,ncaaf,"Tuesday, December 29",Houston,Oregon,2026-12-30 02:00:00+00:00,-4.0,-14.7,home,-4.0,10.7,True,False,2026-12-13T15:08:15+00:00,live,,,
 401874427,ncaaf,"Wednesday, December 30",Louisville,Auburn,2026-12-30 16:30:00+00:00,-7.5,4.4,away,7.5,11.9,True,False,2026-12-13T15:08:15+00:00,live,,,
 401874428,ncaaf,"Wednesday, December 30",Penn State,Kentucky,2026-12-30 20:00:00+00:00,-3.0,3.4,away,3.0,6.4,True,False,2026-12-13T15:08:15+00:00,live,,,
