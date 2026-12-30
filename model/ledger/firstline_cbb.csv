@@ -872,10 +872,10 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921291,cbb,"Wednesday, December 30",ARMY,HC,2026-12-30 19:00:00+00:00,3.5,1.2,home,3.5,2.3,True,False,2026-12-29T21:08:13+00:00,live,75.0,56.0,LOSS
 401921271,cbb,"Wednesday, December 30",BU,L-MD,2026-12-30 19:00:00+00:00,10.5,12.4,away,-10.5,1.9,False,False,2026-12-29T21:08:13+00:00,live,77.0,70.0,LOSS
 401918097,cbb,"Wednesday, December 30",STAN,ND,2026-12-30 19:00:00+00:00,-5.5,-9.0,home,-5.5,3.5,True,False,2026-12-29T21:08:13+00:00,live,49.0,60.0,WIN
-401921891,cbb,"Wednesday, December 30",ORE,OSU,2026-12-30 21:00:00+00:00,-9.5,-6.9,away,9.5,2.6,True,False,2026-12-29T21:08:13+00:00,live,,,
-401921248,cbb,"Wednesday, December 30",LAF,NAVY,2026-12-30 21:00:00+00:00,-1.5,5.7,away,1.5,7.2,True,False,2026-12-29T21:08:13+00:00,live,,,
-401920580,cbb,"Wednesday, December 30",HALL,DEP,2026-12-30 21:00:00+00:00,-4.5,-3.1,away,4.5,1.4,False,False,2026-12-29T21:08:13+00:00,live,,,
-401918096,cbb,"Wednesday, December 30",CAL,UNC,2026-12-30 21:00:00+00:00,-5.5,-3.4,away,5.5,2.1,True,False,2026-12-29T21:08:13+00:00,live,,,
+401921891,cbb,"Wednesday, December 30",ORE,OSU,2026-12-30 21:00:00+00:00,-9.5,-6.9,away,9.5,2.6,True,False,2026-12-29T21:08:13+00:00,live,76.0,94.0,LOSS
+401921248,cbb,"Wednesday, December 30",LAF,NAVY,2026-12-30 21:00:00+00:00,-1.5,5.7,away,1.5,7.2,True,False,2026-12-29T21:08:13+00:00,live,67.0,69.0,LOSS
+401920580,cbb,"Wednesday, December 30",HALL,DEP,2026-12-30 21:00:00+00:00,-4.5,-3.1,away,4.5,1.4,False,False,2026-12-29T21:08:13+00:00,live,64.0,73.0,LOSS
+401918096,cbb,"Wednesday, December 30",CAL,UNC,2026-12-30 21:00:00+00:00,-5.5,-3.4,away,5.5,2.1,True,False,2026-12-29T21:08:13+00:00,live,62.0,79.0,LOSS
 401924926,cbb,"Wednesday, December 30",AMER,LEH,2026-12-30 21:30:00+00:00,3.5,-0.1,home,3.5,3.6,True,False,2026-12-29T21:08:13+00:00,live,,,
 401920581,cbb,"Wednesday, December 30",SJU,PROV,2026-12-30 23:00:00+00:00,3.5,6.5,away,-3.5,3.0,True,False,2026-12-29T21:08:13+00:00,live,,,
 401921892,cbb,"Wednesday, December 30",USC,PUR,2026-12-30 23:00:00+00:00,-2.5,4.5,away,2.5,7.0,True,False,2026-12-29T21:08:13+00:00,live,,,
