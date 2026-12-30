@@ -836,11 +836,11 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401929183,cbb,"Tuesday, December 29",FRES,UCI,2026-12-30 02:00:00+00:00,-11.5,-14.9,home,-11.5,3.4,True,False,2026-12-28T21:08:02+00:00,live,48.0,94.0,WIN
 401922525,cbb,"Tuesday, December 29",VAL,BRAD,2026-12-30 02:00:00+00:00,3.5,5.0,away,-3.5,1.5,False,False,2026-12-28T21:08:02+00:00,live,78.0,82.0,LOSS
 401920958,cbb,"Tuesday, December 29",SIU,ASU,2026-12-30 02:00:00+00:00,-16.5,-13.8,away,16.5,2.7,True,False,2026-12-28T21:08:02+00:00,live,71.0,92.0,LOSS
-401921070,cbb,"Tuesday, December 29",YALE,SF,2026-12-30 03:00:00+00:00,-6.5,-6.5,away,6.5,0.0,True,False,2026-12-28T21:08:02+00:00,live,,,
-401917591,cbb,"Tuesday, December 29",PRIN,SMC,2026-12-30 03:00:00+00:00,-15.5,-17.5,home,-15.5,2.0,False,False,2026-12-28T21:08:02+00:00,live,,,
-401911464,cbb,"Tuesday, December 29",SDST,NEV,2026-12-30 03:00:00+00:00,-17.5,-11.5,away,17.5,6.0,True,False,2026-12-28T21:08:02+00:00,live,,,
+401921070,cbb,"Tuesday, December 29",YALE,SF,2026-12-30 03:00:00+00:00,-6.5,-6.5,away,6.5,0.0,True,False,2026-12-28T21:08:02+00:00,live,61.0,77.0,LOSS
+401917591,cbb,"Tuesday, December 29",PRIN,SMC,2026-12-30 03:00:00+00:00,-15.5,-17.5,home,-15.5,2.0,False,False,2026-12-28T21:08:02+00:00,live,87.0,97.0,LOSS
+401911464,cbb,"Tuesday, December 29",SDST,NEV,2026-12-30 03:00:00+00:00,-17.5,-11.5,away,17.5,6.0,True,False,2026-12-28T21:08:02+00:00,live,64.0,86.0,LOSS
 401911344,cbb,"Tuesday, December 29",AF,UTAH,2026-12-30 03:00:00+00:00,-10.5,-8.8,away,10.5,1.7,False,False,2026-12-28T21:08:02+00:00,live,,,
-401906768,cbb,"Tuesday, December 29",SAM,ALA,2026-12-30 03:00:00+00:00,-27.5,-24.4,away,27.5,3.1,True,False,2026-12-28T21:08:02+00:00,live,,,
+401906768,cbb,"Tuesday, December 29",SAM,ALA,2026-12-30 03:00:00+00:00,-27.5,-24.4,away,27.5,3.1,True,False,2026-12-28T21:08:02+00:00,live,64.0,82.0,WIN
 401925102,cbb,"Tuesday, December 29",AMCC,HOU,2026-12-29 19:00:00+00:00,-36.5,-30.3,away,36.5,6.2,True,False,2026-12-28T22:38:02+00:00,live,58.0,95.0,LOSS
 401919855,cbb,"Tuesday, December 29",STO,DART,2026-12-29 19:00:00+00:00,-7.5,-11.2,home,-7.5,3.7,True,False,2026-12-28T22:38:02+00:00,live,55.0,47.0,LOSS
 401919046,cbb,"Tuesday, December 29",HCU,OKST,2026-12-29 19:00:00+00:00,-23.5,-23.7,home,-23.5,0.2,True,False,2026-12-28T22:38:02+00:00,live,52.0,87.0,WIN
