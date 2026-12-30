@@ -1,1 +1,1 @@
-[{"at": "2026-12-30T03:08:01+00:00", "event": "locked", "pick": "BOS", "pick_line": -11.5, "market_line": 11.5, "model_line": 14.5, "proj": [120.2, 105.7], "edge": 3.0, "starters": ""}]
+[{"at": "2026-12-30T03:08:01+00:00", "event": "locked", "pick": "BOS", "pick_line": -11.5, "market_line": 11.5, "model_line": 14.5, "proj": [120.2, 105.7], "edge": 3.0, "starters": ""}, {"at": "2026-12-30T15:08:53+00:00", "event": "update", "pick": "BOS", "pick_line": -11.5, "market_line": 11.5, "model_line": 14.4, "proj": [120.0, 105.6], "edge": 2.9, "starters": ""}]
