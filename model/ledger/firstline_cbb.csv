@@ -867,7 +867,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909782,cbb,"Tuesday, December 29",UNH,ISU,2026-12-30 01:00:00+00:00,-36.5,-31.2,away,36.5,5.3,True,False,2026-12-29T02:38:09+00:00,live,41.0,97.0,LOSS
 401928839,cbb,"Tuesday, December 29",FDU,VILL,2026-12-30 00:00:00+00:00,-25.5,-20.4,away,25.5,5.1,True,False,2026-12-29T03:08:07+00:00,live,59.0,78.0,WIN
 401925736,cbb,"Wednesday, December 30",TOL,MICH,2026-12-30 17:00:00+00:00,-24.5,-19.8,away,24.5,4.7,True,False,2026-12-29T21:08:13+00:00,live,61.0,86.0,LOSS
-401911837,cbb,"Wednesday, December 30",UTC,WCU,2026-12-30 18:00:00+00:00,-3.5,-3.2,away,3.5,0.3,True,False,2026-12-29T21:08:13+00:00,live,,,
+401911837,cbb,"Wednesday, December 30",UTC,WCU,2026-12-30 18:00:00+00:00,-3.5,-3.2,away,3.5,0.3,True,False,2026-12-29T21:08:13+00:00,live,72.0,73.0,WIN
 401927750,cbb,"Wednesday, December 30",TEM,RICE,2026-12-30 19:00:00+00:00,1.5,0.5,home,1.5,1.0,False,False,2026-12-29T21:08:13+00:00,live,,,
 401921291,cbb,"Wednesday, December 30",ARMY,HC,2026-12-30 19:00:00+00:00,3.5,1.2,home,3.5,2.3,True,False,2026-12-29T21:08:13+00:00,live,,,
 401921271,cbb,"Wednesday, December 30",BU,L-MD,2026-12-30 19:00:00+00:00,10.5,12.4,away,-10.5,1.9,False,False,2026-12-29T21:08:13+00:00,live,,,
