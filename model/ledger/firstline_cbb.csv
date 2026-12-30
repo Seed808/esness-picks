@@ -876,7 +876,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921248,cbb,"Wednesday, December 30",LAF,NAVY,2026-12-30 21:00:00+00:00,-1.5,5.7,away,1.5,7.2,True,False,2026-12-29T21:08:13+00:00,live,67.0,69.0,LOSS
 401920580,cbb,"Wednesday, December 30",HALL,DEP,2026-12-30 21:00:00+00:00,-4.5,-3.1,away,4.5,1.4,False,False,2026-12-29T21:08:13+00:00,live,64.0,73.0,LOSS
 401918096,cbb,"Wednesday, December 30",CAL,UNC,2026-12-30 21:00:00+00:00,-5.5,-3.4,away,5.5,2.1,True,False,2026-12-29T21:08:13+00:00,live,62.0,79.0,LOSS
-401924926,cbb,"Wednesday, December 30",AMER,LEH,2026-12-30 21:30:00+00:00,3.5,-0.1,home,3.5,3.6,True,False,2026-12-29T21:08:13+00:00,live,,,
+401924926,cbb,"Wednesday, December 30",AMER,LEH,2026-12-30 21:30:00+00:00,3.5,-0.1,home,3.5,3.6,True,False,2026-12-29T21:08:13+00:00,live,78.0,68.0,LOSS
 401920581,cbb,"Wednesday, December 30",SJU,PROV,2026-12-30 23:00:00+00:00,3.5,6.5,away,-3.5,3.0,True,False,2026-12-29T21:08:13+00:00,live,,,
 401921892,cbb,"Wednesday, December 30",USC,PUR,2026-12-30 23:00:00+00:00,-2.5,4.5,away,2.5,7.0,True,False,2026-12-29T21:08:13+00:00,live,,,
 401919216,cbb,"Wednesday, December 30",NIU,YSU,2026-12-30 23:00:00+00:00,1.5,3.5,away,-1.5,2.0,False,False,2026-12-29T21:08:13+00:00,live,,,
