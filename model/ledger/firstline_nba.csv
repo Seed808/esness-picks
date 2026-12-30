@@ -164,7 +164,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401910213,nba,"Tuesday, December 29",LAC,IND,2026-12-30 00:00:00+00:00,-6.5,-7.2,home,-6.5,0.7,False,False,2026-12-29T00:38:09+00:00,live,118.0,120.0,LOSS
 401910215,nba,"Tuesday, December 29",SA,MEM,2026-12-30 01:00:00+00:00,5.5,-2.9,home,5.5,8.4,False,False,2026-12-29T01:21:40+00:00,live,123.0,104.0,LOSS
 401910217,nba,"Tuesday, December 29",BKN,POR,2026-12-30 03:00:00+00:00,-6.5,-6.8,home,-6.5,0.3,True,False,2026-12-29T02:08:10+00:00,live,118.0,132.0,WIN
-401910219,nba,"Tuesday, December 29",HOU,LAL,2026-12-30 03:30:00+00:00,1.5,4.6,away,-1.5,3.1,False,False,2026-12-29T03:08:07+00:00,live,,,
+401910219,nba,"Tuesday, December 29",HOU,LAL,2026-12-30 03:30:00+00:00,1.5,4.6,away,-1.5,3.1,False,False,2026-12-29T03:08:07+00:00,live,113.0,131.0,LOSS
 401910218,nba,"Tuesday, December 29",PHI,SAC,2026-12-30 03:00:00+00:00,8.5,6.9,home,8.5,1.6,False,False,2026-12-29T04:08:09+00:00,live,128.0,85.0,LOSS
 401910220,nba,"Wednesday, December 30",NO,DET,2026-12-31 00:00:00+00:00,-9.5,-6.1,away,9.5,3.4,False,False,2026-12-30T00:08:32+00:00,live,,,
 401910221,nba,"Wednesday, December 30",WSH,TOR,2026-12-31 00:30:00+00:00,-8.5,-2.8,away,8.5,5.7,False,False,2026-12-30T03:08:01+00:00,live,,,
