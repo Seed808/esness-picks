@@ -834,7 +834,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401920731,cbb,"Tuesday, December 29",SDAK,IOWA,2026-12-30 01:30:00+00:00,-23.5,-21.1,away,23.5,2.4,True,False,2026-12-28T21:08:02+00:00,live,45.0,72.0,LOSS
 401917592,cbb,"Tuesday, December 29",PAC,USU,2026-12-30 02:00:00+00:00,-21.5,-24.8,home,-21.5,3.3,True,False,2026-12-28T21:08:02+00:00,live,53.0,81.0,WIN
 401929183,cbb,"Tuesday, December 29",FRES,UCI,2026-12-30 02:00:00+00:00,-11.5,-14.9,home,-11.5,3.4,True,False,2026-12-28T21:08:02+00:00,live,48.0,94.0,WIN
-401922525,cbb,"Tuesday, December 29",VAL,BRAD,2026-12-30 02:00:00+00:00,3.5,5.0,away,-3.5,1.5,False,False,2026-12-28T21:08:02+00:00,live,,,
+401922525,cbb,"Tuesday, December 29",VAL,BRAD,2026-12-30 02:00:00+00:00,3.5,5.0,away,-3.5,1.5,False,False,2026-12-28T21:08:02+00:00,live,78.0,82.0,LOSS
 401920958,cbb,"Tuesday, December 29",SIU,ASU,2026-12-30 02:00:00+00:00,-16.5,-13.8,away,16.5,2.7,True,False,2026-12-28T21:08:02+00:00,live,71.0,92.0,LOSS
 401921070,cbb,"Tuesday, December 29",YALE,SF,2026-12-30 03:00:00+00:00,-6.5,-6.5,away,6.5,0.0,True,False,2026-12-28T21:08:02+00:00,live,,,
 401917591,cbb,"Tuesday, December 29",PRIN,SMC,2026-12-30 03:00:00+00:00,-15.5,-17.5,home,-15.5,2.0,False,False,2026-12-28T21:08:02+00:00,live,,,
@@ -859,7 +859,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401925111,cbb,"Tuesday, December 29",RGV,ARK,2026-12-30 01:00:00+00:00,-24.5,-19.5,away,24.5,5.0,True,False,2026-12-29T02:08:10+00:00,live,67.0,84.0,WIN
 401919743,cbb,"Tuesday, December 29",CHST,NU,2026-12-30 01:00:00+00:00,-13.5,-14.4,home,-13.5,0.9,False,False,2026-12-29T02:08:10+00:00,live,62.0,83.0,WIN
 401920805,cbb,"Tuesday, December 29",MORG,AUB,2026-12-30 01:30:00+00:00,-39.5,-41.5,home,-39.5,2.0,False,False,2026-12-29T02:08:10+00:00,live,56.0,109.0,WIN
-401925019,cbb,"Tuesday, December 29",LAM,BOIS,2026-12-30 02:00:00+00:00,-18.5,-12.4,away,18.5,6.1,True,False,2026-12-29T02:08:10+00:00,live,,,
+401925019,cbb,"Tuesday, December 29",LAM,BOIS,2026-12-30 02:00:00+00:00,-18.5,-12.4,away,18.5,6.1,True,False,2026-12-29T02:08:10+00:00,live,106.0,118.0,WIN
 401923321,cbb,"Tuesday, December 29",COLU,UALB,2026-12-29 23:30:00+00:00,6.5,11.9,away,-6.5,5.4,True,False,2026-12-29T02:38:09+00:00,live,80.0,75.0,LOSS
 401906790,cbb,"Tuesday, December 29",UNF,UGA,2026-12-30 00:00:00+00:00,-25.5,-20.0,away,25.5,5.5,True,False,2026-12-29T02:38:09+00:00,live,61.0,106.0,LOSS
 401925082,cbb,"Tuesday, December 29",NWST,SFA,2026-12-30 00:30:00+00:00,-5.5,-6.7,home,-5.5,1.2,False,False,2026-12-29T02:38:09+00:00,live,74.0,73.0,LOSS
