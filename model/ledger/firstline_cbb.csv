@@ -832,10 +832,10 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401909806,cbb,"Tuesday, December 29",OMA,KSU,2026-12-30 01:00:00+00:00,-18.5,-15.4,away,18.5,3.1,True,False,2026-12-28T21:08:02+00:00,live,59.0,76.0,WIN
 401909770,cbb,"Tuesday, December 29",DEN,COLO,2026-12-30 01:00:00+00:00,-16.5,-15.9,away,16.5,0.6,False,False,2026-12-28T21:08:02+00:00,live,66.0,73.0,WIN
 401920731,cbb,"Tuesday, December 29",SDAK,IOWA,2026-12-30 01:30:00+00:00,-23.5,-21.1,away,23.5,2.4,True,False,2026-12-28T21:08:02+00:00,live,45.0,72.0,LOSS
-401917592,cbb,"Tuesday, December 29",PAC,USU,2026-12-30 02:00:00+00:00,-21.5,-24.8,home,-21.5,3.3,True,False,2026-12-28T21:08:02+00:00,live,,,
-401929183,cbb,"Tuesday, December 29",FRES,UCI,2026-12-30 02:00:00+00:00,-11.5,-14.9,home,-11.5,3.4,True,False,2026-12-28T21:08:02+00:00,live,,,
+401917592,cbb,"Tuesday, December 29",PAC,USU,2026-12-30 02:00:00+00:00,-21.5,-24.8,home,-21.5,3.3,True,False,2026-12-28T21:08:02+00:00,live,53.0,81.0,WIN
+401929183,cbb,"Tuesday, December 29",FRES,UCI,2026-12-30 02:00:00+00:00,-11.5,-14.9,home,-11.5,3.4,True,False,2026-12-28T21:08:02+00:00,live,48.0,94.0,WIN
 401922525,cbb,"Tuesday, December 29",VAL,BRAD,2026-12-30 02:00:00+00:00,3.5,5.0,away,-3.5,1.5,False,False,2026-12-28T21:08:02+00:00,live,,,
-401920958,cbb,"Tuesday, December 29",SIU,ASU,2026-12-30 02:00:00+00:00,-16.5,-13.8,away,16.5,2.7,True,False,2026-12-28T21:08:02+00:00,live,,,
+401920958,cbb,"Tuesday, December 29",SIU,ASU,2026-12-30 02:00:00+00:00,-16.5,-13.8,away,16.5,2.7,True,False,2026-12-28T21:08:02+00:00,live,71.0,92.0,LOSS
 401921070,cbb,"Tuesday, December 29",YALE,SF,2026-12-30 03:00:00+00:00,-6.5,-6.5,away,6.5,0.0,True,False,2026-12-28T21:08:02+00:00,live,,,
 401917591,cbb,"Tuesday, December 29",PRIN,SMC,2026-12-30 03:00:00+00:00,-15.5,-17.5,home,-15.5,2.0,False,False,2026-12-28T21:08:02+00:00,live,,,
 401911464,cbb,"Tuesday, December 29",SDST,NEV,2026-12-30 03:00:00+00:00,-17.5,-11.5,away,17.5,6.0,True,False,2026-12-28T21:08:02+00:00,live,,,
