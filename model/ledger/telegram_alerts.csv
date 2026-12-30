@@ -691,3 +691,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-30T03:13:22+00:00,nba,401910219,withdrawn,0,Houston Rockets,-1.5,0.3,True
 2026-12-30T03:13:23+00:00,nba,401910221,new,2,Washington Wizards,+8.5,5.7,True
 2026-12-30T03:13:25+00:00,nba,401910222,new,1,Boston Celtics,-11.5,3.0,True
+2026-12-30T06:14:24+00:00,nba,401910224,new,1,Utah Jazz,+5.5,2.9,True
