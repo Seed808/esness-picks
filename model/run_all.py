@@ -317,9 +317,9 @@ def espn_nba_events(repo: Path, league: str = "nba") -> dict:
 
 
 def espn_ncaaf_slate(repo: Path, week: int):
-    """(slate, finals) for one college week from the collected ESPN scoreboards: first line seen per game,
+    """(slate, finals) for one college week from the collected ESPN scoreboards: newest line seen per game,
     finals from the newest snapshot."""
-    rows, finals, seen = [], {}, set()
+    rows, finals, seen_at = [], {}, {}
     base = repo / "data" / "espn" / "ncaaf" / "scoreboard"
     for folder in sorted(base.glob("2*")):
         if not folder.is_dir():
@@ -330,9 +330,17 @@ def espn_ncaaf_slate(repo: Path, week: int):
                 sc = {t["homeAway"]: float(t["score"]) for t in c["competitors"]}
                 finals[str(ev["id"])] = (sc["away"], sc["home"])
         for ev, _seen in latest_line_events(folder):      # current line while the game has not started
-            if cfb_week(ev) != week or ev["id"] in seen:
+            if cfb_week(ev) != week:
                 continue
-            seen.add(ev["id"])
+            # Dec 31, 2026: ESPN's college scoreboard returns the whole week for any date, so a bowl game sits in
+            # many day folders. Keep the newest snapshot's line; before, the oldest folder won and the line froze
+            # (USC-Ole Miss stuck at Ole Miss +1.5 from Dec 15 while the market moved to USC -2.5).
+            prev = seen_at.get(ev["id"])
+            if prev is not None and (_seen or "") <= prev:
+                continue
+            if prev is not None:
+                rows[:] = [r for r in rows if r["game_id"] != str(ev["id"])]
+            seen_at[ev["id"]] = _seen or ""
             c = ev["competitions"][0]
             t = {x["homeAway"]: x["team"]["location"] for x in c["competitors"]}
             o = (c.get("odds") or [{}])[0]
