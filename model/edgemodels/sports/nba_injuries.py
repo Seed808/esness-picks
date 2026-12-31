@@ -78,12 +78,22 @@ def team_adjustment(team_id: int, injuries: list[dict], table: pd.DataFrame, rep
         if e["team_id"] != team_id or e["player"] is None:
             continue
         p, why = missing_prob(e, now)
-        if e["player"] not in reg.index:
-            rows.append({"name": e["name"], "status": why, "pts100": 0.0, "note": "not in last season's rotation for this team"})
-            continue
-        r = reg.loc[e["player"]]
+        note_team = ""
+        if e["player"] in reg.index:
+            r = reg.loc[e["player"]]
+        else:
+            # Dec 31, 2026: a player who changed teams used to count as 0 (Hachimura and Derrick Jones Jr. out for
+            # Denver, Kuminga for Minnesota). Use his row from last season's team instead.
+            other = table[table["player"] == e["player"]]
+            if other.empty:
+                rows.append({"name": e["name"], "status": why, "pts100": 0.0, "note": "no rotation minutes last season"})
+                continue
+            r = other.sort_values("share").iloc[-1]
+            note_team = ", from last season's team"
+        if isinstance(r, pd.DataFrame):
+            r = r.sort_values("share").iloc[-1]
         d = -p * float(r["share"]) * (float(r["impact"]) - repl) * float(r["presence"])
         total += d
         rows.append({"name": e["name"], "status": why, "pts100": round(d, 2),
-                     "note": f'impact {r["impact"]:+.1f}, {100 * r["share"]:.0f}% of floor time'})
+                     "note": f'impact {r["impact"]:+.1f}, {100 * r["share"]:.0f}% of floor time{note_team}'})
     return total, rows
