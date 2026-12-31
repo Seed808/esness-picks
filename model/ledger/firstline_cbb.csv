@@ -946,7 +946,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921113,cbb,"Thursday, December 31",UNA,BELL,2026-12-31 19:00:00+00:00,-5.5,-5.2,away,5.5,0.3,True,False,2026-12-31T02:38:02+00:00,live,73.0,63.0,WIN
 401917960,cbb,"Thursday, December 31",APSU,QUC,2026-12-31 19:00:00+00:00,-5.5,-9.9,home,-5.5,4.4,True,False,2026-12-31T02:38:02+00:00,live,70.0,86.0,WIN
 401917947,cbb,"Thursday, December 31",FGCU,CARK,2026-12-31 19:00:00+00:00,-7.5,-7.5,away,7.5,0.0,True,False,2026-12-31T02:38:02+00:00,live,67.0,64.0,WIN
-401920885,cbb,"Thursday, December 31",JAX,UTA,2026-12-31 20:00:00+00:00,-5.5,-5.4,away,5.5,0.1,True,False,2026-12-31T02:38:02+00:00,live,,,
+401920885,cbb,"Thursday, December 31",JAX,UTA,2026-12-31 20:00:00+00:00,-5.5,-5.4,away,5.5,0.1,True,False,2026-12-31T02:38:02+00:00,live,76.0,65.0,WIN
 401917911,cbb,"Thursday, December 31",WGA,LIP,2026-12-31 20:00:00+00:00,-6.5,-2.2,away,6.5,4.3,True,False,2026-12-31T02:38:02+00:00,live,,,
 401922259,cbb,"Thursday, December 31",EKU,UWF,2026-12-31 21:00:00+00:00,-1.5,-5.9,home,-1.5,4.4,True,False,2026-12-31T02:38:02+00:00,live,,,
 401917975,cbb,"Thursday, December 31",UNF,ACU,2026-12-31 21:00:00+00:00,-6.5,-4.5,away,6.5,2.0,False,False,2026-12-31T02:38:02+00:00,live,,,
