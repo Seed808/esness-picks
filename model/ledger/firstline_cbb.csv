@@ -893,7 +893,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401919215,cbb,"Wednesday, December 30",MILW,DETM,2026-12-31 00:00:00+00:00,4.5,9.0,away,-4.5,4.5,True,False,2026-12-29T21:08:13+00:00,live,86.0,80.0,WIN
 401919214,cbb,"Wednesday, December 30",GB,OAK,2026-12-31 00:00:00+00:00,-2.5,3.7,away,2.5,6.2,True,False,2026-12-29T21:08:13+00:00,live,57.0,72.0,LOSS
 401911834,cbb,"Wednesday, December 30",CIT,UNCG,2026-12-31 00:00:00+00:00,-6.5,-5.0,away,6.5,1.5,False,False,2026-12-29T21:08:13+00:00,live,69.0,77.0,LOSS
-401918098,cbb,"Wednesday, December 30",DUKE,GT,2026-12-31 00:30:00+00:00,20.5,23.8,away,-20.5,3.3,True,False,2026-12-29T21:08:13+00:00,live,,,
+401918098,cbb,"Wednesday, December 30",DUKE,GT,2026-12-31 00:30:00+00:00,20.5,23.8,away,-20.5,3.3,True,False,2026-12-29T21:08:13+00:00,live,80.0,60.0,LOSS
 401922245,cbb,"Wednesday, December 30",STET,LR,2026-12-31 01:00:00+00:00,-7.5,-4.6,away,7.5,2.9,True,False,2026-12-29T21:08:13+00:00,live,,,
 401920579,cbb,"Wednesday, December 30",XAV,GTWN,2026-12-31 01:00:00+00:00,2.5,2.6,away,-2.5,0.1,True,False,2026-12-29T21:08:13+00:00,live,,,
 401918099,cbb,"Wednesday, December 30",LOU,VT,2026-12-31 01:00:00+00:00,1.5,-0.0,home,1.5,1.5,False,False,2026-12-29T21:08:13+00:00,live,,,
