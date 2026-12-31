@@ -695,3 +695,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2026-12-30T16:44:41+00:00,nba,401910225,new,1,Golden State Warriors,+8.5,3.4,True
 2026-12-31T00:14:12+00:00,nba,401910228,new,2,LA Clippers,+11.5,5.9,True
 2026-12-31T00:43:23+00:00,nba,401910230,new,2,Minnesota Timberwolves,+1.5,5.2,True
+2026-12-31T05:42:53+00:00,nba,401910234,new,1,Phoenix Suns,+2.5,3.5,True
