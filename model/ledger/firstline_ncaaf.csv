@@ -43,7 +43,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401874427,ncaaf,"Wednesday, December 30",Louisville,Auburn,2026-12-30 16:30:00+00:00,-7.5,4.4,away,7.5,11.9,True,False,2026-12-13T15:08:15+00:00,live,17.0,61.0,LOSS
 401874428,ncaaf,"Wednesday, December 30",Penn State,Kentucky,2026-12-30 20:00:00+00:00,-3.0,3.4,away,3.0,6.4,True,False,2026-12-13T15:08:15+00:00,live,27.0,20.0,WIN
 401874429,ncaaf,"Thursday, December 31",Florida,Nebraska,2026-12-31 17:00:00+00:00,3.0,-3.5,home,3.0,6.5,True,False,2026-12-13T15:08:15+00:00,live,18.0,22.0,WIN
-401874396,ncaaf,"Thursday, December 31",SMU,UCLA,2026-12-31 19:00:00+00:00,-4.5,-3.1,away,4.5,1.4,True,False,2026-12-13T15:08:15+00:00,live,,,
+401874396,ncaaf,"Thursday, December 31",SMU,UCLA,2026-12-31 19:00:00+00:00,-4.5,-3.1,away,4.5,1.4,True,False,2026-12-13T15:08:15+00:00,live,0.0,30.0,LOSS
 401874430,ncaaf,"Thursday, December 31",USC,Ole Miss,2026-12-31 20:45:00+00:00,1.5,-1.1,home,1.5,2.6,True,False,2026-12-13T15:08:15+00:00,live,,,
 401874431,ncaaf,"Thursday, December 31",Baylor,Missouri,2027-01-01 00:30:00+00:00,-3.0,-3.1,home,-3.0,0.1,True,False,2026-12-13T15:08:15+00:00,live,,,
 401874432,ncaaf,"Saturday, January 2",Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,4.0,2.9,home,4.0,1.1,True,False,2026-12-13T15:08:15+00:00,live,,,
