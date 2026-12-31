@@ -1,1 +1,1 @@
-[{"at": "2026-12-31T15:08:39+00:00", "event": "locked", "pick": "MTSU", "pick_line": 2.5, "market_line": -2.5, "model_line": -1.1, "proj": [72.7, 73.8], "edge": 1.4, "starters": ""}]
+[{"at": "2026-12-31T15:08:39+00:00", "event": "locked", "pick": "MTSU", "pick_line": 2.5, "market_line": -2.5, "model_line": -1.1, "proj": [72.7, 73.8], "edge": 1.4, "starters": ""}, {"at": "2026-12-31T20:37:55+00:00", "event": "no edge", "why": "model line -1.1 vs market -1.5 (home team), 0.4 points apart, under 0.5", "model_line": -1.1, "market_line": -1.5}]
