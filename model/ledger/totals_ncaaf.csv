@@ -42,11 +42,11 @@ game_id,sport,date,away,home,kickoff_utc,book_total,model_total,gap,lean,level,u
 401874426,ncaaf,"Tuesday, December 29",Houston,Oregon,2026-12-30 02:00:00+00:00,55.5,56.1,0.6,OVER,0,2026-12-30T01:38:23+00:00,54.0,LOSS
 401874427,ncaaf,"Wednesday, December 30",Louisville,Auburn,2026-12-30 16:30:00+00:00,49.5,54.9,5.4,OVER,1,2026-12-30T16:08:00+00:00,78.0,WIN
 401874428,ncaaf,"Wednesday, December 30",Penn State,Kentucky,2026-12-30 20:00:00+00:00,46.5,54.3,7.8,OVER,1,2026-12-30T19:38:13+00:00,47.0,WIN
-401874429,ncaaf,"Thursday, December 31",Florida,Nebraska,2026-12-31 17:00:00+00:00,47.5,54.9,7.4,OVER,1,2026-12-31T02:08:05+00:00,,
-401874396,ncaaf,"Thursday, December 31",SMU,UCLA,2026-12-31 19:00:00+00:00,49.5,53.5,4.0,OVER,1,2026-12-31T02:08:05+00:00,,
-401874430,ncaaf,"Thursday, December 31",USC,Ole Miss,2026-12-31 20:45:00+00:00,60.5,61.6,1.1,OVER,0,2026-12-31T02:08:05+00:00,,
-401874431,ncaaf,"Thursday, December 31",Baylor,Missouri,2027-01-01 00:30:00+00:00,41.5,50.1,8.6,OVER,2,2026-12-31T02:08:05+00:00,,
-401874432,ncaaf,"Saturday, January 2",Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,37.5,47.8,10.3,OVER,2,2026-12-31T02:08:05+00:00,,
-401874433,ncaaf,"Saturday, January 2",Memphis,Louisiana Tech,2027-01-02 20:30:00+00:00,56.5,55.1,-1.4,UNDER,0,2026-12-31T02:08:05+00:00,,
-401923399,ncaaf,"Saturday, January 2",Ohio,North Dakota State,2027-01-02 21:30:00+00:00,44.5,52.4,7.9,OVER,1,2026-12-31T02:08:05+00:00,,
-401874395,ncaaf,"Saturday, January 2",Iowa State,LSU,2027-01-03 00:30:00+00:00,51.5,53.2,1.7,OVER,0,2026-12-31T02:08:05+00:00,,
+401874429,ncaaf,"Thursday, December 31",Florida,Nebraska,2026-12-31 17:00:00+00:00,47.5,54.9,7.4,OVER,1,2026-12-31T02:38:02+00:00,,
+401874396,ncaaf,"Thursday, December 31",SMU,UCLA,2026-12-31 19:00:00+00:00,49.5,53.5,4.0,OVER,1,2026-12-31T02:38:02+00:00,,
+401874430,ncaaf,"Thursday, December 31",USC,Ole Miss,2026-12-31 20:45:00+00:00,60.5,61.6,1.1,OVER,0,2026-12-31T02:38:02+00:00,,
+401874431,ncaaf,"Thursday, December 31",Baylor,Missouri,2027-01-01 00:30:00+00:00,41.5,50.1,8.6,OVER,2,2026-12-31T02:38:02+00:00,,
+401874432,ncaaf,"Saturday, January 2",Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,37.5,47.8,10.3,OVER,2,2026-12-31T02:38:02+00:00,,
+401874433,ncaaf,"Saturday, January 2",Memphis,Louisiana Tech,2027-01-02 20:30:00+00:00,56.5,55.1,-1.4,UNDER,0,2026-12-31T02:38:02+00:00,,
+401923399,ncaaf,"Saturday, January 2",Ohio,North Dakota State,2027-01-02 21:30:00+00:00,44.5,52.4,7.9,OVER,1,2026-12-31T02:38:02+00:00,,
+401874395,ncaaf,"Saturday, January 2",Iowa State,LSU,2027-01-03 00:30:00+00:00,51.5,53.2,1.7,OVER,0,2026-12-31T02:38:02+00:00,,
