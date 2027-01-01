@@ -980,3 +980,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401902305,cbb,"Saturday, January 2",ALA,MSST,2027-01-02 23:00:00+00:00,1.5,-1.2,home,1.5,2.7,True,False,2027-01-01T19:08:01+00:00,live,,,
 401922771,cbb,"Saturday, January 2",COLO,OKST,2027-01-03 01:00:00+00:00,-12.5,-12.7,home,-12.5,0.2,True,False,2027-01-01T19:08:01+00:00,live,,,
 401922770,cbb,"Saturday, January 2",BYU,ASU,2027-01-03 03:00:00+00:00,1.5,4.5,away,-1.5,3.0,True,False,2027-01-01T19:08:01+00:00,live,,,
+401921898,cbb,"Saturday, January 2",RUTG,PUR,2027-01-02 17:00:00+00:00,-7.5,-3.4,away,7.5,4.1,True,False,2027-01-01T20:38:12+00:00,live,,,
+401921893,cbb,"Saturday, January 2",OSU,IOWA,2027-01-02 17:00:00+00:00,-3.5,-5.7,home,-3.5,2.2,True,False,2027-01-01T20:38:12+00:00,live,,,
+401918104,cbb,"Saturday, January 2",CLEM,NCSU,2027-01-02 18:00:00+00:00,-7.5,-10.9,home,-7.5,3.4,True,False,2027-01-01T20:38:12+00:00,live,,,
+401920584,cbb,"Saturday, January 2",PROV,DEP,2027-01-02 19:00:00+00:00,1.5,-4.0,home,1.5,5.5,True,False,2027-01-01T20:38:12+00:00,live,,,
