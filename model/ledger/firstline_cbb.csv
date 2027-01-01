@@ -951,7 +951,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401922259,cbb,"Thursday, December 31",EKU,UWF,2026-12-31 21:00:00+00:00,-1.5,-5.9,home,-1.5,4.4,True,False,2026-12-31T02:38:02+00:00,live,70.0,69.0,LOSS
 401917975,cbb,"Thursday, December 31",UNF,ACU,2026-12-31 21:00:00+00:00,-6.5,-4.5,away,6.5,2.0,False,False,2026-12-31T02:38:02+00:00,live,76.0,69.0,WIN
 401924849,cbb,"Friday, January 1",NIA,SHU,2027-01-01 19:00:00+00:00,-4.5,-7.3,home,-4.5,2.8,True,False,2026-12-31T19:38:05+00:00,live,72.0,89.0,WIN
-401921197,cbb,"Friday, January 1",IONA,SIE,2027-01-01 20:00:00+00:00,-8.5,-10.7,home,-8.5,2.2,True,False,2026-12-31T19:38:05+00:00,live,,,
+401921197,cbb,"Friday, January 1",IONA,SIE,2027-01-01 20:00:00+00:00,-8.5,-10.7,home,-8.5,2.2,True,False,2026-12-31T19:38:05+00:00,live,71.0,84.0,WIN
 401922526,cbb,"Friday, January 1",DRKE,MUR,2027-01-01 21:00:00+00:00,-15.5,-19.0,home,-15.5,3.5,True,False,2026-12-31T19:38:05+00:00,live,,,
 401922527,cbb,"Friday, January 1",UIC,BEL,2027-01-01 22:00:00+00:00,1.5,-3.1,home,1.5,4.6,True,False,2026-12-31T19:38:05+00:00,live,,,
 401924768,cbb,"Friday, January 1",FAIR,RID,2027-01-02 00:00:00+00:00,9.5,6.0,home,9.5,3.5,True,False,2026-12-31T19:38:05+00:00,live,,,
