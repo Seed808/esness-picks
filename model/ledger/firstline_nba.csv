@@ -183,3 +183,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401910234,nba,"Thursday, December 31",NY,PHX,2027-01-01 02:00:00+00:00,2.5,-1.0,home,2.5,3.5,False,False,2026-12-31T05:38:28+00:00,live,,,
 401910239,nba,"Friday, January 1",DAL,HOU,2027-01-02 01:30:00+00:00,-16.5,-6.1,away,16.5,10.4,False,False,2027-01-01T00:38:00+00:00,live,,,
 401910240,nba,"Friday, January 1",BOS,UTAH,2027-01-02 02:30:00+00:00,7.5,11.5,away,-7.5,4.0,False,False,2027-01-01T01:07:59+00:00,live,,,
+401910238,nba,"Friday, January 1",PHI,MIL,2027-01-02 01:00:00+00:00,11.5,8.6,home,11.5,2.9,False,False,2027-01-01T02:38:11+00:00,live,,,
