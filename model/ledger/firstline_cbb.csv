@@ -965,3 +965,6 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401922769,cbb,"Saturday, January 2",ARIZ,ISU,2027-01-02 17:00:00+00:00,-1.5,-0.7,away,1.5,0.8,False,False,2027-01-01T15:08:53+00:00,live,,,
 401902310,cbb,"Saturday, January 2",FLA,TEX,2027-01-02 23:00:00+00:00,-1.5,-5.4,home,-1.5,3.9,True,False,2027-01-01T15:08:53+00:00,live,,,
 401902309,cbb,"Saturday, January 2",VAN,TENN,2027-01-03 01:00:00+00:00,1.5,5.6,away,-1.5,4.1,True,False,2027-01-01T15:08:53+00:00,live,,,
+401922776,cbb,"Saturday, January 2",WVU,KU,2027-01-02 18:30:00+00:00,-8.5,-5.7,away,8.5,2.8,True,False,2027-01-01T15:38:17+00:00,live,,,
+401921782,cbb,"Saturday, January 2",USC,IU,2027-01-02 19:00:00+00:00,-6.5,-4.4,away,6.5,2.1,True,False,2027-01-01T15:38:17+00:00,live,,,
+401921896,cbb,"Saturday, January 2",MSU,NEB,2027-01-02 20:45:00+00:00,-2.5,-4.8,home,-2.5,2.3,True,False,2027-01-01T15:38:17+00:00,live,,,
