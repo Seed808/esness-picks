@@ -60,7 +60,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 2026_16_SF_KC,nfl,"Sunday, December 27",SF,KC,2026-12-27 21:25:00+00:00,3.0,1.0,home,3.0,2.0,False,False,2026-12-22T06:08:13+00:00,live,9.0,20.0,WIN
 2026_16_JAX_DAL,nfl,"Sunday, December 27",JAX,DAL,2026-12-28 01:20:00+00:00,3.5,-3.6,home,3.5,7.1,False,False,2026-12-22T06:08:13+00:00,live,30.0,24.0,LOSS
 2026_16_NYG_DET,nfl,"Monday, December 28",NYG,DET,2026-12-29 01:15:00+00:00,-6.0,-5.2,away,6.0,0.8,False,False,2026-12-22T06:08:13+00:00,live,10.0,17.0,LOSS
-2026_17_BAL_CIN,nfl,"Thursday, December 31",BAL,CIN,2027-01-01 01:15:00+00:00,-8.5,-4.9,away,8.5,3.6,False,False,2026-12-29T06:08:03+00:00,live,,,
+2026_17_BAL_CIN,nfl,"Thursday, December 31",BAL,CIN,2027-01-01 01:15:00+00:00,-8.5,-4.9,away,8.5,3.6,False,False,2026-12-29T06:08:03+00:00,live,30.0,37.0,WIN
 2026_17_WAS_JAX,nfl,"Saturday, January 2",WAS,JAX,2027-01-02 21:30:00+00:00,-7.0,-6.9,away,7.0,0.1,True,False,2026-12-29T06:08:03+00:00,live,,,
 2026_17_KC_LAC,nfl,"Saturday, January 2",KC,LAC,2027-01-03 01:00:00+00:00,7.0,7.0,home,7.0,0.0,True,False,2026-12-29T06:08:03+00:00,live,,,
 2026_17_NO_ATL,nfl,"Sunday, January 3",NO,ATL,2027-01-03 18:00:00+00:00,3.0,-0.1,home,3.0,3.1,False,False,2026-12-29T06:08:03+00:00,live,,,
