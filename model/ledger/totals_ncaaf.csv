@@ -46,10 +46,10 @@ game_id,sport,date,away,home,kickoff_utc,book_total,model_total,gap,lean,level,u
 401874396,ncaaf,"Thursday, December 31",SMU,UCLA,2026-12-31 19:00:00+00:00,48.5,53.5,5.0,OVER,1,2026-12-31T18:45:51+00:00,30.0,LOSS
 401874430,ncaaf,"Thursday, December 31",USC,Ole Miss,2026-12-31 20:45:00+00:00,71.5,61.6,-9.9,UNDER,2,2026-12-31T20:37:55+00:00,59.0,WIN
 401874431,ncaaf,"Thursday, December 31",Baylor,Missouri,2027-01-01 00:30:00+00:00,45.5,50.1,4.6,OVER,1,2027-01-01T00:08:03+00:00,59.0,WIN
-401874432,ncaaf,"Saturday, January 2",Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,38.5,47.6,9.1,OVER,2,2027-01-02T07:38:10+00:00,,
-401874433,ncaaf,"Saturday, January 2",Memphis,Louisiana Tech,2027-01-02 21:00:00+00:00,54.5,55.2,0.7,OVER,0,2027-01-02T07:38:10+00:00,,
-401923399,ncaaf,"Saturday, January 2",Ohio,North Dakota State,2027-01-02 21:30:00+00:00,43.5,52.4,8.9,OVER,2,2027-01-02T07:38:10+00:00,,
-401874395,ncaaf,"Saturday, January 2",Iowa State,LSU,2027-01-03 00:30:00+00:00,53.5,53.2,-0.3,UNDER,0,2027-01-02T07:38:10+00:00,,
+401874432,ncaaf,"Saturday, January 2",Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,38.5,47.6,9.1,OVER,2,2027-01-02T15:09:13+00:00,,
+401874433,ncaaf,"Saturday, January 2",Memphis,Louisiana Tech,2027-01-02 21:00:00+00:00,54.5,55.2,0.7,OVER,0,2027-01-02T15:09:13+00:00,,
+401923399,ncaaf,"Saturday, January 2",Ohio,North Dakota State,2027-01-02 21:30:00+00:00,43.5,52.4,8.9,OVER,2,2027-01-02T15:09:13+00:00,,
+401874395,ncaaf,"Saturday, January 2",Iowa State,LSU,2027-01-03 00:50:00+00:00,53.5,53.2,-0.3,UNDER,0,2027-01-02T15:09:13+00:00,,
 401874320,ncaaf,"Friday, January 1",Iowa,Notre Dame,2027-01-01 17:00:00+00:00,44.5,52.4,7.9,OVER,1,2027-01-01T16:38:07+00:00,55.0,WIN
 401874342,ncaaf,"Friday, January 1",BYU,Georgia,2027-01-01 21:00:00+00:00,48.5,55.8,7.3,OVER,1,2027-01-01T20:38:12+00:00,46.0,LOSS
-401874321,ncaaf,"Saturday, January 2",Texas,Wake Forest,2027-01-02 21:00:00+00:00,49.5,49.9,0.4,OVER,0,2027-01-02T07:38:10+00:00,,
+401874321,ncaaf,"Saturday, January 2",Texas,Wake Forest,2027-01-02 21:00:00+00:00,49.5,49.8,0.3,OVER,0,2027-01-02T15:09:13+00:00,,

@@ -1098,3 +1098,4 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401925054,cbb,"Saturday, January 2",NOLA,NWST,2027-01-02 21:30:00+00:00,-8.5,-12.1,home,-8.5,3.6,True,False,2027-01-02T03:38:00+00:00,live,,,
 401917976,cbb,"Saturday, January 2",JAX,ACU,2027-01-03 00:00:00+00:00,-4.5,-4.6,home,-4.5,0.1,True,False,2027-01-02T03:38:00+00:00,live,,,
 401917961,cbb,"Saturday, January 2",APSU,UWF,2027-01-02 19:00:00+00:00,2.5,-2.2,home,2.5,4.7,True,False,2027-01-02T05:38:12+00:00,live,,,
+401917912,cbb,"Saturday, January 2",WGA,BELL,2027-01-02 19:00:00+00:00,-3.5,-4.4,home,-3.5,0.9,False,False,2027-01-02T15:09:13+00:00,live,,,
