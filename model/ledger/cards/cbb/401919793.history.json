@@ -1,1 +1,1 @@
-[{"at": "2027-01-02T16:08:13+00:00", "event": "locked", "pick": "LIU", "pick_line": -2.5, "market_line": -2.5, "model_line": -3.7, "proj": [68.4, 72.1], "edge": 1.2, "starters": ""}]
+[{"at": "2027-01-02T16:08:13+00:00", "event": "locked", "pick": "LIU", "pick_line": -2.5, "market_line": -2.5, "model_line": -3.7, "proj": [68.4, 72.1], "edge": 1.2, "starters": ""}, {"at": "2027-01-02T17:08:08+00:00", "event": "no edge", "why": "our line is 2.2 points from the book; picks only on gaps of 0.5-2 (bigger gaps went 189-226)", "model_line": -3.7, "market_line": -1.5}]
