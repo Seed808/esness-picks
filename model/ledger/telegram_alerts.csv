@@ -717,3 +717,4 @@ sent_at,sport,game_id,kind,level,pick,pick_line,gap,telegram_ok
 2027-01-02T07:12:05+00:00,nba,401910247,upgrade,2,Utah Jazz,+12.5,5.1,True
 2027-01-02T15:42:56+00:00,ncaaf,401874432,new,1,Oklahoma,+2.5,5.3,True
 2027-01-02T17:44:41+00:00,nba,401910244,new,1,New Orleans Pelicans,+6.5,3.7,True
+2027-01-02T18:41:45+00:00,nfl,2026_17_PIT_TEN,withdrawn,0,Tennessee Titans,+2.5,5.5,True
