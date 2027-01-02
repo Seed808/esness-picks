@@ -1095,3 +1095,5 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401920988,cbb,"Saturday, January 2",NICH,ETAM,2027-01-02 23:00:00+00:00,-5.5,-5.7,home,-5.5,0.2,True,False,2027-01-02T03:08:11+00:00,live,,,
 401925020,cbb,"Saturday, January 2",LAM,MCN,2027-01-03 01:00:00+00:00,-9.5,-5.4,away,9.5,4.1,True,False,2027-01-02T03:08:11+00:00,live,,,
 401922217,cbb,"Saturday, January 2",FGCU,LR,2027-01-03 01:00:00+00:00,-3.5,2.4,away,3.5,5.9,True,False,2027-01-02T03:08:11+00:00,live,,,
+401925054,cbb,"Saturday, January 2",NOLA,NWST,2027-01-02 21:30:00+00:00,-8.5,-12.1,home,-8.5,3.6,True,False,2027-01-02T03:38:00+00:00,live,,,
+401917976,cbb,"Saturday, January 2",JAX,ACU,2027-01-03 00:00:00+00:00,-4.5,-4.6,home,-4.5,0.1,True,False,2027-01-02T03:38:00+00:00,live,,,
