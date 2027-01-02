@@ -46,7 +46,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401874396,ncaaf,"Thursday, December 31",SMU,UCLA,2026-12-31 19:00:00+00:00,-4.5,-3.1,away,4.5,1.4,True,False,2026-12-13T15:08:15+00:00,live,0.0,30.0,LOSS
 401874430,ncaaf,"Thursday, December 31",USC,Ole Miss,2026-12-31 20:45:00+00:00,1.5,-1.1,home,1.5,2.6,True,False,2026-12-13T15:08:15+00:00,live,24.0,35.0,WIN
 401874431,ncaaf,"Thursday, December 31",Baylor,Missouri,2027-01-01 00:30:00+00:00,-3.0,-3.1,home,-3.0,0.1,True,False,2026-12-13T15:08:15+00:00,live,28.0,31.0,PUSH
-401874432,ncaaf,"Saturday, January 2",Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,4.0,2.9,home,4.0,1.1,True,False,2026-12-13T15:08:15+00:00,live,,,
+401874432,ncaaf,"Saturday, January 2",Oklahoma,Wisconsin,2027-01-02 17:00:00+00:00,4.0,2.9,home,4.0,1.1,True,False,2026-12-13T15:08:15+00:00,live,12.0,10.0,WIN
 401874433,ncaaf,"Saturday, January 2",Memphis,Louisiana Tech,2027-01-02 20:30:00+00:00,4.0,3.9,home,4.0,0.1,True,False,2026-12-13T15:08:15+00:00,live,,,
 401923399,ncaaf,"Saturday, January 2",Ohio,North Dakota State,2027-01-02 21:30:00+00:00,-10.0,-7.1,away,10.0,2.9,True,False,2026-12-13T15:08:15+00:00,live,,,
 401874395,ncaaf,"Saturday, January 2",Iowa State,LSU,2027-01-03 00:30:00+00:00,-6.5,-18.6,home,-6.5,12.1,True,False,2026-12-13T15:08:15+00:00,live,,,
