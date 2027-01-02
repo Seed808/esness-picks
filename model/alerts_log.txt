@@ -1,1 +1,2 @@
-[alerts] 0 alert(s) recorded; 191 live cards checked
+[alerts] new nba 401910241: sent
+[alerts] 1 alert(s) recorded; 191 live cards checked
