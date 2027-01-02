@@ -182,7 +182,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401910231,nba,"Thursday, December 31",BKN,SAC,2026-12-31 23:00:00+00:00,4.5,5.1,away,-4.5,0.6,False,False,2026-12-31T02:08:05+00:00,live,129.0,105.0,WIN
 401910234,nba,"Thursday, December 31",NY,PHX,2027-01-01 02:00:00+00:00,2.5,-1.0,home,2.5,3.5,False,False,2026-12-31T05:38:28+00:00,live,102.0,121.0,WIN
 401910239,nba,"Friday, January 1",DAL,HOU,2027-01-02 01:30:00+00:00,-16.5,-6.1,away,16.5,10.4,False,False,2027-01-01T00:38:00+00:00,live,114.0,104.0,WIN
-401910240,nba,"Friday, January 1",BOS,UTAH,2027-01-02 02:30:00+00:00,7.5,11.5,away,-7.5,4.0,False,False,2027-01-01T01:07:59+00:00,live,,,
+401910240,nba,"Friday, January 1",BOS,UTAH,2027-01-02 02:30:00+00:00,7.5,11.5,away,-7.5,4.0,False,False,2027-01-01T01:07:59+00:00,live,121.0,107.0,WIN
 401910238,nba,"Friday, January 1",PHI,MIL,2027-01-02 01:00:00+00:00,11.5,8.6,home,11.5,2.9,False,False,2027-01-01T02:38:11+00:00,live,113.0,101.0,LOSS
 401910236,nba,"Friday, January 1",ORL,DET,2027-01-02 00:30:00+00:00,-7.5,-4.9,away,7.5,2.6,False,False,2027-01-01T03:38:03+00:00,live,104.0,119.0,LOSS
 401910235,nba,"Friday, January 1",SA,WSH,2027-01-01 22:00:00+00:00,13.5,5.7,home,13.5,7.8,False,False,2027-01-01T04:08:00+00:00,live,120.0,101.0,LOSS
