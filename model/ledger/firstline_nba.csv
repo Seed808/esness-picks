@@ -187,3 +187,6 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401910236,nba,"Friday, January 1",ORL,DET,2027-01-02 00:30:00+00:00,-7.5,-4.9,away,7.5,2.6,False,False,2027-01-01T03:38:03+00:00,live,,,
 401910235,nba,"Friday, January 1",SA,WSH,2027-01-01 22:00:00+00:00,13.5,5.7,home,13.5,7.8,False,False,2027-01-01T04:08:00+00:00,live,,,
 401910237,nba,"Friday, January 1",LAC,TOR,2027-01-02 00:30:00+00:00,-7.5,0.7,away,7.5,8.2,False,False,2027-01-01T04:08:00+00:00,live,,,
+401910243,nba,"Saturday, January 2",MIN,IND,2027-01-03 00:00:00+00:00,2.5,1.9,home,2.5,0.6,False,False,2027-01-02T00:08:20+00:00,live,,,
+401910244,nba,"Saturday, January 2",MIA,NO,2027-01-03 00:00:00+00:00,5.5,4.3,home,5.5,1.2,False,False,2027-01-02T00:08:20+00:00,live,,,
+401910246,nba,"Saturday, January 2",LAL,CHI,2027-01-03 01:00:00+00:00,6.5,5.8,home,6.5,0.7,False,False,2027-01-02T00:08:20+00:00,live,,,
