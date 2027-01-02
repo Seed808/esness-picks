@@ -1,2 +1,2 @@
-[alerts] new nba 401910243: sent
-[alerts] 1 alert(s) recorded; 145 live cards checked
+[alerts] withdrawn nba 401910243: sent
+[alerts] 1 alert(s) recorded; 142 live cards checked
