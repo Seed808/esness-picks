@@ -196,7 +196,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401893043,nhl,"Friday, January 1",BOS,CHI,2027-01-01 20:00:00+00:00,-155.0,0.29,away,0.0,7.2,False,False,2026-12-31T16:38:02+00:00,live,2.0,3.0,LOSS
 401893044,nhl,"Friday, January 1",NJ,ANA,2027-01-01 21:00:00+00:00,-148.0,0.41,away,0.0,7.0,False,False,2026-12-31T16:38:02+00:00,live,1.0,3.0,LOSS
 401893045,nhl,"Friday, January 1",PHI,SJ,2027-01-01 21:00:00+00:00,-118.0,0.22,home,0.0,0.2,True,False,2026-12-31T16:38:02+00:00,live,2.0,1.0,LOSS
-401893046,nhl,"Friday, January 1",MIN,PIT,2027-01-01 23:00:00+00:00,-185.0,0.52,away,0.0,11.2,False,False,2026-12-31T16:38:02+00:00,live,,,
+401893046,nhl,"Friday, January 1",MIN,PIT,2027-01-01 23:00:00+00:00,-185.0,0.52,away,0.0,11.2,False,False,2026-12-31T16:38:02+00:00,live,5.0,2.0,WIN
 401893048,nhl,"Saturday, January 2",MTL,FLA,2027-01-02 18:00:00+00:00,-122.0,0.02,home,0.0,1.6,True,False,2027-01-01T16:38:07+00:00,live,,,
 401893047,nhl,"Saturday, January 2",EDM,DET,2027-01-02 20:30:00+00:00,-142.0,-0.1,away,0.0,4.0,True,False,2027-01-01T16:38:07+00:00,live,,,
 401893049,nhl,"Saturday, January 2",BUF,TB,2027-01-03 00:00:00+00:00,-122.0,-0.45,home,0.0,4.0,True,False,2027-01-01T16:38:07+00:00,live,,,
