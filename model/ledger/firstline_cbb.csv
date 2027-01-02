@@ -962,7 +962,7 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401924032,cbb,"Friday, January 1",GWEB,WIN,2027-01-01 19:00:00+00:00,-5.5,-9.0,home,-5.5,3.5,True,False,2027-01-01T03:38:03+00:00,live,72.0,90.0,WIN
 401924033,cbb,"Friday, January 1",PRES,RAD,2027-01-01 21:00:00+00:00,-1.5,-2.7,home,-1.5,1.2,False,False,2027-01-01T03:38:03+00:00,live,69.0,77.0,WIN
 401924031,cbb,"Friday, January 1",CHSO,LONG,2027-01-01 22:00:00+00:00,-5.5,-4.5,away,5.5,1.0,False,False,2027-01-01T03:38:03+00:00,live,75.0,71.0,WIN
-401922769,cbb,"Saturday, January 2",ARIZ,ISU,2027-01-02 17:00:00+00:00,-1.5,-0.7,away,1.5,0.8,False,False,2027-01-01T15:08:53+00:00,live,,,
+401922769,cbb,"Saturday, January 2",ARIZ,ISU,2027-01-02 17:00:00+00:00,-1.5,-0.7,away,1.5,0.8,False,False,2027-01-01T15:08:53+00:00,live,70.0,84.0,LOSS
 401902310,cbb,"Saturday, January 2",FLA,TEX,2027-01-02 23:00:00+00:00,-1.5,-5.4,home,-1.5,3.9,True,False,2027-01-01T15:08:53+00:00,live,,,
 401902309,cbb,"Saturday, January 2",VAN,TENN,2027-01-03 01:00:00+00:00,1.5,5.6,away,-1.5,4.1,True,False,2027-01-01T15:08:53+00:00,live,,,
 401922776,cbb,"Saturday, January 2",WVU,KU,2027-01-02 18:30:00+00:00,-8.5,-5.7,away,8.5,2.8,True,False,2027-01-01T15:38:17+00:00,live,,,
@@ -984,10 +984,10 @@ game_id,sport,date,away,home,kickoff_utc,first_line,model_line,pick,pick_line,ed
 401921893,cbb,"Saturday, January 2",OSU,IOWA,2027-01-02 17:00:00+00:00,-3.5,-5.7,home,-3.5,2.2,True,False,2027-01-01T20:38:12+00:00,live,67.0,71.0,WIN
 401918104,cbb,"Saturday, January 2",CLEM,NCSU,2027-01-02 18:00:00+00:00,-7.5,-10.9,home,-7.5,3.4,True,False,2027-01-01T20:38:12+00:00,live,,,
 401920584,cbb,"Saturday, January 2",PROV,DEP,2027-01-02 19:00:00+00:00,1.5,-4.0,home,1.5,5.5,True,False,2027-01-01T20:38:12+00:00,live,,,
-401920585,cbb,"Saturday, January 2",HALL,XAV,2027-01-02 17:00:00+00:00,-7.5,-3.0,away,7.5,4.5,True,False,2027-01-01T21:08:02+00:00,live,,,
-401918105,cbb,"Saturday, January 2",GT,SYR,2027-01-02 17:00:00+00:00,-15.5,-21.2,home,-15.5,5.7,True,False,2027-01-01T21:08:02+00:00,live,,,
-401905219,cbb,"Saturday, January 2",TOW,CAM,2027-01-02 17:00:00+00:00,-1.5,-3.2,home,-1.5,1.7,False,False,2027-01-01T21:08:02+00:00,live,,,
-401927217,cbb,"Saturday, January 2",DUQ,VCU,2027-01-02 17:30:00+00:00,-14.5,-20.3,home,-14.5,5.8,True,False,2027-01-01T21:08:02+00:00,live,,,
+401920585,cbb,"Saturday, January 2",HALL,XAV,2027-01-02 17:00:00+00:00,-7.5,-3.0,away,7.5,4.5,True,False,2027-01-01T21:08:02+00:00,live,85.0,90.0,WIN
+401918105,cbb,"Saturday, January 2",GT,SYR,2027-01-02 17:00:00+00:00,-15.5,-21.2,home,-15.5,5.7,True,False,2027-01-01T21:08:02+00:00,live,61.0,69.0,LOSS
+401905219,cbb,"Saturday, January 2",TOW,CAM,2027-01-02 17:00:00+00:00,-1.5,-3.2,home,-1.5,1.7,False,False,2027-01-01T21:08:02+00:00,live,69.0,73.0,WIN
+401927217,cbb,"Saturday, January 2",DUQ,VCU,2027-01-02 17:30:00+00:00,-14.5,-20.3,home,-14.5,5.8,True,False,2027-01-01T21:08:02+00:00,live,50.0,74.0,WIN
 401918103,cbb,"Saturday, January 2",MIA,PITT,2027-01-02 19:00:00+00:00,6.5,7.1,away,-6.5,0.6,False,False,2027-01-01T21:08:02+00:00,live,,,
 401921897,cbb,"Saturday, January 2",ORE,PSU,2027-01-02 19:00:00+00:00,1.5,0.6,home,1.5,0.9,False,False,2027-01-01T21:08:02+00:00,live,,,
 401921895,cbb,"Saturday, January 2",WASH,MICH,2027-01-02 19:00:00+00:00,-11.5,-10.1,away,11.5,1.4,False,False,2027-01-01T21:08:02+00:00,live,,,
